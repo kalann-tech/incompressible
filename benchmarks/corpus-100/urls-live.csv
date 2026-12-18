@@ -32,8 +32,8 @@ dub,saas,https://dub.co/
 plausible,saas,https://plausible.io/
 mintlify,saas,https://www.mintlify.com/
 cursor,saas,https://cursor.com/
-replit,saas,https://replit.com/
-lovable,saas,https://lovable.dev/
+attio,saas,https://attio.com/
+clickup,saas,https://clickup.com/
 qonto,saas,https://qonto.com/fr
 alan,saas,https://alan.com/
 pennylane,saas,https://www.pennylane.com/
@@ -41,10 +41,32 @@ payfit,saas,https://payfit.com/
 brevo,saas,https://www.brevo.com/
 mistral,saas,https://mistral.ai/
 # --- remplaçants si une page refuse le navigateur automatisé ---
-# attio,saas,https://attio.com/
-# clickup,saas,https://clickup.com/
+# retirés le 18/12/2026 (deux échecs, page anti-robot 403) : replit -> attio, lovable -> clickup
+# replit,saas,https://replit.com/
+# lovable,saas,https://lovable.dev/
 # monday,saas,https://monday.com/
 # asana,saas,https://asana.com/
 # canva,saas,https://www.canva.com/
 # mailchimp,saas,https://mailchimp.com/
 # --- 20 sites primés : à ajouter par Claude Code depuis Awwwards (voir CAPTURE.md) ---
+award-quynh-cao,award,https://quynh.moe/
+award-merci-michel,award,https://no.merci-michel.com/
+award-content-architecture,award,https://www.contentarchitecture.dev/
+award-yogi-suria,award,https://ysuriadesign.co/
+award-fine-acts,award,https://fineacts.co/
+award-ethiack,award,https://ethiack.com/
+award-yehor-herasymenko,award,https://herasymenkox.com/
+award-monument,award,https://monument.tv/
+award-griflan-labs,award,https://labs.griflan.com/
+award-continuance,award,https://continuance.ai/
+award-premotio,award,https://premotio.com/
+award-monet-100,award,https://100yearsmonet.com/
+award-pda-architecture,award,https://pda.archi/en
+award-garcy-studio,award,https://www.garcy.studio/
+award-pragen-hatlen,award,https://www.pragenhatlen.com/
+award-casa-momo,award,https://www.casamomo.at/
+award-daddy-yankee,award,https://daddyyankee.com/
+award-chande-bootcamp,award,https://chandebootcamp.com/
+award-arc-marumo,award,https://www.arcmarumo.com/
+award-walton-opportunity,award,https://opportunity.waltonfamilyfoundation.org/
+# award-kiss-branding (kissbranding.co.uk) retiré : pare-feu 403 sur navigateur automatisé, remplacé par le Site of the Day suivant
