@@ -1,0 +1,83 @@
+{
+ "rubric_version": "1.0",
+ "page": "ixartz-landing",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": "Titre centré + sous-titre + un seul bouton, sans pastille."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "logo_strip": {
+   "value": "absent",
+   "evidence": "Grille de sponsors en couleur, pas une bande de logos gris."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "présent",
+   "evidence": "Bandeau « Start your Free Trial » + « Get Started » avant le pied de page."
+  },
+  "same_rhythm": {
+   "value": "incertain",
+   "evidence": "Alternance image / texte gauche-droite, mais blocs identiques."
+  },
+  "default_font": {
+   "value": "présent",
+   "evidence": "ui-sans-serif (police par défaut de Tailwind)."
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "présent",
+   "evidence": "« The modern landing page for React developers »."
+  },
+  "vague_cta": {
+   "value": "présent",
+   "evidence": "« Get Started »."
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "présent",
+   "evidence": "« Your title here » et lorem ipsum dans trois sections."
+  }
+ },
+ "distinctive": []
+}

@@ -1,0 +1,88 @@
+{
+ "rubric_version": "1.0",
+ "page": "cruip-landing",
+ "answers": {
+  "hero_stack": {
+   "value": "présent",
+   "evidence": "Rangée d'avatars au-dessus du titre centré, sous-titre, puis « Start Free Trial » (plein) + « Learn More » (secondaire)."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "présent",
+   "evidence": "Fenêtre de navigateur sombre « cruip.com » avec ombre sous le hero."
+  },
+  "logo_strip": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "icon_cards": {
+   "value": "présent",
+   "evidence": "6 blocs identiques petite icône + titre + 2 lignes (Instant Analytics, Metadata, SEO…)."
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "présent",
+   "evidence": "Section « Create your next project with Simple » + « Start Free Trial » avant le pied de page."
+  },
+  "same_rhythm": {
+   "value": "présent",
+   "evidence": "Titres centrés à chaque section, même gabarit."
+  },
+  "default_font": {
+   "value": "présent",
+   "evidence": "Inter (next/font) sur toute la page."
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "incertain",
+   "evidence": "Arrondis similaires mais page en partie mal rendue hors réseau."
+  },
+  "decor_glow": {
+   "value": "présent",
+   "evidence": "Halos bleus flous autour du hero et du cercle d'intégrations."
+  },
+  "emoji_icons": {
+   "value": "incertain",
+   "evidence": "Icônes de trait génériques sans pastille."
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "présent",
+   "evidence": "« The website builder you're looking for » : interchangeable."
+  },
+  "vague_cta": {
+   "value": "présent",
+   "evidence": "« Learn More »."
+  },
+  "thin_testimonials": {
+   "value": "présent",
+   "evidence": "Une citation « Mary Sullivan / CTO at Microsoft » sans chiffre ni contexte."
+  },
+  "placeholder": {
+   "value": "présent",
+   "evidence": "Même texte de démo répété sous les 6 fonctionnalités (« Collect essential insights about how visitors… »)."
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Constellation d'intégrations autour d'un logo central",
+   "evidence": "bloc sous le hero"
+  }
+ ]
+}

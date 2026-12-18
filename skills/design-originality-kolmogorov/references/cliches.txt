@@ -1,0 +1,93 @@
+# Formules de copywriting sur-utilisées (une par ligne, insensible à la casse).
+# Source : relevé manuel des landings SaaS / templates ; à enrichir avec ton propre corpus.
+# EN
+all-in-one
+all in one platform
+supercharge
+boost your productivity
+boost your
+take your business to the next level
+to the next level
+unlock the power
+unleash
+seamless
+seamlessly
+effortless
+effortlessly
+cutting-edge
+state-of-the-art
+revolutionize
+game-changer
+game changer
+built for teams
+built for developers
+everything you need
+get started for free
+get started today
+start for free
+no credit card required
+trusted by
+loved by
+join thousands
+join over
+the future of
+reimagined
+powered by ai
+ai-powered
+streamline your
+scale your business
+grow your business
+in minutes
+in seconds
+lightning fast
+blazing fast
+beautifully designed
+modern and responsive
+fully responsive
+easy to use
+simple, powerful
+simple yet powerful
+designed for
+made for
+your all-in-one
+work smarter
+save time
+focus on what matters
+what our customers say
+what people are saying
+frequently asked questions
+ready to get started
+ready to dive in
+start building
+build faster
+ship faster
+open source
+lorem ipsum
+# FR
+tout-en-un
+tout en un
+boostez
+propulsez
+révolutionnez
+passez à la vitesse supérieure
+en quelques clics
+en quelques minutes
+simple et efficace
+simple et intuitif
+facile à utiliser
+gagnez du temps
+découvrez
+la solution idéale
+la plateforme
+rejoignez
+ils nous font confiance
+ce que disent nos clients
+questions fréquentes
+prêt à commencer
+commencez gratuitement
+essai gratuit
+sans carte bancaire
+sur mesure
+clé en main
+nouvelle génération
+au service de

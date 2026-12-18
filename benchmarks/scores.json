@@ -1,0 +1,3304 @@
+{
+ "names": [
+  "cruip-landing",
+  "cruip-open-react",
+  "ixartz-landing",
+  "realize-me-landing",
+  "shadcn-next-template",
+  "shadcn-taxonomy",
+  "startbootstrap",
+  "vercel-blog-starter",
+  "vercel-create-next-app",
+  "vercel-saas-starter"
+ ],
+ "n": 10,
+ "weights": {
+  "structure": 0.35,
+  "style": 0.3,
+  "visual": 0.15,
+  "copy": 0.2
+ },
+ "vendi": 7.657,
+ "vendi_layers": {
+  "structure": 6.805,
+  "style": 5.722,
+  "visual": 8.181,
+  "copy": 9.396
+ },
+ "matrix": {
+  "structure": [
+   [
+    1.0,
+    0.6481,
+    0.5661,
+    0.3531,
+    0.0067,
+    0.4185,
+    0.3678,
+    0.3422,
+    0.1352,
+    0.2482
+   ],
+   [
+    0.6481,
+    1.0,
+    0.4994,
+    0.4576,
+    0.0356,
+    0.4345,
+    0.4602,
+    0.4676,
+    0.1902,
+    0.2084
+   ],
+   [
+    0.5661,
+    0.4994,
+    1.0,
+    0.3151,
+    0.0648,
+    0.3037,
+    0.2364,
+    0.3502,
+    0.1104,
+    0.0787
+   ],
+   [
+    0.3531,
+    0.4576,
+    0.3151,
+    1.0,
+    0.0666,
+    0.4501,
+    0.4955,
+    0.4016,
+    0.2465,
+    0.3138
+   ],
+   [
+    0.0067,
+    0.0356,
+    0.0648,
+    0.0666,
+    1.0,
+    0.3735,
+    0.2613,
+    0.0013,
+    0.25,
+    0.5391
+   ],
+   [
+    0.4185,
+    0.4345,
+    0.3037,
+    0.4501,
+    0.3735,
+    1.0,
+    0.4962,
+    0.3213,
+    0.2731,
+    0.4654
+   ],
+   [
+    0.3678,
+    0.4602,
+    0.2364,
+    0.4955,
+    0.2613,
+    0.4962,
+    1.0,
+    0.2699,
+    0.142,
+    0.4054
+   ],
+   [
+    0.3422,
+    0.4676,
+    0.3502,
+    0.4016,
+    0.0013,
+    0.3213,
+    0.2699,
+    1.0,
+    0.3625,
+    0.2199
+   ],
+   [
+    0.1352,
+    0.1902,
+    0.1104,
+    0.2465,
+    0.25,
+    0.2731,
+    0.142,
+    0.3625,
+    1.0,
+    0.1444
+   ],
+   [
+    0.2482,
+    0.2084,
+    0.0787,
+    0.3138,
+    0.5391,
+    0.4654,
+    0.4054,
+    0.2199,
+    0.1444,
+    1.0
+   ]
+  ],
+  "style": [
+   [
+    1.0,
+    0.6855,
+    0.1493,
+    0.6433,
+    0.587,
+    0.4511,
+    0.1953,
+    0.4698,
+    0.244,
+    0.4104
+   ],
+   [
+    0.6855,
+    1.0,
+    0.1248,
+    0.4846,
+    0.5234,
+    0.3541,
+    0.1717,
+    0.5544,
+    0.1778,
+    0.3081
+   ],
+   [
+    0.1493,
+    0.1248,
+    1.0,
+    0.1888,
+    0.311,
+    0.471,
+    0.6249,
+    0.4424,
+    0.4814,
+    0.3562
+   ],
+   [
+    0.6433,
+    0.4846,
+    0.1888,
+    1.0,
+    0.4483,
+    0.2087,
+    0.2047,
+    0.2601,
+    0.298,
+    0.4
+   ],
+   [
+    0.587,
+    0.5234,
+    0.311,
+    0.4483,
+    1.0,
+    0.6197,
+    0.2912,
+    0.464,
+    0.4138,
+    0.5507
+   ],
+   [
+    0.4511,
+    0.3541,
+    0.471,
+    0.2087,
+    0.6197,
+    1.0,
+    0.5407,
+    0.5339,
+    0.4058,
+    0.5124
+   ],
+   [
+    0.1953,
+    0.1717,
+    0.6249,
+    0.2047,
+    0.2912,
+    0.5407,
+    1.0,
+    0.4659,
+    0.4377,
+    0.3968
+   ],
+   [
+    0.4698,
+    0.5544,
+    0.4424,
+    0.2601,
+    0.464,
+    0.5339,
+    0.4659,
+    1.0,
+    0.4914,
+    0.4239
+   ],
+   [
+    0.244,
+    0.1778,
+    0.4814,
+    0.298,
+    0.4138,
+    0.4058,
+    0.4377,
+    0.4914,
+    1.0,
+    0.5303
+   ],
+   [
+    0.4104,
+    0.3081,
+    0.3562,
+    0.4,
+    0.5507,
+    0.5124,
+    0.3968,
+    0.4239,
+    0.5303,
+    1.0
+   ]
+  ],
+  "visual": [
+   [
+    1.0,
+    0.2111,
+    0.2008,
+    0.1593,
+    0.0329,
+    0.2987,
+    0.2087,
+    0.0056,
+    0.0534,
+    0.2443
+   ],
+   [
+    0.2111,
+    1.0,
+    0.0044,
+    0.2767,
+    0.0099,
+    0.0129,
+    0.1007,
+    0.0546,
+    0.0009,
+    0.0872
+   ],
+   [
+    0.2008,
+    0.0044,
+    1.0,
+    0.0069,
+    0.3007,
+    0.4379,
+    0.2864,
+    0.308,
+    0.2876,
+    0.3186
+   ],
+   [
+    0.1593,
+    0.2767,
+    0.0069,
+    1.0,
+    0.0781,
+    0.0155,
+    0.0372,
+    0.0383,
+    0.0254,
+    0.0605
+   ],
+   [
+    0.0329,
+    0.0099,
+    0.3007,
+    0.0781,
+    1.0,
+    0.4361,
+    0.1221,
+    0.497,
+    0.4752,
+    0.1573
+   ],
+   [
+    0.2987,
+    0.0129,
+    0.4379,
+    0.0155,
+    0.4361,
+    1.0,
+    0.3018,
+    0.324,
+    0.3266,
+    0.3261
+   ],
+   [
+    0.2087,
+    0.1007,
+    0.2864,
+    0.0372,
+    0.1221,
+    0.3018,
+    1.0,
+    0.107,
+    0.1069,
+    0.298
+   ],
+   [
+    0.0056,
+    0.0546,
+    0.308,
+    0.0383,
+    0.497,
+    0.324,
+    0.107,
+    1.0,
+    0.4425,
+    0.2329
+   ],
+   [
+    0.0534,
+    0.0009,
+    0.2876,
+    0.0254,
+    0.4752,
+    0.3266,
+    0.1069,
+    0.4425,
+    1.0,
+    0.1264
+   ],
+   [
+    0.2443,
+    0.0872,
+    0.3186,
+    0.0605,
+    0.1573,
+    0.3261,
+    0.298,
+    0.2329,
+    0.1264,
+    1.0
+   ]
+  ],
+  "copy": [
+   [
+    1.0,
+    0.1577,
+    0.1293,
+    0.119,
+    0.0938,
+    0.1818,
+    0.1878,
+    0.125,
+    0.0739,
+    0.1918
+   ],
+   [
+    0.1577,
+    1.0,
+    0.0622,
+    0.0693,
+    0.0409,
+    0.0802,
+    0.1058,
+    0.0551,
+    0.0338,
+    0.09
+   ],
+   [
+    0.1293,
+    0.0622,
+    1.0,
+    0.0892,
+    0.1509,
+    0.1496,
+    0.1409,
+    0.2676,
+    0.1217,
+    0.1623
+   ],
+   [
+    0.119,
+    0.0693,
+    0.0892,
+    1.0,
+    0.0584,
+    0.1018,
+    0.1087,
+    0.0881,
+    0.0526,
+    0.0961
+   ],
+   [
+    0.0938,
+    0.0409,
+    0.1509,
+    0.0584,
+    1.0,
+    0.1613,
+    0.0994,
+    0.1578,
+    0.2,
+    0.1231
+   ],
+   [
+    0.1818,
+    0.0802,
+    0.1496,
+    0.1018,
+    0.1613,
+    1.0,
+    0.1657,
+    0.1714,
+    0.0958,
+    0.1983
+   ],
+   [
+    0.1878,
+    0.1058,
+    0.1409,
+    0.1087,
+    0.0994,
+    0.1657,
+    1.0,
+    0.1133,
+    0.0815,
+    0.145
+   ],
+   [
+    0.125,
+    0.0551,
+    0.2676,
+    0.0881,
+    0.1578,
+    0.1714,
+    0.1133,
+    1.0,
+    0.1272,
+    0.1511
+   ],
+   [
+    0.0739,
+    0.0338,
+    0.1217,
+    0.0526,
+    0.2,
+    0.0958,
+    0.0815,
+    0.1272,
+    1.0,
+    0.0989
+   ],
+   [
+    0.1918,
+    0.09,
+    0.1623,
+    0.0961,
+    0.1231,
+    0.1983,
+    0.145,
+    0.1511,
+    0.0989,
+    1.0
+   ]
+  ],
+  "total": [
+   [
+    1.0,
+    0.4957,
+    0.2989,
+    0.3643,
+    0.2021,
+    0.363,
+    0.2562,
+    0.2866,
+    0.1433,
+    0.285
+   ],
+   [
+    0.4957,
+    1.0,
+    0.2253,
+    0.3609,
+    0.1792,
+    0.2763,
+    0.2489,
+    0.3492,
+    0.1268,
+    0.1965
+   ],
+   [
+    0.2989,
+    0.2253,
+    1.0,
+    0.1858,
+    0.1912,
+    0.3432,
+    0.3413,
+    0.355,
+    0.2505,
+    0.2147
+   ],
+   [
+    0.3643,
+    0.3609,
+    0.1858,
+    1.0,
+    0.1812,
+    0.2428,
+    0.2622,
+    0.2419,
+    0.19,
+    0.2581
+   ],
+   [
+    0.2021,
+    0.1792,
+    0.1912,
+    0.1812,
+    1.0,
+    0.4143,
+    0.217,
+    0.2458,
+    0.3229,
+    0.4021
+   ],
+   [
+    0.363,
+    0.2763,
+    0.3432,
+    0.2428,
+    0.4143,
+    1.0,
+    0.4143,
+    0.3555,
+    0.2854,
+    0.4052
+   ],
+   [
+    0.2562,
+    0.2489,
+    0.3413,
+    0.2622,
+    0.217,
+    0.4143,
+    1.0,
+    0.2729,
+    0.2133,
+    0.3346
+   ],
+   [
+    0.2866,
+    0.3492,
+    0.355,
+    0.2419,
+    0.2458,
+    0.3555,
+    0.2729,
+    1.0,
+    0.3661,
+    0.2693
+   ],
+   [
+    0.1433,
+    0.1268,
+    0.2505,
+    0.19,
+    0.3229,
+    0.2854,
+    0.2133,
+    0.3661,
+    1.0,
+    0.2484
+   ],
+   [
+    0.285,
+    0.1965,
+    0.2147,
+    0.2581,
+    0.4021,
+    0.4052,
+    0.3346,
+    0.2693,
+    0.2484,
+    1.0
+   ]
+  ]
+ },
+ "atypicality_mean": 71.82,
+ "atypicality_sd": 2.86,
+ "token_df": {
+  "section : hero": 10,
+  "thème clair": 8,
+  "section : pied de page": 7,
+  "peu ou pas de dégradés": 7,
+  "hero centré": 6,
+  "section : contenu": 6,
+  "police : inter": 5,
+  "enchaînement : hero → grille de fonctionnalités": 4,
+  "section : grille de fonctionnalités": 4,
+  "enchaînement : navigation → hero": 4,
+  "hero aligné à gauche": 4,
+  "section : navigation": 4,
+  "dégradés": 3,
+  "flou / glassmorphism": 3,
+  "rayon dominant : pilule/17+": 3,
+  "enchaînement : contenu → pied de page": 3,
+  "rayon dominant : 0": 3,
+  "rayon dominant : 5-8": 3,
+  "enchaînement : bande de logos → contenu": 2,
+  "enchaînement : hero → bande de logos": 2,
+  "section : appel à l'action": 2,
+  "section : bande de logos": 2,
+  "enchaînement : grille de fonctionnalités → contenu": 2,
+  "section : texte + visuel": 2,
+  "thème sombre": 2,
+  "enchaînement : appel à l'action → pied de page": 1,
+  "enchaînement : contenu → appel à l'action": 1,
+  "enchaînement : contenu → texte + visuel": 1,
+  "enchaînement : texte + visuel → pied de page": 1,
+  "rayon dominant : 9-16": 1,
+  "accent : cyan": 1,
+  "police : ui-sans-serif": 1,
+  "accent : jaune": 1,
+  "enchaînement : grille de fonctionnalités → texte + visuel": 1,
+  "enchaînement : texte + visuel → contenu": 1,
+  "police : kalam": 1,
+  "enchaînement : hero → contenu": 1,
+  "accent : bleu": 1,
+  "enchaînement : contenu → témoignages": 1,
+  "enchaînement : formulaire → pied de page": 1,
+  "enchaînement : témoignages → formulaire": 1,
+  "police : lato": 1,
+  "section : formulaire": 1,
+  "section : témoignages": 1,
+  "enchaînement : hero → pied de page": 1,
+  "police : geist": 1,
+  "enchaînement : grille de fonctionnalités → appel à l'action": 1,
+  "police : manrope": 1,
+  "police : ui-monospace": 1
+ },
+ "pages": {
+  "cruip-landing": {
+   "atypicality": {
+    "structure": 65.7,
+    "style": 57.4,
+    "visual": 84.3,
+    "copy": 86.0,
+    "total": 70.1
+   },
+   "nearest": {
+    "name": "cruip-open-react",
+    "similarity": 49.6,
+    "layers": {
+     "structure": 64.8,
+     "style": 68.6,
+     "visual": 21.1,
+     "copy": 15.8
+    }
+   },
+   "similar_to": [
+    {
+     "name": "cruip-open-react",
+     "similarity": 49.6
+    },
+    {
+     "name": "realize-me-landing",
+     "similarity": 36.4
+    },
+    {
+     "name": "shadcn-taxonomy",
+     "similarity": 36.3
+    },
+    {
+     "name": "ixartz-landing",
+     "similarity": 29.9
+    },
+    {
+     "name": "vercel-blog-starter",
+     "similarity": 28.7
+    },
+    {
+     "name": "vercel-saas-starter",
+     "similarity": 28.5
+    },
+    {
+     "name": "startbootstrap",
+     "similarity": 25.6
+    },
+    {
+     "name": "shadcn-next-template",
+     "similarity": 20.2
+    },
+    {
+     "name": "vercel-create-next-app",
+     "similarity": 14.3
+    }
+   ],
+   "vendi_contribution": 0.547,
+   "surprisal": {
+    "mean_bits": 1.77,
+    "max_bits": 3.46,
+    "normalized": 0.511,
+    "tokens": [
+     {
+      "token": "section : hero",
+      "pages": 9,
+      "of": 9,
+      "p": 0.909,
+      "bits": 0.14
+     },
+     {
+      "token": "thème clair",
+      "pages": 7,
+      "of": 9,
+      "p": 0.727,
+      "bits": 0.46
+     },
+     {
+      "token": "section : pied de page",
+      "pages": 6,
+      "of": 9,
+      "p": 0.636,
+      "bits": 0.65
+     },
+     {
+      "token": "hero centré",
+      "pages": 5,
+      "of": 9,
+      "p": 0.545,
+      "bits": 0.87
+     },
+     {
+      "token": "section : contenu",
+      "pages": 5,
+      "of": 9,
+      "p": 0.545,
+      "bits": 0.87
+     },
+     {
+      "token": "police : inter",
+      "pages": 4,
+      "of": 9,
+      "p": 0.455,
+      "bits": 1.14
+     },
+     {
+      "token": "dégradés",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "flou / glassmorphism",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "rayon dominant : pilule/17+",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "enchaînement : bande de logos → contenu",
+      "pages": 1,
+      "of": 9,
+      "p": 0.182,
+      "bits": 2.46
+     },
+     {
+      "token": "enchaînement : hero → bande de logos",
+      "pages": 1,
+      "of": 9,
+      "p": 0.182,
+      "bits": 2.46
+     },
+     {
+      "token": "section : appel à l'action",
+      "pages": 1,
+      "of": 9,
+      "p": 0.182,
+      "bits": 2.46
+     },
+     {
+      "token": "section : bande de logos",
+      "pages": 1,
+      "of": 9,
+      "p": 0.182,
+      "bits": 2.46
+     },
+     {
+      "token": "enchaînement : appel à l'action → pied de page",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     },
+     {
+      "token": "enchaînement : contenu → appel à l'action",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     }
+    ]
+   },
+   "copy_novelty": 0.526,
+   "cliches": [
+    "powered by ai"
+   ],
+   "sequence": [
+    "hero",
+    "bande de logos",
+    "contenu",
+    "contenu",
+    "appel à l'action",
+    "pied de page"
+   ],
+   "accent": null,
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "The website builder you're looking for"
+    },
+    {
+     "tag": "h2",
+     "text": "Simple helps your teams work more efficiently together"
+    },
+    {
+     "tag": "h3",
+     "text": "Instant Analytics"
+    },
+    {
+     "tag": "h3",
+     "text": "Metadata"
+    },
+    {
+     "tag": "h3",
+     "text": "SEO & Performance"
+    },
+    {
+     "tag": "h3",
+     "text": "Custom Code"
+    },
+    {
+     "tag": "h3",
+     "text": "Localization"
+    },
+    {
+     "tag": "h3",
+     "text": "Canonical URL"
+    },
+    {
+     "tag": "h2",
+     "text": "Create your next project with Simple"
+    },
+    {
+     "tag": "h3",
+     "text": "Product"
+    },
+    {
+     "tag": "h3",
+     "text": "Company"
+    },
+    {
+     "tag": "h3",
+     "text": "Resources"
+    }
+   ],
+   "ctas": [
+    "Login",
+    "Register",
+    "Start Free Trial ->",
+    "Learn More",
+    "Start Free Trial ->"
+   ],
+   "z": -0.6,
+   "rank": 8,
+   "math_raw": 0.644,
+   "math_score": 50.7,
+   "quality": {
+    "score": 84.7,
+    "gate": true,
+    "blocking": [],
+    "issues": [
+     "mobile : 14 cible(s) tactile(s) de moins de 24 px",
+     "contraste WCAG : 1.3 % du texte sous le seuil AA"
+    ],
+    "errors": [],
+    "contrast": {
+     "pass_rate": 0.9875,
+     "checked_chars": 1597,
+     "unverifiable_chars": 0,
+     "worst": [
+      [
+       2.89,
+       "span",
+       14
+      ],
+      [
+       2.89,
+       "span",
+       14
+      ],
+      [
+       3.67,
+       "a",
+       14
+      ]
+     ]
+    },
+    "per_viewport": {
+     "mobile": {
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "tapTooSmallCount": 14,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "tablet": {
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "tapTooSmallCount": 14,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "desktop": {
+      "scrollWidth": 1280,
+      "viewportWidth": 1280,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "wide": {
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     }
+    },
+    "blocked_external": []
+   },
+   "run_dir": "runs/cruip-landing",
+   "url": "http://127.0.0.1:3107/"
+  },
+  "cruip-open-react": {
+   "atypicality": {
+    "structure": 62.2,
+    "style": 62.4,
+    "visual": 91.6,
+    "copy": 92.3,
+    "total": 72.7
+   },
+   "nearest": {
+    "name": "cruip-landing",
+    "similarity": 49.6,
+    "layers": {
+     "structure": 64.8,
+     "style": 68.6,
+     "visual": 21.1,
+     "copy": 15.8
+    }
+   },
+   "similar_to": [
+    {
+     "name": "cruip-landing",
+     "similarity": 49.6
+    },
+    {
+     "name": "realize-me-landing",
+     "similarity": 36.1
+    },
+    {
+     "name": "vercel-blog-starter",
+     "similarity": 34.9
+    },
+    {
+     "name": "shadcn-taxonomy",
+     "similarity": 27.6
+    },
+    {
+     "name": "startbootstrap",
+     "similarity": 24.9
+    },
+    {
+     "name": "ixartz-landing",
+     "similarity": 22.5
+    },
+    {
+     "name": "vercel-saas-starter",
+     "similarity": 19.6
+    },
+    {
+     "name": "shadcn-next-template",
+     "similarity": 17.9
+    },
+    {
+     "name": "vercel-create-next-app",
+     "similarity": 12.7
+    }
+   ],
+   "vendi_contribution": 0.595,
+   "surprisal": {
+    "mean_bits": 1.87,
+    "max_bits": 3.46,
+    "normalized": 0.541,
+    "tokens": [
+     {
+      "token": "section : hero",
+      "pages": 9,
+      "of": 9,
+      "p": 0.909,
+      "bits": 0.14
+     },
+     {
+      "token": "section : pied de page",
+      "pages": 6,
+      "of": 9,
+      "p": 0.636,
+      "bits": 0.65
+     },
+     {
+      "token": "hero centré",
+      "pages": 5,
+      "of": 9,
+      "p": 0.545,
+      "bits": 0.87
+     },
+     {
+      "token": "section : contenu",
+      "pages": 5,
+      "of": 9,
+      "p": 0.545,
+      "bits": 0.87
+     },
+     {
+      "token": "police : inter",
+      "pages": 4,
+      "of": 9,
+      "p": 0.455,
+      "bits": 1.14
+     },
+     {
+      "token": "enchaînement : hero → grille de fonctionnalités",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "section : grille de fonctionnalités",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "dégradés",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "flou / glassmorphism",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "enchaînement : grille de fonctionnalités → contenu",
+      "pages": 1,
+      "of": 9,
+      "p": 0.182,
+      "bits": 2.46
+     },
+     {
+      "token": "section : texte + visuel",
+      "pages": 1,
+      "of": 9,
+      "p": 0.182,
+      "bits": 2.46
+     },
+     {
+      "token": "thème sombre",
+      "pages": 1,
+      "of": 9,
+      "p": 0.182,
+      "bits": 2.46
+     },
+     {
+      "token": "enchaînement : contenu → texte + visuel",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     },
+     {
+      "token": "enchaînement : texte + visuel → pied de page",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     },
+     {
+      "token": "rayon dominant : 9-16",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     }
+    ]
+   },
+   "copy_novelty": 0.769,
+   "cliches": [
+    "effortless",
+    "effortlessly",
+    "game-changer",
+    "in minutes",
+    "seamless",
+    "seamlessly",
+    "start building"
+   ],
+   "sequence": [
+    "hero",
+    "grille de fonctionnalités",
+    "contenu",
+    "contenu",
+    "texte + visuel",
+    "pied de page"
+   ],
+   "accent": null,
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "AI-driven tools for product teams"
+    },
+    {
+     "tag": "h2",
+     "text": "Map your product journey"
+    },
+    {
+     "tag": "h2",
+     "text": "Built for modern product teams"
+    },
+    {
+     "tag": "h3",
+     "text": "Project Milestones"
+    },
+    {
+     "tag": "h3",
+     "text": "Team Views"
+    },
+    {
+     "tag": "h3",
+     "text": "Advanced Search"
+    },
+    {
+     "tag": "h3",
+     "text": "Strategic Initiatives"
+    },
+    {
+     "tag": "h3",
+     "text": "Flexible Workflows"
+    },
+    {
+     "tag": "h3",
+     "text": "Unified Timeline"
+    },
+    {
+     "tag": "h2",
+     "text": "Don't take our word for it"
+    },
+    {
+     "tag": "h2",
+     "text": "Join the content-first platform"
+    },
+    {
+     "tag": "h3",
+     "text": "Product"
+    }
+   ],
+   "ctas": [
+    "Sign In",
+    "Register",
+    "Start Building ->",
+    "Schedule Demo",
+    "Watch Demo - 3:47",
+    "View All",
+    "Web Apps",
+    "eCommerce",
+    "Enteprise",
+    "Enteprise",
+    "Start Building ->",
+    "Schedule Demo"
+   ],
+   "z": 0.31,
+   "rank": 5,
+   "math_raw": 0.6712,
+   "math_score": 58.0,
+   "quality": {
+    "score": 85.0,
+    "gate": true,
+    "blocking": [],
+    "issues": [
+     "mobile : 29 cible(s) tactile(s) de moins de 24 px"
+    ],
+    "errors": [],
+    "contrast": {
+     "pass_rate": 0.999,
+     "checked_chars": 4002,
+     "unverifiable_chars": 222,
+     "worst": [
+      [
+       2.72,
+       "span",
+       14
+      ],
+      [
+       2.72,
+       "span",
+       14
+      ]
+     ]
+    },
+    "per_viewport": {
+     "mobile": {
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "tapTooSmallCount": 29,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "tablet": {
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "tapTooSmallCount": 29,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "desktop": {
+      "scrollWidth": 1280,
+      "viewportWidth": 1280,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "wide": {
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     }
+    },
+    "blocked_external": []
+   },
+   "run_dir": "runs/cruip-open-react",
+   "url": "http://127.0.0.1:3108/"
+  },
+  "ixartz-landing": {
+   "atypicality": {
+    "structure": 71.9,
+    "style": 65.0,
+    "visual": 76.1,
+    "copy": 85.8,
+    "total": 73.3
+   },
+   "nearest": {
+    "name": "vercel-blog-starter",
+    "similarity": 35.5,
+    "layers": {
+     "structure": 35.0,
+     "style": 44.2,
+     "visual": 30.8,
+     "copy": 26.8
+    }
+   },
+   "similar_to": [
+    {
+     "name": "vercel-blog-starter",
+     "similarity": 35.5
+    },
+    {
+     "name": "shadcn-taxonomy",
+     "similarity": 34.3
+    },
+    {
+     "name": "startbootstrap",
+     "similarity": 34.1
+    },
+    {
+     "name": "cruip-landing",
+     "similarity": 29.9
+    },
+    {
+     "name": "vercel-create-next-app",
+     "similarity": 25.1
+    },
+    {
+     "name": "cruip-open-react",
+     "similarity": 22.5
+    },
+    {
+     "name": "vercel-saas-starter",
+     "similarity": 21.5
+    },
+    {
+     "name": "shadcn-next-template",
+     "similarity": 19.1
+    },
+    {
+     "name": "realize-me-landing",
+     "similarity": 18.6
+    }
+   ],
+   "vendi_contribution": 0.674,
+   "surprisal": {
+    "mean_bits": 1.67,
+    "max_bits": 3.46,
+    "normalized": 0.482,
+    "tokens": [
+     {
+      "token": "section : hero",
+      "pages": 9,
+      "of": 9,
+      "p": 0.909,
+      "bits": 0.14
+     },
+     {
+      "token": "thème clair",
+      "pages": 7,
+      "of": 9,
+      "p": 0.727,
+      "bits": 0.46
+     },
+     {
+      "token": "peu ou pas de dégradés",
+      "pages": 6,
+      "of": 9,
+      "p": 0.636,
+      "bits": 0.65
+     },
+     {
+      "token": "section : pied de page",
+      "pages": 6,
+      "of": 9,
+      "p": 0.636,
+      "bits": 0.65
+     },
+     {
+      "token": "hero centré",
+      "pages": 5,
+      "of": 9,
+      "p": 0.545,
+      "bits": 0.87
+     },
+     {
+      "token": "section : contenu",
+      "pages": 5,
+      "of": 9,
+      "p": 0.545,
+      "bits": 0.87
+     },
+     {
+      "token": "enchaînement : contenu → pied de page",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "rayon dominant : 0",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "enchaînement : bande de logos → contenu",
+      "pages": 1,
+      "of": 9,
+      "p": 0.182,
+      "bits": 2.46
+     },
+     {
+      "token": "enchaînement : hero → bande de logos",
+      "pages": 1,
+      "of": 9,
+      "p": 0.182,
+      "bits": 2.46
+     },
+     {
+      "token": "section : bande de logos",
+      "pages": 1,
+      "of": 9,
+      "p": 0.182,
+      "bits": 2.46
+     },
+     {
+      "token": "accent : cyan",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     },
+     {
+      "token": "police : ui-sans-serif",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     }
+    ]
+   },
+   "copy_novelty": 0.589,
+   "cliches": [
+    "in seconds",
+    "lorem ipsum"
+   ],
+   "sequence": [
+    "hero",
+    "bande de logos",
+    "contenu",
+    "contenu",
+    "contenu",
+    "contenu",
+    "contenu",
+    "pied de page"
+   ],
+   "accent": "cyan",
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "The modern landing page for React developers"
+    },
+    {
+     "tag": "h2",
+     "text": "Sponsors"
+    },
+    {
+     "tag": "h2",
+     "text": "Your title here"
+    },
+    {
+     "tag": "h3",
+     "text": "Your title here"
+    },
+    {
+     "tag": "h3",
+     "text": "Your title here"
+    },
+    {
+     "tag": "h3",
+     "text": "Your title here"
+    }
+   ],
+   "ctas": [],
+   "z": 0.52,
+   "rank": 4,
+   "math_raw": 0.6577,
+   "math_score": 54.4,
+   "quality": {
+    "score": 69.8,
+    "gate": true,
+    "blocking": [],
+    "issues": [
+     "mobile : 12 cible(s) tactile(s) de moins de 24 px",
+     "contraste WCAG : 76.2 % du texte sous le seuil AA"
+    ],
+    "errors": [],
+    "contrast": {
+     "pass_rate": 0.2381,
+     "checked_chars": 1067,
+     "unverifiable_chars": 0,
+     "worst": [
+      [
+       2.38,
+       "div",
+       24
+      ],
+      [
+       2.53,
+       "a",
+       14
+      ],
+      [
+       2.53,
+       "span",
+       48
+      ],
+      [
+       2.63,
+       "div",
+       18
+      ],
+      [
+       2.63,
+       "div",
+       20
+      ]
+     ]
+    },
+    "per_viewport": {
+     "mobile": {
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "tapTooSmallCount": 12,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "tablet": {
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "tapTooSmallCount": 9,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "desktop": {
+      "scrollWidth": 1280,
+      "viewportWidth": 1280,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "wide": {
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     }
+    },
+    "blocked_external": []
+   },
+   "run_dir": "runs/ixartz-landing",
+   "url": "http://127.0.0.1:3109/"
+  },
+  "realize-me-landing": {
+   "atypicality": {
+    "structure": 65.6,
+    "style": 65.2,
+    "visual": 92.2,
+    "copy": 91.3,
+    "total": 74.6
+   },
+   "nearest": {
+    "name": "cruip-landing",
+    "similarity": 36.4,
+    "layers": {
+     "structure": 35.3,
+     "style": 64.3,
+     "visual": 15.9,
+     "copy": 11.9
+    }
+   },
+   "similar_to": [
+    {
+     "name": "cruip-landing",
+     "similarity": 36.4
+    },
+    {
+     "name": "cruip-open-react",
+     "similarity": 36.1
+    },
+    {
+     "name": "startbootstrap",
+     "similarity": 26.2
+    },
+    {
+     "name": "vercel-saas-starter",
+     "similarity": 25.8
+    },
+    {
+     "name": "shadcn-taxonomy",
+     "similarity": 24.3
+    },
+    {
+     "name": "vercel-blog-starter",
+     "similarity": 24.2
+    },
+    {
+     "name": "vercel-create-next-app",
+     "similarity": 19.0
+    },
+    {
+     "name": "ixartz-landing",
+     "similarity": 18.6
+    },
+    {
+     "name": "shadcn-next-template",
+     "similarity": 18.1
+    }
+   ],
+   "vendi_contribution": 0.699,
+   "surprisal": {
+    "mean_bits": 1.98,
+    "max_bits": 3.46,
+    "normalized": 0.573,
+    "tokens": [
+     {
+      "token": "section : hero",
+      "pages": 9,
+      "of": 9,
+      "p": 0.909,
+      "bits": 0.14
+     },
+     {
+      "token": "section : pied de page",
+      "pages": 6,
+      "of": 9,
+      "p": 0.636,
+      "bits": 0.65
+     },
+     {
+      "token": "hero centré",
+      "pages": 5,
+      "of": 9,
+      "p": 0.545,
+      "bits": 0.87
+     },
+     {
+      "token": "section : contenu",
+      "pages": 5,
+      "of": 9,
+      "p": 0.545,
+      "bits": 0.87
+     },
+     {
+      "token": "enchaînement : hero → grille de fonctionnalités",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "section : grille de fonctionnalités",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "dégradés",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "enchaînement : contenu → pied de page",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "flou / glassmorphism",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "rayon dominant : pilule/17+",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "section : texte + visuel",
+      "pages": 1,
+      "of": 9,
+      "p": 0.182,
+      "bits": 2.46
+     },
+     {
+      "token": "thème sombre",
+      "pages": 1,
+      "of": 9,
+      "p": 0.182,
+      "bits": 2.46
+     },
+     {
+      "token": "accent : jaune",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     },
+     {
+      "token": "enchaînement : grille de fonctionnalités → texte + visuel",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     },
+     {
+      "token": "enchaînement : texte + visuel → contenu",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     },
+     {
+      "token": "police : kalam",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     }
+    ]
+   },
+   "copy_novelty": 0.852,
+   "cliches": [],
+   "sequence": [
+    "hero",
+    "grille de fonctionnalités",
+    "grille de fonctionnalités",
+    "texte + visuel",
+    "contenu",
+    "pied de page"
+   ],
+   "accent": "jaune",
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "Realize-Me"
+    },
+    {
+     "tag": "h2",
+     "text": "Ton kit de démarrage IA"
+    },
+    {
+     "tag": "h3",
+     "text": "Générateur d'idées"
+    },
+    {
+     "tag": "h3",
+     "text": "Cahier des charges auto"
+    },
+    {
+     "tag": "h3",
+     "text": "Nom intelligent"
+    },
+    {
+     "tag": "h3",
+     "text": "Export PDF/Notion"
+    },
+    {
+     "tag": "h2",
+     "text": "3 étapes pour réaliser ton projet"
+    },
+    {
+     "tag": "h3",
+     "text": "1. Définis ton univers"
+    },
+    {
+     "tag": "h3",
+     "text": "2. Laisse l'IA structurer"
+    },
+    {
+     "tag": "h3",
+     "text": "3. Exporte et go !"
+    },
+    {
+     "tag": "h2",
+     "text": "Le déclic qui change tout"
+    },
+    {
+     "tag": "h3",
+     "text": "Sans Realize-Me"
+    }
+   ],
+   "ctas": [
+    "Icône décorative d'ampoule"
+   ],
+   "z": 0.97,
+   "rank": 2,
+   "math_raw": 0.6941,
+   "math_score": 64.1,
+   "quality": {
+    "score": 100.0,
+    "gate": true,
+    "blocking": [],
+    "issues": [],
+    "errors": [],
+    "contrast": {
+     "pass_rate": 1.0,
+     "checked_chars": 1482,
+     "unverifiable_chars": 0,
+     "worst": []
+    },
+    "per_viewport": {
+     "mobile": {
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "tablet": {
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "desktop": {
+      "scrollWidth": 1280,
+      "viewportWidth": 1280,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "wide": {
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     }
+    },
+    "blocked_external": []
+   },
+   "run_dir": "runs/realize-me-landing",
+   "url": "http://127.0.0.1:3101/"
+  },
+  "shadcn-next-template": {
+   "atypicality": {
+    "structure": 82.2,
+    "style": 53.2,
+    "visual": 76.6,
+    "copy": 87.9,
+    "total": 73.8
+   },
+   "nearest": {
+    "name": "shadcn-taxonomy",
+    "similarity": 41.4,
+    "layers": {
+     "structure": 37.4,
+     "style": 62.0,
+     "visual": 43.6,
+     "copy": 16.1
+    }
+   },
+   "similar_to": [
+    {
+     "name": "shadcn-taxonomy",
+     "similarity": 41.4
+    },
+    {
+     "name": "vercel-saas-starter",
+     "similarity": 40.2
+    },
+    {
+     "name": "vercel-create-next-app",
+     "similarity": 32.3
+    },
+    {
+     "name": "vercel-blog-starter",
+     "similarity": 24.6
+    },
+    {
+     "name": "startbootstrap",
+     "similarity": 21.7
+    },
+    {
+     "name": "cruip-landing",
+     "similarity": 20.2
+    },
+    {
+     "name": "ixartz-landing",
+     "similarity": 19.1
+    },
+    {
+     "name": "realize-me-landing",
+     "similarity": 18.1
+    },
+    {
+     "name": "cruip-open-react",
+     "similarity": 17.9
+    }
+   ],
+   "vendi_contribution": 0.652,
+   "surprisal": {
+    "mean_bits": 1.08,
+    "max_bits": 3.46,
+    "normalized": 0.312,
+    "tokens": [
+     {
+      "token": "section : hero",
+      "pages": 9,
+      "of": 9,
+      "p": 0.909,
+      "bits": 0.14
+     },
+     {
+      "token": "thème clair",
+      "pages": 7,
+      "of": 9,
+      "p": 0.727,
+      "bits": 0.46
+     },
+     {
+      "token": "peu ou pas de dégradés",
+      "pages": 6,
+      "of": 9,
+      "p": 0.636,
+      "bits": 0.65
+     },
+     {
+      "token": "police : inter",
+      "pages": 4,
+      "of": 9,
+      "p": 0.455,
+      "bits": 1.14
+     },
+     {
+      "token": "enchaînement : navigation → hero",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "hero aligné à gauche",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "section : navigation",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "rayon dominant : 5-8",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     }
+    ]
+   },
+   "copy_novelty": 0.39,
+   "cliches": [
+    "beautifully designed",
+    "open source"
+   ],
+   "sequence": [
+    "navigation",
+    "hero"
+   ],
+   "accent": null,
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "Beautifully designed components built with Radix UI and Tailwind CSS."
+    }
+   ],
+   "ctas": [
+    "Toggle theme"
+   ],
+   "z": 0.69,
+   "rank": 3,
+   "math_raw": 0.6102,
+   "math_score": 41.7,
+   "quality": {
+    "score": 100.0,
+    "gate": true,
+    "blocking": [],
+    "issues": [],
+    "errors": [],
+    "contrast": {
+     "pass_rate": 1.0,
+     "checked_chars": 249,
+     "unverifiable_chars": 0,
+     "worst": []
+    },
+    "per_viewport": {
+     "mobile": {
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "tablet": {
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "desktop": {
+      "scrollWidth": 1280,
+      "viewportWidth": 1280,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "wide": {
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     }
+    },
+    "blocked_external": []
+   },
+   "run_dir": "runs/shadcn-next-template",
+   "url": "http://127.0.0.1:3102/"
+  },
+  "shadcn-taxonomy": {
+   "atypicality": {
+    "structure": 60.7,
+    "style": 54.5,
+    "visual": 72.4,
+    "copy": 85.5,
+    "total": 65.6
+   },
+   "nearest": {
+    "name": "shadcn-next-template",
+    "similarity": 41.4,
+    "layers": {
+     "structure": 37.4,
+     "style": 62.0,
+     "visual": 43.6,
+     "copy": 16.1
+    }
+   },
+   "similar_to": [
+    {
+     "name": "shadcn-next-template",
+     "similarity": 41.4
+    },
+    {
+     "name": "startbootstrap",
+     "similarity": 41.4
+    },
+    {
+     "name": "vercel-saas-starter",
+     "similarity": 40.5
+    },
+    {
+     "name": "cruip-landing",
+     "similarity": 36.3
+    },
+    {
+     "name": "vercel-blog-starter",
+     "similarity": 35.6
+    },
+    {
+     "name": "ixartz-landing",
+     "similarity": 34.3
+    },
+    {
+     "name": "vercel-create-next-app",
+     "similarity": 28.5
+    },
+    {
+     "name": "cruip-open-react",
+     "similarity": 27.6
+    },
+    {
+     "name": "realize-me-landing",
+     "similarity": 24.3
+    }
+   ],
+   "vendi_contribution": 0.467,
+   "surprisal": {
+    "mean_bits": 1.24,
+    "max_bits": 3.46,
+    "normalized": 0.359,
+    "tokens": [
+     {
+      "token": "section : hero",
+      "pages": 9,
+      "of": 9,
+      "p": 0.909,
+      "bits": 0.14
+     },
+     {
+      "token": "thème clair",
+      "pages": 7,
+      "of": 9,
+      "p": 0.727,
+      "bits": 0.46
+     },
+     {
+      "token": "peu ou pas de dégradés",
+      "pages": 6,
+      "of": 9,
+      "p": 0.636,
+      "bits": 0.65
+     },
+     {
+      "token": "section : pied de page",
+      "pages": 6,
+      "of": 9,
+      "p": 0.636,
+      "bits": 0.65
+     },
+     {
+      "token": "hero centré",
+      "pages": 5,
+      "of": 9,
+      "p": 0.545,
+      "bits": 0.87
+     },
+     {
+      "token": "section : contenu",
+      "pages": 5,
+      "of": 9,
+      "p": 0.545,
+      "bits": 0.87
+     },
+     {
+      "token": "police : inter",
+      "pages": 4,
+      "of": 9,
+      "p": 0.455,
+      "bits": 1.14
+     },
+     {
+      "token": "enchaînement : navigation → hero",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "section : navigation",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "enchaînement : contenu → pied de page",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "rayon dominant : 5-8",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "enchaînement : hero → contenu",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     }
+    ]
+   },
+   "copy_novelty": 0.634,
+   "cliches": [
+    "open source"
+   ],
+   "sequence": [
+    "navigation",
+    "hero",
+    "contenu",
+    "contenu",
+    "pied de page"
+   ],
+   "accent": null,
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "An example app built using Next.js 13 server components."
+    },
+    {
+     "tag": "h2",
+     "text": "Features"
+    },
+    {
+     "tag": "h3",
+     "text": "Next.js 13"
+    },
+    {
+     "tag": "h3",
+     "text": "React 18"
+    },
+    {
+     "tag": "h3",
+     "text": "Database"
+    },
+    {
+     "tag": "h3",
+     "text": "Components"
+    },
+    {
+     "tag": "h3",
+     "text": "Authentication"
+    },
+    {
+     "tag": "h3",
+     "text": "Subscriptions"
+    },
+    {
+     "tag": "h2",
+     "text": "Proudly Open Source"
+    }
+   ],
+   "ctas": [
+    "Toggle theme"
+   ],
+   "z": -2.18,
+   "rank": 10,
+   "math_raw": 0.5669,
+   "math_score": 30.2,
+   "quality": {
+    "score": 100.0,
+    "gate": true,
+    "blocking": [],
+    "issues": [],
+    "errors": [],
+    "contrast": {
+     "pass_rate": 1.0,
+     "checked_chars": 1099,
+     "unverifiable_chars": 0,
+     "worst": []
+    },
+    "per_viewport": {
+     "mobile": {
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "tablet": {
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "desktop": {
+      "scrollWidth": 1280,
+      "viewportWidth": 1280,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "wide": {
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     }
+    },
+    "blocked_external": [
+     "va.vercel-scripts.com"
+    ]
+   },
+   "run_dir": "runs/shadcn-taxonomy",
+   "url": "http://127.0.0.1:3103/"
+  },
+  "startbootstrap": {
+   "atypicality": {
+    "structure": 65.2,
+    "style": 63.0,
+    "visual": 82.6,
+    "copy": 87.2,
+    "total": 71.5
+   },
+   "nearest": {
+    "name": "shadcn-taxonomy",
+    "similarity": 41.4,
+    "layers": {
+     "structure": 49.6,
+     "style": 54.1,
+     "visual": 30.2,
+     "copy": 16.6
+    }
+   },
+   "similar_to": [
+    {
+     "name": "shadcn-taxonomy",
+     "similarity": 41.4
+    },
+    {
+     "name": "ixartz-landing",
+     "similarity": 34.1
+    },
+    {
+     "name": "vercel-saas-starter",
+     "similarity": 33.5
+    },
+    {
+     "name": "vercel-blog-starter",
+     "similarity": 27.3
+    },
+    {
+     "name": "realize-me-landing",
+     "similarity": 26.2
+    },
+    {
+     "name": "cruip-landing",
+     "similarity": 25.6
+    },
+    {
+     "name": "cruip-open-react",
+     "similarity": 24.9
+    },
+    {
+     "name": "shadcn-next-template",
+     "similarity": 21.7
+    },
+    {
+     "name": "vercel-create-next-app",
+     "similarity": 21.3
+    }
+   ],
+   "vendi_contribution": 0.636,
+   "surprisal": {
+    "mean_bits": 2.0,
+    "max_bits": 3.46,
+    "normalized": 0.579,
+    "tokens": [
+     {
+      "token": "section : hero",
+      "pages": 9,
+      "of": 9,
+      "p": 0.909,
+      "bits": 0.14
+     },
+     {
+      "token": "thème clair",
+      "pages": 7,
+      "of": 9,
+      "p": 0.727,
+      "bits": 0.46
+     },
+     {
+      "token": "peu ou pas de dégradés",
+      "pages": 6,
+      "of": 9,
+      "p": 0.636,
+      "bits": 0.65
+     },
+     {
+      "token": "section : pied de page",
+      "pages": 6,
+      "of": 9,
+      "p": 0.636,
+      "bits": 0.65
+     },
+     {
+      "token": "hero centré",
+      "pages": 5,
+      "of": 9,
+      "p": 0.545,
+      "bits": 0.87
+     },
+     {
+      "token": "section : contenu",
+      "pages": 5,
+      "of": 9,
+      "p": 0.545,
+      "bits": 0.87
+     },
+     {
+      "token": "enchaînement : hero → grille de fonctionnalités",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "enchaînement : navigation → hero",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "section : grille de fonctionnalités",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "section : navigation",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "rayon dominant : 5-8",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "enchaînement : grille de fonctionnalités → contenu",
+      "pages": 1,
+      "of": 9,
+      "p": 0.182,
+      "bits": 2.46
+     },
+     {
+      "token": "accent : bleu",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     },
+     {
+      "token": "enchaînement : contenu → témoignages",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     },
+     {
+      "token": "enchaînement : formulaire → pied de page",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     },
+     {
+      "token": "enchaînement : témoignages → formulaire",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     },
+     {
+      "token": "police : lato",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     },
+     {
+      "token": "section : formulaire",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     },
+     {
+      "token": "section : témoignages",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     }
+    ]
+   },
+   "copy_novelty": 0.691,
+   "cliches": [
+    "easy to use",
+    "fully responsive",
+    "ready to get started",
+    "what people are saying"
+   ],
+   "sequence": [
+    "navigation",
+    "hero",
+    "grille de fonctionnalités",
+    "contenu",
+    "témoignages",
+    "formulaire",
+    "pied de page"
+   ],
+   "accent": "bleu",
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "Generate more leads with a professional landing page!"
+    },
+    {
+     "tag": "h3",
+     "text": "Fully Responsive"
+    },
+    {
+     "tag": "h3",
+     "text": "Bootstrap 5 Ready"
+    },
+    {
+     "tag": "h3",
+     "text": "Easy to Use"
+    },
+    {
+     "tag": "h2",
+     "text": "Fully Responsive Design"
+    },
+    {
+     "tag": "h2",
+     "text": "Updated For Bootstrap 5"
+    },
+    {
+     "tag": "h2",
+     "text": "Easy to Use & Customize"
+    },
+    {
+     "tag": "h2",
+     "text": "What people are saying..."
+    },
+    {
+     "tag": "h2",
+     "text": "Ready to get started? Sign up now!"
+    }
+   ],
+   "ctas": [
+    "Sign Up",
+    "Submit",
+    "Submit"
+   ],
+   "z": -0.11,
+   "rank": 6,
+   "math_raw": 0.6742,
+   "math_score": 58.8,
+   "quality": {
+    "score": 87.4,
+    "gate": true,
+    "blocking": [],
+    "issues": [
+     "mobile : 4 cible(s) tactile(s) de moins de 24 px",
+     "contraste WCAG : 3.1 % du texte sous le seuil AA"
+    ],
+    "errors": [],
+    "contrast": {
+     "pass_rate": 0.969,
+     "checked_chars": 1226,
+     "unverifiable_chars": 87,
+     "worst": [
+      [
+       4.39,
+       "a",
+       16
+      ],
+      [
+       4.39,
+       "a",
+       16
+      ],
+      [
+       4.39,
+       "a",
+       16
+      ],
+      [
+       4.39,
+       "a",
+       16
+      ]
+     ]
+    },
+    "per_viewport": {
+     "mobile": {
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "tapTooSmallCount": 4,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "tablet": {
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "tapTooSmallCount": 4,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "desktop": {
+      "scrollWidth": 1280,
+      "viewportWidth": 1280,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "wide": {
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     }
+    },
+    "blocked_external": [
+     "cdn.jsdelivr.net",
+     "cdn.startbootstrap.com",
+     "fonts.googleapis.com"
+    ]
+   },
+   "run_dir": "runs/startbootstrap",
+   "url": "http://127.0.0.1:8801/index.html"
+  },
+  "vercel-blog-starter": {
+   "atypicality": {
+    "structure": 69.6,
+    "style": 54.4,
+    "visual": 77.7,
+    "copy": 86.0,
+    "total": 69.5
+   },
+   "nearest": {
+    "name": "vercel-create-next-app",
+    "similarity": 36.6,
+    "layers": {
+     "structure": 36.2,
+     "style": 49.1,
+     "visual": 44.3,
+     "copy": 12.7
+    }
+   },
+   "similar_to": [
+    {
+     "name": "vercel-create-next-app",
+     "similarity": 36.6
+    },
+    {
+     "name": "shadcn-taxonomy",
+     "similarity": 35.6
+    },
+    {
+     "name": "ixartz-landing",
+     "similarity": 35.5
+    },
+    {
+     "name": "cruip-open-react",
+     "similarity": 34.9
+    },
+    {
+     "name": "cruip-landing",
+     "similarity": 28.7
+    },
+    {
+     "name": "startbootstrap",
+     "similarity": 27.3
+    },
+    {
+     "name": "vercel-saas-starter",
+     "similarity": 26.9
+    },
+    {
+     "name": "shadcn-next-template",
+     "similarity": 24.6
+    },
+    {
+     "name": "realize-me-landing",
+     "similarity": 24.2
+    }
+   ],
+   "vendi_contribution": 0.588,
+   "surprisal": {
+    "mean_bits": 1.23,
+    "max_bits": 3.46,
+    "normalized": 0.355,
+    "tokens": [
+     {
+      "token": "section : hero",
+      "pages": 9,
+      "of": 9,
+      "p": 0.909,
+      "bits": 0.14
+     },
+     {
+      "token": "thème clair",
+      "pages": 7,
+      "of": 9,
+      "p": 0.727,
+      "bits": 0.46
+     },
+     {
+      "token": "peu ou pas de dégradés",
+      "pages": 6,
+      "of": 9,
+      "p": 0.636,
+      "bits": 0.65
+     },
+     {
+      "token": "section : pied de page",
+      "pages": 6,
+      "of": 9,
+      "p": 0.636,
+      "bits": 0.65
+     },
+     {
+      "token": "police : inter",
+      "pages": 4,
+      "of": 9,
+      "p": 0.455,
+      "bits": 1.14
+     },
+     {
+      "token": "hero aligné à gauche",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "rayon dominant : 0",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "enchaînement : hero → pied de page",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     }
+    ]
+   },
+   "copy_novelty": 0.598,
+   "cliches": [
+    "lorem ipsum"
+   ],
+   "sequence": [
+    "hero",
+    "pied de page"
+   ],
+   "accent": null,
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "Blog."
+    },
+    {
+     "tag": "h3",
+     "text": "Dynamic Routing and Static Generation"
+    },
+    {
+     "tag": "h2",
+     "text": "More Stories"
+    },
+    {
+     "tag": "h3",
+     "text": "Learn How to Pre-render Pages Using Static Generation with Next.js"
+    },
+    {
+     "tag": "h3",
+     "text": "Preview Mode for Static Generation"
+    },
+    {
+     "tag": "h3",
+     "text": "Statically Generated with Next.js."
+    }
+   ],
+   "ctas": [],
+   "z": -0.81,
+   "rank": 9,
+   "math_raw": 0.593,
+   "math_score": 37.1,
+   "quality": {
+    "score": 100.0,
+    "gate": true,
+    "blocking": [],
+    "issues": [],
+    "errors": [],
+    "contrast": {
+     "pass_rate": 1.0,
+     "checked_chars": 1130,
+     "unverifiable_chars": 0,
+     "worst": []
+    },
+    "per_viewport": {
+     "mobile": {
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "tablet": {
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "desktop": {
+      "scrollWidth": 1280,
+      "viewportWidth": 1280,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "wide": {
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     }
+    },
+    "blocked_external": []
+   },
+   "run_dir": "runs/vercel-blog-starter",
+   "url": "http://127.0.0.1:3105/"
+  },
+  "vercel-create-next-app": {
+   "atypicality": {
+    "structure": 79.4,
+    "style": 61.3,
+    "visual": 79.5,
+    "copy": 90.2,
+    "total": 76.1
+   },
+   "nearest": {
+    "name": "vercel-blog-starter",
+    "similarity": 36.6,
+    "layers": {
+     "structure": 36.2,
+     "style": 49.1,
+     "visual": 44.3,
+     "copy": 12.7
+    }
+   },
+   "similar_to": [
+    {
+     "name": "vercel-blog-starter",
+     "similarity": 36.6
+    },
+    {
+     "name": "shadcn-next-template",
+     "similarity": 32.3
+    },
+    {
+     "name": "shadcn-taxonomy",
+     "similarity": 28.5
+    },
+    {
+     "name": "ixartz-landing",
+     "similarity": 25.1
+    },
+    {
+     "name": "vercel-saas-starter",
+     "similarity": 24.8
+    },
+    {
+     "name": "startbootstrap",
+     "similarity": 21.3
+    },
+    {
+     "name": "realize-me-landing",
+     "similarity": 19.0
+    },
+    {
+     "name": "cruip-landing",
+     "similarity": 14.3
+    },
+    {
+     "name": "cruip-open-react",
+     "similarity": 12.7
+    }
+   ],
+   "vendi_contribution": 0.716,
+   "surprisal": {
+    "mean_bits": 1.34,
+    "max_bits": 3.46,
+    "normalized": 0.387,
+    "tokens": [
+     {
+      "token": "section : hero",
+      "pages": 9,
+      "of": 9,
+      "p": 0.909,
+      "bits": 0.14
+     },
+     {
+      "token": "thème clair",
+      "pages": 7,
+      "of": 9,
+      "p": 0.727,
+      "bits": 0.46
+     },
+     {
+      "token": "peu ou pas de dégradés",
+      "pages": 6,
+      "of": 9,
+      "p": 0.636,
+      "bits": 0.65
+     },
+     {
+      "token": "hero aligné à gauche",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "rayon dominant : 0",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "police : geist",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     }
+    ]
+   },
+   "copy_novelty": 0.444,
+   "cliches": [],
+   "sequence": [
+    "hero"
+   ],
+   "accent": null,
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "To get started, edit the page.tsx file."
+    }
+   ],
+   "ctas": [],
+   "z": 1.5,
+   "rank": 1,
+   "math_raw": 0.6488,
+   "math_score": 52.0,
+   "quality": {
+    "score": 95.0,
+    "gate": true,
+    "blocking": [],
+    "issues": [
+     "1 erreur(s) JavaScript / console"
+    ],
+    "errors": [
+     "console: Received `%s` for a non-boolean attribute `%s`.\n\nIf you want to write it to the DOM, pass a string instead: %s=\"%s\" or %s={value.toString()}. true preload preload true preload"
+    ],
+    "contrast": {
+     "pass_rate": 1.0,
+     "checked_chars": 156,
+     "unverifiable_chars": 0,
+     "worst": []
+    },
+    "per_viewport": {
+     "mobile": {
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "tablet": {
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "desktop": {
+      "scrollWidth": 1280,
+      "viewportWidth": 1280,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "wide": {
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     }
+    },
+    "blocked_external": []
+   },
+   "run_dir": "runs/vercel-create-next-app",
+   "url": "http://127.0.0.1:3106/"
+  },
+  "vercel-saas-starter": {
+   "atypicality": {
+    "structure": 70.9,
+    "style": 56.8,
+    "visual": 79.4,
+    "copy": 86.0,
+    "total": 71.0
+   },
+   "nearest": {
+    "name": "shadcn-taxonomy",
+    "similarity": 40.5,
+    "layers": {
+     "structure": 46.5,
+     "style": 51.2,
+     "visual": 32.6,
+     "copy": 19.8
+    }
+   },
+   "similar_to": [
+    {
+     "name": "shadcn-taxonomy",
+     "similarity": 40.5
+    },
+    {
+     "name": "shadcn-next-template",
+     "similarity": 40.2
+    },
+    {
+     "name": "startbootstrap",
+     "similarity": 33.5
+    },
+    {
+     "name": "cruip-landing",
+     "similarity": 28.5
+    },
+    {
+     "name": "vercel-blog-starter",
+     "similarity": 26.9
+    },
+    {
+     "name": "realize-me-landing",
+     "similarity": 25.8
+    },
+    {
+     "name": "vercel-create-next-app",
+     "similarity": 24.8
+    },
+    {
+     "name": "ixartz-landing",
+     "similarity": 21.5
+    },
+    {
+     "name": "cruip-open-react",
+     "similarity": 19.6
+    }
+   ],
+   "vendi_contribution": 0.61,
+   "surprisal": {
+    "mean_bits": 1.79,
+    "max_bits": 3.46,
+    "normalized": 0.517,
+    "tokens": [
+     {
+      "token": "section : hero",
+      "pages": 9,
+      "of": 9,
+      "p": 0.909,
+      "bits": 0.14
+     },
+     {
+      "token": "thème clair",
+      "pages": 7,
+      "of": 9,
+      "p": 0.727,
+      "bits": 0.46
+     },
+     {
+      "token": "peu ou pas de dégradés",
+      "pages": 6,
+      "of": 9,
+      "p": 0.636,
+      "bits": 0.65
+     },
+     {
+      "token": "enchaînement : hero → grille de fonctionnalités",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "enchaînement : navigation → hero",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "hero aligné à gauche",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "section : grille de fonctionnalités",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "section : navigation",
+      "pages": 3,
+      "of": 9,
+      "p": 0.364,
+      "bits": 1.46
+     },
+     {
+      "token": "rayon dominant : pilule/17+",
+      "pages": 2,
+      "of": 9,
+      "p": 0.273,
+      "bits": 1.87
+     },
+     {
+      "token": "section : appel à l'action",
+      "pages": 1,
+      "of": 9,
+      "p": 0.182,
+      "bits": 2.46
+     },
+     {
+      "token": "enchaînement : grille de fonctionnalités → appel à l'action",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     },
+     {
+      "token": "police : manrope",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     },
+     {
+      "token": "police : ui-monospace",
+      "pages": 0,
+      "of": 9,
+      "p": 0.091,
+      "bits": 3.46
+     }
+    ]
+   },
+   "copy_novelty": 0.61,
+   "cliches": [
+    "everything you need",
+    "seamless"
+   ],
+   "sequence": [
+    "navigation",
+    "hero",
+    "grille de fonctionnalités",
+    "appel à l'action"
+   ],
+   "accent": null,
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "Build Your SaaS Faster Than Ever"
+    },
+    {
+     "tag": "h2",
+     "text": "Next.js and React"
+    },
+    {
+     "tag": "h2",
+     "text": "Postgres and Drizzle ORM"
+    },
+    {
+     "tag": "h2",
+     "text": "Stripe Integration"
+    },
+    {
+     "tag": "h2",
+     "text": "Ready to launch your SaaS?"
+    }
+   ],
+   "ctas": [
+    "Deploy your own",
+    "Copy to clipboard",
+    "View the code"
+   ],
+   "z": -0.29,
+   "rank": 7,
+   "math_raw": 0.6521,
+   "math_score": 52.9,
+   "quality": {
+    "score": 90.6,
+    "gate": true,
+    "blocking": [],
+    "issues": [
+     "mobile : 3 cible(s) tactile(s) de moins de 24 px",
+     "contraste WCAG : 1.9 % du texte sous le seuil AA"
+    ],
+    "errors": [],
+    "contrast": {
+     "pass_rate": 0.9808,
+     "checked_chars": 833,
+     "unverifiable_chars": 0,
+     "worst": [
+      [
+       2.81,
+       "span",
+       60
+      ]
+     ]
+    },
+    "per_viewport": {
+     "mobile": {
+      "scrollWidth": 375,
+      "viewportWidth": 375,
+      "tapTooSmallCount": 3,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "tablet": {
+      "scrollWidth": 768,
+      "viewportWidth": 768,
+      "tapTooSmallCount": 3,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "desktop": {
+      "scrollWidth": 1280,
+      "viewportWidth": 1280,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     },
+     "wide": {
+      "scrollWidth": 1920,
+      "viewportWidth": 1920,
+      "tapTooSmallCount": 0,
+      "tinyText": 0,
+      "metaViewport": true
+     }
+    },
+    "blocked_external": []
+   },
+   "run_dir": "runs/vercel-saas-starter",
+   "url": "http://127.0.0.1:3104/"
+  }
+ }
+}

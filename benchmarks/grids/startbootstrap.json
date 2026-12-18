@@ -1,0 +1,83 @@
+{
+ "rubric_version": "1.0",
+ "page": "startbootstrap",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": "Titre centré + champ e-mail, sans pastille ni double bouton."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "logo_strip": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "icon_cards": {
+   "value": "présent",
+   "evidence": "3 blocs « Fully Responsive / Bootstrap 5 Ready / Easy to Use » icône + titre + texte."
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "présent",
+   "evidence": "« Ready to get started? Sign up now! » avant le pied de page."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": "Lato déclarée par le thème."
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "présent",
+   "evidence": "« Generate more leads with a professional landing page! »"
+  },
+  "vague_cta": {
+   "value": "présent",
+   "evidence": "« Submit », « Sign Up »."
+  },
+  "thin_testimonials": {
+   "value": "présent",
+   "evidence": "Prénoms seuls (« Margaret E. ») et phrases vagues (« This is fantastic! »)."
+  },
+  "placeholder": {
+   "value": "présent",
+   "evidence": "« © Your Website 2023 »."
+  }
+ },
+ "distinctive": []
+}

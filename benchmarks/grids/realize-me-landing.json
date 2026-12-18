@@ -1,0 +1,96 @@
+{
+ "rubric_version": "1.0",
+ "page": "realize-me-landing",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": "Hero centré mais sans pastille et avec un seul bouton (« Démarre ton projet »)."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": "Titre « Realize-Me » en blanc uni."
+  },
+  "floating_mockup": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "logo_strip": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "icon_cards": {
+   "value": "incertain",
+   "evidence": "« Ton kit de démarrage IA » : 4 cartes icône + titre + 2 lignes, mais bordures pointillées et légèrement inclinées (style croquis voulu)."
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "présent",
+   "evidence": "Bloc « Ton projet t'attend. Prêt à le faire naître ? » + bouton « Je démarre maintenant » juste avant le pied de page."
+  },
+  "same_rhythm": {
+   "value": "présent",
+   "evidence": "Chaque section : titre h2 centré + trait de soulignement coloré + contenu centré (kit, 3 étapes, déclic, CTA)."
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": "Police Kalam (manuscrite) déclarée via next/font : choix délibéré."
+  },
+  "violet_accent": {
+   "value": "présent",
+   "evidence": "Fond en dégradé violet sombre (hero, kit, « déclic ») typique des landings IA."
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "présent",
+   "evidence": "Rectangle flou derrière le titre et points lumineux décoratifs dans le hero."
+  },
+  "emoji_icons": {
+   "value": "présent",
+   "evidence": "Emoji dans les boutons et notes : « ✨ », « 💡 », « 📋 », « ⚡ »."
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "incertain",
+   "evidence": "« Donne vie à tes idées » : formule assez générique, mais le nom produit porte le titre."
+  },
+  "vague_cta": {
+   "value": "présent",
+   "evidence": "« Démarre ton projet » / « Je démarre maintenant » : variantes de « Commencer », sans bénéfice précis."
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Post-it inclinés (« Idée 💡 », « Projet ? », « Plan 📋 ») autour du titre",
+   "evidence": "hero, notes jaune/rose/vert positionnées autour du h1"
+  },
+  {
+   "choice": "Esthétique « croquis » : bordures pointillées et cartes légèrement tournées",
+   "evidence": "cartes du kit, étapes 1-2-3, bloc CTA"
+  },
+  {
+   "choice": "Comparatif « Sans / Avec Realize-Me » rouge / vert",
+   "evidence": "section « Le déclic qui change tout »"
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+#!/usr/bin/env python3
+"""
+probe.py — Étape 1 du skill : rendre la page dans un vrai Chrome et mesurer.
+
+  1. Qualité & responsive (4 largeurs d'écran) : débordement horizontal,
+     meta viewport, erreurs JS, images cassées, cibles tactiles, petits textes,
+     contraste WCAG.
+  2. Extraction des « empreintes » utilisées par les maths (originality.py) :
+     structure (sections + carte des blocs), style (polices, palette, rayons,
+     ombres, dégradés), texte (copywriting), captures d'écran.
+
+Usage :
+  python probe.py URL --name NOM --out DOSSIER [--allow-external]
+
+Par défaut, toutes les requêtes hors localhost / 127.0.0.1 / file:// sont
+bloquées : la mesure est reproductible et ne dépend pas du réseau.
+"""
+import argparse, json, os, sys, time
+from pathlib import Path
+from urllib.parse import urlparse
+
+VIEWPORTS = [  # (nom, largeur, hauteur, mobile ?)
+    ("mobile", 375, 812, True),
+    ("tablet", 768, 1024, True),
+    ("desktop", 1280, 800, False),
+    ("wide", 1920, 1080, False),
+]
+MAX_SHOT_HEIGHT = 9000  # px, pour éviter des captures géantes
+
+QUALITY_JS = r"""
+(isMobile) => {
+  const vw = window.innerWidth;
+  const out = {};
+  const de = document.documentElement;
+  out.scrollWidth = Math.max(de.scrollWidth, document.body ? document.body.scrollWidth : 0);
+  out.viewportWidth = vw;
+  out.metaViewport = !!document.querySelector('meta[name="viewport"]');
+  const visible = (el) => {
+    const r = el.getBoundingClientRect();
+    if (r.width < 1 || r.height < 1) return false;
+    const cs = getComputedStyle(el);
+    return cs.visibility !== 'hidden' && cs.display !== 'none' && parseFloat(cs.opacity) > 0.05;
+  };
+  const clipped = (el) => {
+    let p = el.parentElement;
+    while (p && p !== document.body) {
+      const ox = getComputedStyle(p).overflowX;
+      if (ox === 'hidden' || ox === 'clip' || ox === 'auto' || ox === 'scroll') return true;
+      p = p.parentElement;
+    }
+    return false;
+  };
+  const sel = (el) => {
+    let s = el.tagName.toLowerCase();
+    if (el.id) s += '#' + el.id;
+    const c = (typeof el.className === 'string') ? el.className.trim().split(/\s+/).slice(0, 3).join('.') : '';
+    if (c) s += '.' + c;
+    return s.slice(0, 90);
+  };
+  // éléments qui dépassent à droite (et ne sont pas rognés par un parent)
+  const offenders = [];
+  for (const el of document.body.querySelectorAll('*')) {
+    const r = el.getBoundingClientRect();
+    if (r.right > vw + 1 && r.width > 0 && visible(el)) {
+      const pos = getComputedStyle(el).position;
+      if (pos === 'fixed') continue;
+      if (!clipped(el)) offenders.push({sel: sel(el), right: Math.round(r.right)});
+    }
+    if (offenders.length > 40) break;
+  }
+  // garde seulement les plus « hauts » dans l'arbre
+  out.overflowOffenders = offenders.slice(0, 8);
+  // images cassées
+  out.brokenImages = [...document.images].filter(i => i.complete && i.naturalWidth === 0 && visible(i)).map(i => (i.currentSrc || i.src || '').slice(0, 120)).slice(0, 10);
+  // cibles tactiles
+  const small = [];
+  let nTargets = 0;
+  if (isMobile) {
+    for (const el of document.querySelectorAll('a[href], button, input, select, textarea, [role="button"]')) {
+      if (!visible(el)) continue;
+      const parent = el.parentElement;
+      const inline = el.tagName === 'A' && parent && (parent.textContent || '').trim().length > (el.textContent || '').trim().length + 25;
+      if (inline) continue;  // exception WCAG : lien dans une phrase
+      nTargets++;
+      const r = el.getBoundingClientRect();
+      const m = Math.min(r.width, r.height);
+      if (m < 24) small.push({sel: sel(el), w: Math.round(r.width), h: Math.round(r.height)});
+    }
+  }
+  out.tapTargets = nTargets;
+  out.tapTooSmall = small.slice(0, 10);
+  out.tapTooSmallCount = small.length;
+  // petits textes
+  let tiny = 0, texts = 0;
+  for (const el of document.body.querySelectorAll('*')) {
+    const hasText = [...el.childNodes].some(n => n.nodeType === 3 && n.textContent.trim().length > 2);
+    if (!hasText || !visible(el)) continue;
+    texts++;
+    if (parseFloat(getComputedStyle(el).fontSize) < 12) tiny++;
+  }
+  out.textNodes = texts;
+  out.tinyText = tiny;
+  out.pageHeight = Math.max(de.scrollHeight, document.body ? document.body.scrollHeight : 0);
+  return out;
+}
+"""
+
+EXTRACT_JS = r"""
+() => {
+  const vw = window.innerWidth, vh = window.innerHeight;
+  const de = document.documentElement;
+  const pageH = Math.max(de.scrollHeight, document.body.scrollHeight);
+  const sx = window.scrollX, sy = window.scrollY;
+  const R = (el) => { const r = el.getBoundingClientRect(); return {x: r.left + sx, y: r.top + sy, w: r.width, h: r.height}; };
+  const visible = (el) => {
+    const r = el.getBoundingClientRect();
+    if (r.width < 1 || r.height < 1) return false;
+    const cs = getComputedStyle(el);
+    return cs.visibility !== 'hidden' && cs.display !== 'none' && parseFloat(cs.opacity) > 0.05;
+  };
+  // couleurs CSS (rgb, oklch, lab, color(display-p3)…) -> [r, g, b, a] via un canvas 1×1
+  const _cv = document.createElement('canvas'); _cv.width = _cv.height = 1;
+  const _cx = _cv.getContext('2d', {willReadFrequently: true});
+  const COLOR_RE = /(rgba?|oklch|oklab|lab|lch|hsla?|hwb|color)\([^()]*(\([^()]*\)[^()]*)*\)|#[0-9a-fA-F]{3,8}\b/;
+  const parseRGBA = (s) => {
+    if (!s || s === 'none') return null;
+    if (s === 'transparent') return [0, 0, 0, 0];
+    const m = s.match(COLOR_RE);
+    const c = m ? m[0] : s;
+    _cx.fillStyle = '#010203';
+    _cx.fillStyle = c;
+    if (_cx.fillStyle === '#010203' && !/^#010203$/i.test(c)) return null;
+    _cx.clearRect(0, 0, 1, 1);
+    _cx.fillRect(0, 0, 1, 1);
+    const d = _cx.getImageData(0, 0, 1, 1).data;
+    return [d[0], d[1], d[2], Math.round(d[3] / 255 * 1000) / 1000];
+  };
+  const firstGradientColor = (bgImg) => {
+    const m = bgImg.match(COLOR_RE);
+    return m ? parseRGBA(m[0]) : null;
+  };
+  // fond effectif : on remonte jusqu'au premier fond opaque
+  const effectiveBg = (el) => {
+    let e = el;
+    while (e) {
+      const cs = getComputedStyle(e);
+      if (cs.backgroundImage && cs.backgroundImage.includes('gradient')) {
+        const c = firstGradientColor(cs.backgroundImage);
+        if (c) return {c, gradient: true};
+      }
+      if (cs.backgroundImage && cs.backgroundImage.includes('url(')) return {c: null, image: true};
+      const c = parseRGBA(cs.backgroundColor);
+      if (c && c[3] > 0.6) return {c};
+      e = e.parentElement;
+    }
+    return {c: [255, 255, 255, 1]};
+  };
+  const fam = (s) => (s || '').split(',')[0].replace(/["']/g, '').trim();
+
+  // ---------- textes : polices, tailles, contraste ----------
+  const texts = [];
+  for (const el of document.body.querySelectorAll('*')) {
+    const own = [...el.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join(' ').replace(/\s+/g, ' ').trim();
+    if (own.length < 2 || !visible(el)) continue;
+    const cs = getComputedStyle(el);
+    const bg = effectiveBg(el);
+    const r = R(el);
+    texts.push({
+      tag: el.tagName.toLowerCase(), len: own.length,
+      family: fam(cs.fontFamily), size: parseFloat(cs.fontSize), weight: parseInt(cs.fontWeight) || 400,
+      color: parseRGBA(cs.color), bg: bg.c, bgGradient: !!bg.gradient, bgImage: !!bg.image,
+      align: cs.textAlign, x: Math.round(r.x), y: Math.round(r.y), w: Math.round(r.w), h: Math.round(r.h), transform: cs.textTransform,
+      clipText: (cs.webkitBackgroundClip === 'text' || cs.backgroundClip === 'text')
+    });
+    if (texts.length > 3000) break;
+  }
+
+  // ---------- surfaces : palette, rayons, ombres, dégradés ----------
+  const surfaces = [];
+  let gradients = 0, gradientArea = 0, shadows = 0, blurs = 0;
+  for (const el of document.body.querySelectorAll('*')) {
+    if (!visible(el)) continue;
+    const cs = getComputedStyle(el);
+    const r = R(el);
+    const area = r.w * Math.min(r.h, 3 * vh);
+    const bgc = parseRGBA(cs.backgroundColor);
+    const hasBg = bgc && bgc[3] > 0.05;
+    const hasBorder = parseFloat(cs.borderTopWidth) > 0 && (parseRGBA(cs.borderTopColor) || [0,0,0,0])[3] > 0.05;
+    if (cs.backgroundImage.includes('gradient')) { gradients++; gradientArea += area; }
+    if (cs.boxShadow && cs.boxShadow !== 'none') shadows++;
+    if ((cs.backdropFilter && cs.backdropFilter !== 'none') || (cs.filter && cs.filter.includes('blur'))) blurs++;
+    if (hasBg || hasBorder) {
+      surfaces.push({
+        color: hasBg ? bgc : null, area: Math.round(area),
+        radius: parseFloat(cs.borderTopLeftRadius) || 0, w: Math.round(r.w), h: Math.round(r.h),
+        border: hasBorder, shadow: cs.boxShadow !== 'none'
+      });
+    }
+    if (surfaces.length > 4000) break;
+  }
+
+  // ---------- carte des blocs (structure visuelle) ----------
+  const blocks = [];
+  const push = (el, kind) => { const r = R(el); if (r.w > 4 && r.h > 4) blocks.push({k: kind, x: r.x / vw, y: r.y / pageH, w: r.w / vw, h: r.h / pageH}); };
+  for (const el of document.body.querySelectorAll('h1,h2,h3,h4,p,li,blockquote,label')) if (visible(el)) push(el, 'text');
+  for (const el of document.body.querySelectorAll('img,svg,video,canvas,picture')) if (visible(el) && !el.closest('button,a svg')) push(el, 'media');
+  for (const el of document.body.querySelectorAll('button,input,select,textarea,a[class*="btn"],a[class*="button"],[role="button"]')) if (visible(el)) push(el, 'control');
+
+  // ---------- segmentation en sections ----------
+  const significant = (el) => {
+    if (!visible(el)) return false;
+    const cs = getComputedStyle(el);
+    if (cs.position === 'absolute' && !(el.innerText || '').trim()) return false;  // calques décoratifs
+    if (['SCRIPT', 'STYLE', 'NOSCRIPT'].includes(el.tagName)) return false;
+    const r = el.getBoundingClientRect(); return r.height >= 60 && r.width >= 0.5 * vw;
+  };
+  const isWrapper = (el, sub) => sub.length >= 2 && (el.getBoundingClientRect().height > 1.6 * vh || ['MAIN', 'ARTICLE'].includes(el.tagName) || sub.filter(c => c.tagName === 'SECTION').length >= 2);
+  const segs = [];
+  const walk = (el, depth) => {
+    const kids = [...el.children].filter(significant);
+    if (kids.length === 0) { if (el !== document.body) segs.push(el); return; }
+    if (kids.length === 1 && depth < 8) return walk(kids[0], depth + 1);
+    for (const k of kids) {
+      const r = k.getBoundingClientRect();
+      const sub = [...k.children].filter(significant);
+      if (isWrapper(k, sub) && depth < 8) walk(k, depth + 1); else segs.push(k);
+    }
+  };
+  walk(document.body, 0);
+  const sections = segs.map((s, i) => {
+    const r = R(s);
+    const q = (x) => s.querySelectorAll(x).length;
+    const txt = (s.innerText || '').replace(/\s+/g, ' ').trim();
+    // colonnes : plus grand nombre d'enfants alignés sur une même ligne
+    let cols = 1;
+    for (const c of s.querySelectorAll('*')) {
+      const ch = [...c.children].filter(visible);
+      if (ch.length < 2 || ch.length > 12) continue;
+      const tops = ch.map(e => Math.round(e.getBoundingClientRect().top / 8));
+      const same = tops.filter(t => t === tops[0]).length;
+      if (same === ch.length && ch.every(e => e.getBoundingClientRect().width < 0.6 * vw && e.getBoundingClientRect().height > 40)) cols = Math.max(cols, same);
+    }
+    const cs = getComputedStyle(s);
+    const centered = [...s.querySelectorAll('h1,h2,h3,p')].filter(e => getComputedStyle(e).textAlign === 'center').length;
+    const nText = q('h1,h2,h3,p');
+    return {
+      i, tag: s.tagName.toLowerCase(), y: r.y / pageH, h: r.h / pageH, hpx: Math.round(r.h),
+      h1: q('h1'), h2: q('h2'), h3: q('h3,h4'), p: q('p'), img: q('img,picture,video,canvas'), svg: q('svg'),
+      buttons: q('button,a[class*="btn"],a[class*="button"],[role="button"]'), links: q('a[href]'), inputs: q('input,textarea,select'),
+      li: q('li'), details: q('details,[aria-expanded]'), quotes: q('blockquote,q,figure figcaption'),
+      cols, centered: nText ? centered / nText : 0, chars: txt.length,
+      money: /[$€£]\s?\d|\d\s?[$€£]|\/mo|per month|par mois/i.test(txt),
+      gradient: cs.backgroundImage.includes('gradient'),
+      text: txt.slice(0, 220)
+    };
+  });
+
+  const headings = [...document.querySelectorAll('h1,h2,h3')].filter(visible).map(h => ({tag: h.tagName.toLowerCase(), text: (h.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 160)}));
+  const ctas = [...document.querySelectorAll('button,a[class*="btn"],a[class*="button"],[role="button"]')].filter(visible).map(b => (b.innerText || b.getAttribute('aria-label') || '').replace(/\s+/g, ' ').trim()).filter(Boolean).slice(0, 40);
+  return {
+    title: document.title, lang: de.lang || '', pageHeight: pageH, viewport: [vw, vh],
+    copy: (document.body.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 30000),
+    headings, ctas, texts, surfaces, blocks, sections,
+    counts: {gradients, gradientArea: Math.round(gradientArea), shadows, blurs, elements: document.body.querySelectorAll('*').length}
+  };
+}
+"""
+
+
+def _is_local(url: str) -> bool:
+    p = urlparse(url)
+    return p.scheme in ("file", "data", "blob", "about") or (p.hostname or "") in ("localhost", "127.0.0.1", "0.0.0.0", "::1")
+
+
+def _slow_scroll(page):
+    page.evaluate("""async () => {
+      const step = Math.max(300, innerHeight * 0.8);
+      for (let y = 0; y < document.documentElement.scrollHeight && y < 20000; y += step) {
+        window.scrollTo(0, y); await new Promise(r => setTimeout(r, 120));
+      }
+      window.scrollTo(0, 0); await new Promise(r => setTimeout(r, 300));
+    }""")
+    # force les animations « reveal on scroll » à leur état final
+    page.add_style_tag(content="*,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;transition:none!important}"
+                       "[data-aos],[data-animate],.aos-init,.reveal,.wow{opacity:1!important;transform:none!important;visibility:visible!important}")
+
+
+def probe(url, name, out_dir, allow_external=False, chrome=None):
+    from playwright.sync_api import sync_playwright
+    out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
+    result = {"name": name, "url": url, "probed_at": time.strftime("%Y-%m-%dT%H:%M:%S"), "viewports": {}, "blocked_external": []}
+    chrome = chrome or os.environ.get("CHROME_PATH") or ("/usr/bin/google-chrome" if Path("/usr/bin/google-chrome").exists() else None)
+    with sync_playwright() as pw:
+        launch = {"headless": True, "args": ["--no-proxy-server", "--disable-gpu", "--font-render-hinting=none"]}
+        if chrome:
+            launch["executable_path"] = chrome
+        browser = pw.chromium.launch(**launch)
+        for vname, w, h, mobile in VIEWPORTS:
+            ctx = browser.new_context(viewport={"width": w, "height": h}, device_scale_factor=1,
+                                      is_mobile=mobile, has_touch=mobile, locale="fr-FR")
+            page = ctx.new_page()
+            errors, failed = [], []
+            page.on("pageerror", lambda e: errors.append(str(e)[:300]))
+            page.on("console", lambda m: errors.append("console: " + m.text[:300]) if m.type == "error" else None)
+
+            def on_failed(req):
+                if _is_local(req.url):
+                    failed.append(req.url[:160])
+            page.on("requestfailed", on_failed)
+            page.on("response", lambda r: failed.append(f"{r.status} {r.url[:150]}") if (r.status >= 400 and _is_local(r.url) and not r.url.endswith("favicon.ico")) else None)
+            if not allow_external:
+                def route(r):
+                    if _is_local(r.request.url):
+                        r.continue_()
+                    else:
+                        result["blocked_external"].append(urlparse(r.request.url).hostname)
+                        r.abort()
+                page.route("**/*", route)
+            try:
+                page.goto(url, wait_until="load", timeout=90000)
+                try:
+                    page.wait_for_load_state("networkidle", timeout=15000)
+                except Exception:
+                    pass
+            except Exception as e:
+                result["viewports"][vname] = {"load_error": str(e)[:300]}
+                ctx.close(); continue
+            _slow_scroll(page)
+            # retire les badges / overlays des serveurs de dev (Next.js, Vite…) qui ne font pas partie du site
+            page.evaluate("() => document.querySelectorAll('nextjs-portal, vite-error-overlay, #__next-build-watcher').forEach(e => e.remove())")
+            page.wait_for_timeout(500)
+            q = page.evaluate(QUALITY_JS, mobile)
+            # les erreurs console liées aux ressources externes bloquées ne comptent pas
+            q["errors"] = [e for e in errors if not any(k in e for k in ("ERR_FAILED", "net::", "Failed to load resource", "fonts.g", "ERR_BLOCKED"))][:15]
+            q["failedRequests"] = sorted(set(failed))[:15]
+            result["viewports"][vname] = q
+            shot_h = min(q.get("pageHeight", h), MAX_SHOT_HEIGHT)
+            page.set_viewport_size({"width": w, "height": h})
+            page.screenshot(path=str(out / f"{vname}_viewport.png"), full_page=False)
+            if vname in ("mobile", "desktop"):
+                page.screenshot(path=str(out / f"{vname}_full.png"), full_page=True, clip={"x": 0, "y": 0, "width": w, "height": shot_h})
+            if vname == "desktop":
+                result["features"] = page.evaluate(EXTRACT_JS)
+            ctx.close()
+        browser.close()
+    result["blocked_external"] = sorted(set(h for h in result["blocked_external"] if h))
+    (out / "probe.json").write_text(json.dumps(result, ensure_ascii=False, indent=1))
+    return result
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("url")
+    ap.add_argument("--name", required=True)
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--allow-external", action="store_true", help="laisser passer les requêtes hors localhost")
+    a = ap.parse_args()
+    r = probe(a.url, a.name, a.out, a.allow_external)
+    f = r.get("features", {})
+    print(json.dumps({"name": a.name, "sections": len(f.get("sections", [])), "texts": len(f.get("texts", [])),
+                      "viewports": {k: {kk: v.get(kk) for kk in ("scrollWidth", "viewportWidth", "tapTooSmallCount", "tinyText")} for k, v in r["viewports"].items()},
+                      "blocked": r["blocked_external"][:5]}, ensure_ascii=False))

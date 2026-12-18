@@ -1,0 +1,83 @@
+{
+ "rubric_version": "1.0",
+ "page": "cruip-open-react",
+ "answers": {
+  "hero_stack": {
+   "value": "présent",
+   "evidence": "Titre centré + sous-titre + « Start Building » (plein indigo) + bouton secondaire."
+  },
+  "gradient_headline": {
+   "value": "présent",
+   "evidence": "Titres en texte dégradé (couleur de texte transparente détectée, background-clip: text)."
+  },
+  "floating_mockup": {
+   "value": "présent",
+   "evidence": "Grande vignette vidéo « Watch Demo · 3:47 » encadrée sous le hero."
+  },
+  "logo_strip": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "icon_cards": {
+   "value": "présent",
+   "evidence": "6 blocs icône + titre + 2 lignes (Project Milestones, Team Views…)."
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "présent",
+   "evidence": "« Join the content-first platform » + bouton avant le pied de page."
+  },
+  "same_rhythm": {
+   "value": "présent",
+   "evidence": "Chaque section : étiquette « — Tailored Workflows — » + h2 centré + sous-titre."
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": "Nacelle (police locale) pour les titres, choix délibéré ; Inter pour le texte."
+  },
+  "violet_accent": {
+   "value": "présent",
+   "evidence": "Boutons et halos indigo / violet sur fond sombre."
+  },
+  "uniform_radius": {
+   "value": "incertain",
+   "evidence": "Cartes au même arrondi, difficile à confirmer partout."
+  },
+  "decor_glow": {
+   "value": "présent",
+   "evidence": "Halos indigo flous derrière le hero et les illustrations."
+  },
+  "emoji_icons": {
+   "value": "incertain",
+   "evidence": "Petites icônes génériques sans pastille."
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "présent",
+   "evidence": "« AI-driven tools for product teams »."
+  },
+  "vague_cta": {
+   "value": "présent",
+   "evidence": "« Start Building »."
+  },
+  "thin_testimonials": {
+   "value": "incertain",
+   "evidence": "Grille de témoignages non lisible dans la capture."
+  },
+  "placeholder": {
+   "value": "présent",
+   "evidence": "Texte identique sous les 6 fonctionnalités (« Track progress across custom flows… »)."
+  }
+ },
+ "distinctive": []
+}

@@ -1,0 +1,88 @@
+{
+ "rubric_version": "1.0",
+ "page": "shadcn-taxonomy",
+ "answers": {
+  "hero_stack": {
+   "value": "présent",
+   "evidence": "Pastille « Follow along on Twitter » au-dessus du titre centré, sous-titre, « Get Started » + « GitHub »."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "logo_strip": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "icon_cards": {
+   "value": "présent",
+   "evidence": "Section Features : 6 cartes icône + titre + 2 lignes."
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "same_rhythm": {
+   "value": "présent",
+   "evidence": "Hero, Features, Open Source : même gabarit titre centré + sous-titre."
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": "Cal Sans (police locale) pour les titres, Inter pour le texte : association délibérée."
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "incertain",
+   "evidence": "Cartes au même arrondi + bordure fine (réglage shadcn par défaut probable)."
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "présent",
+   "evidence": "« Get Started »."
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Titres en Cal Sans, très serrés et massifs",
+   "evidence": "h1 et h2 « Features », « Proudly Open Source »"
+  }
+ ]
+}

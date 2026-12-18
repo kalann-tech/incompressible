@@ -1,0 +1,24 @@
+{
+  "name": "incompressible",
+  "displayName": "Incompressible",
+  "description": "Score d'originalité mathématique pour pages web : contrôle qualité et responsive dans Chrome, compression (Kolmogorov / NCD), atypicité, Vendi score, surprisal de Shannon, grille IA fixe, historique et rapport HTML / PDF.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Kalann",
+    "url": "https://github.com/kalann-tech"
+  },
+  "homepage": "https://github.com/kalann-tech/incompressible",
+  "repository": "https://github.com/kalann-tech/incompressible",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "originality",
+    "kolmogorov",
+    "vendi-score",
+    "landing-page",
+    "audit",
+    "responsive",
+    "anti-slop"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}
