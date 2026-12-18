@@ -491,6 +491,9 @@ def main():
         res["pages"][f["name"]]["quality"] = quality(f["probe"], d)
         res["pages"][f["name"]]["run_dir"] = str(d.resolve())
         res["pages"][f["name"]]["url"] = f["url"]
+        res["pages"][f["name"]]["group"] = f["probe"].get("group")
+        if f["probe"].get("source"):
+            res["pages"][f["name"]]["source"] = f["probe"]["source"]
         res["pages"][f["name"]]["locale"] = f["probe"].get("locale", "fr-FR")  # sondes d'avant --locale : fr-FR
     Path(a.out).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     for x in res["names"]:

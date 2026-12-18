@@ -51,10 +51,22 @@ L'originalité est **relative** : il faut la page à auditer + des pages de comp
 - Pour un repo : cloner, `npm install`, lancer le serveur de dev sur un port libre, sonder, arrêter.
   Les variables d'environnement manquantes peuvent être remplacées par des valeurs factices si la page publique n'en dépend pas.
 - Garde le même corpus d'un audit à l'autre pour pouvoir comparer dans l'historique (l'identifiant du corpus est enregistré).
+- **Sites en ligne** (concurrents, vraies landings, sites primés) : capture-les une fois en `.mhtml` avec `snapshot.py`,
+  sur une machine qui a accès au web, puis sonde les fichiers hors ligne. La mesure est fidèle (vraies polices, vraies images)
+  et reproductible (le fichier ne change plus). Les `.mhtml` restent privés : ne publie que `manifest.json`.
+  ```bash
+  python scripts/snapshot.py urls.csv --out snapshots/          # urls.csv : name,group,url
+  python scripts/probe.py --manifest snapshots/manifest.json --out runs/
+  ```
+  Dans un `.mhtml`, les scripts de la page ne tournent pas : le contrôle qualité y est donc partiel (pas d'erreurs JS,
+  mise en page figée telle qu'au moment de la capture).
+- **Groupes** : donne à chaque page une étiquette `--group` (`target` pour la page auditée, `template`, `saas`, `award`…).
+  Avec plusieurs groupes, le benchmark ajoute une validation par groupes connus (moyennes, AUC primés vs templates,
+  corrélation de Spearman avec l'ordre attendu template < SaaS < primé).
 
 ### 1. Sonder chaque page
 ```bash
-python scripts/probe.py http://127.0.0.1:3000/ --name ma-page --out runs/ma-page [--locale en-US]
+python scripts/probe.py http://127.0.0.1:3000/ --name ma-page --out runs/ma-page --group target [--locale en-US]
 ```
 Produit `probe.json` (mesures qualité + empreintes) et des captures (`desktop_full.png`, `mobile_full.png`, `*_viewport.png`).
 Regarde `desktop_viewport.png` pour vérifier que la page s'est bien rendue (pas d'écran d'erreur, pas de page vide).

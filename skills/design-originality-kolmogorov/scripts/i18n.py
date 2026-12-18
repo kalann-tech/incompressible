@@ -87,6 +87,9 @@ class Tr:
             node = node[part]
         return node
 
+    def has(self, key):
+        return self.get(key) is not None
+
     def t(self, key, **kw):
         s = self.get(key)
         if s is None:
