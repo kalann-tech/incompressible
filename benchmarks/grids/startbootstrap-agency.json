@@ -1,0 +1,88 @@
+{
+ "rubric_version": "1.0",
+ "page": "startbootstrap-agency",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale Microsoft / Google / facebook / IBM logos under the team section."
+  },
+  "icon_cards": {
+   "value": "present",
+   "evidence": "Services: three identical columns, round icon + title + lorem text (E-Commerce, Responsive Design, Web Security)."
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "same_rhythm": {
+   "value": "present",
+   "evidence": "Every section opens with the same centered uppercase title + lorem subtitle (Services, Portfolio, About, Team, Contact)."
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "present",
+   "evidence": "Generic Font Awesome icons in identical circles for the three services."
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "present",
+   "evidence": "Single hero button 'Tell me more'."
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "present",
+   "evidence": "Lorem ipsum subtitles and bodies; 'Copyright © Your Website 2023'."
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Vertical timeline with round photos for the agency history",
+   "evidence": "About section"
+  }
+ ]
+}

@@ -129,6 +129,7 @@
   "verdict_low": "Very close to the templates in the corpus: the page reads as generic.",
   "card_quality": "1 · Quality",
   "gate_ok": "✓ check passed",
+  "gate_snapshot": ".mhtml capture: informative, not blocking",
   "gate_ko": "✗ blocking issue",
   "card_contrast": "contrast {v}",
   "card_math": "2 · Math",

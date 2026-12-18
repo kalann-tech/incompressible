@@ -2,7 +2,7 @@
   "name": "incompressible",
   "displayName": "Incompressible",
   "description": "Mathematical originality score for web pages: quality and responsive checks in Chrome, compression (Kolmogorov / NCD), atypicality, Vendi score, Shannon surprisal, fixed AI rubric, history and HTML / PDF report in the user's language (English, French, extensible).",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "author": {
     "name": "Kalann",
     "url": "https://github.com/kalann-tech"

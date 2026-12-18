@@ -1,0 +1,83 @@
+{
+ "rubric_version": "1.0",
+ "page": "docusaurus-classic",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "logo_strip": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "icon_cards": {
+   "value": "present",
+   "evidence": "Three identical columns: illustration + title + short text (Easy to Use, Focus on What Matters, Powered by React)."
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "present",
+   "evidence": "system-ui stack only."
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "present",
+   "evidence": "'My Site', 'Dinosaurs are cool', 'Copyright © My Project, Inc.'."
+  }
+ },
+ "distinctive": []
+}

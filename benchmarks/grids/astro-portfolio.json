@@ -1,0 +1,88 @@
+{
+ "rubric_version": "1.0",
+ "page": "astro-portfolio",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "logo_strip": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "icon_cards": {
+   "value": "present",
+   "evidence": "Three identical blocks icon + title + lorem (Full Stack, Industry Leader, Strategy-Minded)."
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "'Interested in working together?' + 'Send Me a Message' just before the footer."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "present",
+   "evidence": "Violet → pink gradient pills, buttons and blurred backgrounds."
+  },
+  "uniform_radius": {
+   "value": "present",
+   "evidence": "Same large radius on portrait, project tiles, mention boxes and pills."
+  },
+  "decor_glow": {
+   "value": "present",
+   "evidence": "Blurry violet/pink gradient washes behind hero and sections."
+  },
+  "emoji_icons": {
+   "value": "present",
+   "evidence": "Generic line icons in identical small squares on the three skills."
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "present",
+   "evidence": "'Jeanine White' demo persona, lorem ipsum skill text, mention boxes with only outlet names."
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Abstract 3D gradient renders as project thumbnails",
+   "evidence": "Selected Work"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "rubric_version": "1.0",
+ "page": "calendly",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Centered headline + subtitle + 'Sign up with Google' (solid) and 'Sign up with Microsoft'."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Product cards (booking widget, recap panel) floating under the hero."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Logos shown elsewhere on the page alongside 'Real customers. Real results.'."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "'From the first meeting to the follow-up' + 'Start for free' just before the footer."
+  },
+  "same_rhythm": {
+   "value": "present",
+   "evidence": "Small blue label + centered title + subtitle + card grid on most sections."
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "present",
+   "evidence": "Same rounded white cards with soft shadows throughout."
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "present",
+   "evidence": "Generic small icons in identical pills for features."
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "present",
+   "evidence": "'Get started for free', 'Start for free'."
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Blue → peach gradient hero panel framing the product",
+   "evidence": "hero"
+  }
+ ]
+}

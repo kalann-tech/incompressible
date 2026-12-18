@@ -1,0 +1,92 @@
+{
+ "rubric_version": "1.0",
+ "page": "pitch",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Prompt box and slide editor floating on a violet hero; editor UI in every block."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "White Perplexity / Lovable / Lecora / Linear logos on the hero."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "present",
+   "evidence": "Violet → pink gradients and violet cards dominate the page."
+  },
+  "uniform_radius": {
+   "value": "present",
+   "evidence": "Same large-radius cards for testimonials and toolkit tiles."
+  },
+  "decor_glow": {
+   "value": "present",
+   "evidence": "Blurred violet light washes behind the hero and toolkit."
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "uncertain",
+   "evidence": "Coloured quote tiles with name and title; some include outcomes, most are generic praise."
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Testimonial wall as coloured portrait cards",
+   "evidence": "'The ones riding the AI wave present in Pitch'"
+  },
+  {
+   "choice": "Oversized italic 'DESIGNING' text as live editor demo",
+   "evidence": "'Create' step"
+  }
+ ]
+}

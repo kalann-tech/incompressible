@@ -1,0 +1,92 @@
+{
+ "rubric_version": "1.0",
+ "page": "cal-com",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Centered pill 'NEW #1 Agentic scheduling platform' + headline + subtitle + 'Sign up with Google' / 'Sign up with Microsoft'."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Booking page window in a macOS frame under the hero."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale deel / Vercel / Retell / ramp / Udemy… logos."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "uncertain",
+   "evidence": "'One calendar for every way people meet.' / 'One assistant, wherever you ask.'"
+  },
+  "vague_cta": {
+   "value": "present",
+   "evidence": "'Get started' in the nav and sections."
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Live booking widget embedded in the headline ('Where [chip] people find [chip] the time to meet')",
+   "evidence": "hero"
+  },
+  {
+   "choice": "Integration hub diagram with the Cal logo at the centre",
+   "evidence": "'All your key tools in sync…'"
+  }
+ ]
+}

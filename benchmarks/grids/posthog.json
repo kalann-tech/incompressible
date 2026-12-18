@@ -1,0 +1,92 @@
+{
+ "rubric_version": "1.0",
+ "page": "posthog",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "logo_strip": {
+   "value": "uncertain",
+   "evidence": "Only the first screen is reachable: the site scrolls inside an inner window, not the document."
+  },
+  "icon_cards": {
+   "value": "uncertain",
+   "evidence": "Not visible: content lives in an inner scroll container that the capture does not unroll."
+  },
+  "pricing_3": {
+   "value": "uncertain",
+   "evidence": "Not visible (inner scroll container)."
+  },
+  "faq_accordion": {
+   "value": "uncertain",
+   "evidence": "Not visible (inner scroll container)."
+  },
+  "final_cta": {
+   "value": "uncertain",
+   "evidence": "A 'Shameless CTA' heading exists in the DOM but is not visible in the capture."
+  },
+  "same_rhythm": {
+   "value": "uncertain",
+   "evidence": "Not visible beyond the first screen."
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "uncertain",
+   "evidence": "Not visible beyond the first screen."
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Whole site styled as a desktop OS with draggable windows over a landscape wallpaper",
+   "evidence": "first screen"
+  },
+  {
+   "choice": "Hand-written font and hedgehog mascot",
+   "evidence": "headings and illustrations"
+  }
+ ]
+}

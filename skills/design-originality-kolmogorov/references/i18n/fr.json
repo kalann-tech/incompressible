@@ -129,6 +129,7 @@
   "verdict_low": "Très proche des templates du corpus : la page passe pour générique.",
   "card_quality": "1 · Qualité",
   "gate_ok": "✓ contrôle validé",
+  "gate_snapshot": "capture .mhtml : indicatif, non bloquant",
   "gate_ko": "✗ contrôle bloquant",
   "card_contrast": "contraste {v}",
   "card_math": "2 · Maths",

@@ -93,92 +93,157 @@ python skills/design-originality-kolmogorov/scripts/report.py benchmarks/scores.
 - `probe.py --locale` est autre chose : la langue du navigateur pendant la mesure (défaut `fr-FR`), à garder identique
   pour tout le corpus.
 
-## Benchmark 1 — 33 pages face à face
+## Benchmark 1 — 82 pages, trois groupes
 
-Corpus : notre landing `realize-me-landing` et **32 templates open source** (Start Bootstrap, shadcn, Vercel, Cruip,
-TailGrids, NextJSTemplates, Flowbite, Magic UI, Astro, Nuxt UI, Docusaurus, Vite, Gatsby, ixartz).
-Commits et licences : [`benchmarks/corpus.fr.md`](benchmarks/corpus.fr.md). Phase suivante : 100 pages, avec 40 vraies
-landings SaaS et 20 sites primés capturés en ligne (voir [`benchmarks/corpus-100/CAPTURE.fr.md`](benchmarks/corpus-100/CAPTURE.fr.md)).
+Corpus mesuré le 18/12/2026 :
 
-**Notre landing** : maths (T) **60,7**, 5e sur 33 ; atypicité 74,3 ; plus proche voisin cruip-landing à 36 % ;
-qualité 100 ; grille IA 60 ; **score final 60**.
+| Groupe | Pages | Contenu |
+|---|---:|---|
+| `template` | 32 | Templates open source lancés en local depuis leur code (Start Bootstrap, shadcn, Vercel, Cruip, TailGrids, NextJSTemplates, Flowbite, Magic UI, Astro, Nuxt UI, Docusaurus, Vite, Gatsby, ixartz) |
+| `saas` | 40 | Vraies pages d'accueil de produits SaaS (Stripe, Linear, Vercel, Notion, Figma, Qonto, Alan, Mistral…), capturées en `.mhtml` |
+| `award` | 9 | Lauréats « Site of the Day » d'Awwwards, capturés en `.mhtml` |
+| `target` | 1 | Notre landing page, `realize-me-landing` |
 
-![Similarité entre les 33 pages](benchmarks/img/similarite.png)
+20 sites primés ont été capturés ; 11 sont écartés parce que la capture ne montre qu'un écran d'intro ou une animation
+de défilement vide (règle et liste : [`benchmarks/corpus-100/CAPTURE.fr.md`](benchmarks/corpus-100/CAPTURE.fr.md)).
+Commits et licences des templates : [`benchmarks/corpus.fr.md`](benchmarks/corpus.fr.md).
+
+![Validation par groupes connus](benchmarks/img/groupes.png)
 
 **Ce que montrent les chiffres**
 
-- **Le calcul trouve les copies tout seul.** La paire la plus proche du corpus est à **90 %** : « Play » (TailGrids,
-  HTML + Tailwind) et « Play Next.js » (NextJSTemplates), le même design décliné sur deux stacks, publié dans deux dépôts
-  différents. Viennent ensuite deux thèmes Start Bootstrap (business-frontpage et modern-business, 65 %) et les deux
-  templates Cruip (50 %). Personne n'a donné ces liens au calcul.
-- **33 pages, 18,6 designs.** Le Vendi score vaut 18,58 : près de la moitié du corpus est redondante. La structure et le
-  style se répètent le plus (13,1 designs effectifs chacun) ; le texte le moins (27,9).
-- **Le score est relatif.** Une page reste comparée à ce corpus de templates : un style simplement différent des templates
-  (une page de CV, une page de blog) peut sortir haut sans être « belle ». C'est pour ça que la grille IA et, bientôt, les
-  groupes SaaS et primés existent.
-- **Maths et grille se complètent.** Les deux Cruip ont une atypicité dans la moyenne mais la pire grille
-  (11 motifs génériques sur 19) : la grille repère les clichés que la distance seule ne voit pas.
+- **Les maths reconnaissent les sites primés sans qu'on le leur dise.** Un site primé a un score maths plus élevé
+  qu'un template dans **92 %** des paires (AUC 0,92), et qu'une page SaaS dans 93 %. Avec la grille IA, le score
+  final les sépare presque parfaitement (AUC 0,99).
+- **Les grands SaaS se ressemblent autant que des templates.** Templates et pages SaaS ont le même score maths moyen
+  (48,1 contre 48,0, AUC 0,50), et les SaaS sont même un peu *moins* atypiques (70,4 contre 72,8) : même plan (hero +
+  fenêtre produit + bandeau de logos + bento), mêmes logos gris, mêmes sections sombres. Seule la grille IA les
+  distingue (79 contre 66) : les SaaS évitent les clichés visibles (lorem ipsum, « Get started », cartes à icônes) tout
+  en partageant la même structure.
+- **Le calcul trouve les copies tout seul.** La paire la plus proche est toujours à **90 %** : « Play » de TailGrids
+  et « Play » de NextJSTemplates, le même design porté sur deux stacks. Entre vraies entreprises, la plus proche est
+  **Dub ↔ Supabase (55 %)**, puis Dub ↔ Mintlify (49 %).
+- **82 pages, 36,7 designs.** Le Vendi score vaut 36,67 : plus de la moitié du corpus est redondante. Le style se
+  répète le plus (18,8 designs effectifs), puis la structure (23,0) ; le texte le moins (70,2).
+- **Notre landing page, honnêtement.** Face à 32 templates, elle était 5ᵉ (T 60,7). Face au corpus complet, elle
+  tombe à T **53,4** (17ᵉ sur 82 en atypicité, 27ᵉ au score maths) et à un score final de **57**, 58ᵉ sur 76 pages
+  notées : originale parmi les templates, ordinaire parmi les vrais produits. Plus proche voisin : cruip-landing
+  (36 %), proche en style (64 %) mais pas en structure (35 %).
+
+![Similarité entre les 82 pages](benchmarks/img/similarite.png)
 
 <details>
-<summary>Classement complet (maths)</summary>
+<summary>Classement complet (82 pages)</summary>
 
-| Page | Qualité | Atypicité | Maths (T) | Grille IA | Final | Plus proche voisin |
-|---|---:|---:|---:|---:|---:|---|
-| magicui-portfolio | 75 | 75,0 | 70,1 | — | — | astro-starlog (37 %) |
-| nuxt-ui-landing | 88 | 77,0 | 66,0 | — | — | vercel-blog-starter (37 %) |
-| startbootstrap-resume | 94 | 74,4 | 65,8 | — | — | astro-starlog (37 %) |
-| gatsby-default | 94 | 79,1 | 61,9 | — | — | astro-paper (34 %) |
-| **realize-me-landing** | 100 | 74,3 | 60,7 | 60 | **60** | cruip-landing (36 %) |
-| nextjstemplates-startup | 80 | 72,2 | 58,6 | — | — | tailgrids-play (44 %) |
-| astro-landing-page | 90 | 69,7 | 58,3 | — | — | startbootstrap-business-frontpage (41 %) |
-| startbootstrap-agency | 94 | 67,6 | 57,9 | — | — | startbootstrap-business-frontpage (45 %) |
-| startbootstrap-creative | 90 | 69,2 | 57,0 | — | — | startbootstrap-business-frontpage (46 %) |
-| cruip-open-react | 85 | 73,3 | 56,9 | 30 | **43** | cruip-landing (50 %) |
-| vercel-saas-starter | 91 | 71,7 | 54,3 | 72 | **63** | shadcn-taxonomy (40 %) |
-| vite-react | 99 | 73,2 | 52,6 | — | — | astro-paper (39 %) |
-| astro-starlog | 88 | 72,0 | 52,4 | — | — | astro-paper (38 %) |
-| cruip-landing | 85 | 72,2 | 51,8 | 32 | **42** | cruip-open-react (50 %) |
-| startbootstrap-new-age | 95 | 69,3 | 51,7 | — | — | startbootstrap-grayscale (48 %) |
-| startbootstrap-grayscale | 86 | 70,3 | 51,6 | — | — | startbootstrap-new-age (48 %) |
-| startbootstrap-freelancer | 83 | 71,3 | 50,8 | — | — | startbootstrap-creative (37 %) |
-| vercel-create-next-app | 95 | 76,2 | 50,3 | 88 | — | vercel-blog-starter (37 %) |
-| flowbite-landwind | 85 | 67,6 | 49,3 | — | — | ixartz-landing (45 %) |
-| nextjstemplates-play | 75 | 67,3 | 49,3 | — | — | tailgrids-play (90 %) |
-| ixartz-landing | 70 | 73,0 | 49,2 | 68 | **59** | flowbite-landwind (45 %) |
-| tailgrids-play | 80 | 67,0 | 48,0 | — | — | nextjstemplates-play (90 %) |
-| astro-portfolio | 91 | 69,7 | 46,3 | — | — | flowbite-landwind (39 %) |
-| startbootstrap | 87 | 68,7 | 46,1 | 68 | **57** | startbootstrap-business-frontpage (46 %) |
-| shadcn-next-template | 100 | 75,2 | 44,1 | 84 | — | shadcn-taxonomy (41 %) |
-| nuxt-ui-saas | 85 | 70,7 | 42,6 | — | — | shadcn-taxonomy (41 %) |
-| startbootstrap-business-frontpage | 100 | 65,9 | 41,5 | — | — | startbootstrap-modern-business (65 %) |
-| docusaurus-classic | 100 | 70,4 | 39,7 | — | — | startbootstrap-small-business (48 %) |
-| startbootstrap-modern-business | 99 | 66,1 | 35,5 | — | — | startbootstrap-business-frontpage (65 %) |
-| startbootstrap-small-business | 100 | 68,8 | 35,2 | — | — | startbootstrap-modern-business (48 %) |
-| astro-paper | 100 | 67,7 | 35,1 | — | — | shadcn-taxonomy (44 %) |
-| vercel-blog-starter | 100 | 69,0 | 32,9 | 84 | — | startbootstrap-small-business (45 %) |
-| shadcn-taxonomy | 100 | 65,7 | 26,7 | 70 | **48** | astro-paper (44 %) |
+| Page | Groupe | Qualité | Atypicité | Maths (T) | Grille IA | Final | Plus proche voisin |
+|---|---|---:|---:|---:|---:|---:|---|
+| award-daddy-yankee | award | 67* | 78,1 | 69,3 | 100 | **85** | mistral (32%) |
+| award-garcy-studio | award | 93* | 79,5 | 72,7 | 94 | **83** | award-pda-architecture (39%) |
+| award-fine-acts | award | 78* | 78,4 | 65,3 | 96 | **81** | award-pda-architecture (34%) |
+| award-casa-momo | award | 74* | 75,4 | 58,4 | 100 | **79** | railway (37%) |
+| award-pda-architecture | award | 74* | 73,9 | 61,5 | 96 | **79** | award-garcy-studio (39%) |
+| award-chande-bootcamp | award | 16* | 72,3 | 56,8 | 100 | **78** | neon (41%) |
+| startbootstrap-resume | template | 94 | 76,7 | 67,6 | 88 | **78** | astro-starlog (37%) |
+| cursor | saas | 68* | 75,6 | 68,1 | 86 | **77** | zapier (40%) |
+| award-ethiack | award | 80* | 75,3 | 64,3 | 88 | **76** | framer (41%) |
+| zapier | saas | 60* | 72,4 | 59,7 | 92 | **76** | supabase (40%) |
+| award-content-architecture | award | 83* | 71,4 | 51,7 | 96 | **74** | framer (42%) |
+| magicui-portfolio | template | 75 | 75,6 | 58,0 | 88 | **73** | supabase (34%) |
+| startbootstrap-freelancer | template | 83 | 75,0 | 57,8 | 88 | **73** | startbootstrap-creative (37%) |
+| resend | saas | 25* | 73,3 | 60,0 | 84 | **72** | framer (43%) |
+| framer | saas | 55* | 71,2 | 51,8 | 92 | **72** | neon (45%) |
+| mistral | saas | 74* | 74,2 | 49,1 | 94 | **72** | ixartz-landing (39%) |
+| raycast | saas | 50* | 72,0 | 53,8 | 88 | **71** | railway (44%) |
+| intercom | saas | 77* | 69,9 | 53,7 | 88 | **71** | dub (44%) |
+| payfit | saas | 63* | 70,8 | 52,4 | 88 | **70** | qonto (43%) |
+| vercel | saas | 86* | 71,3 | 51,3 | 88 | **70** | sentry (37%) |
+| linear | saas | 65* | 70,7 | 51,2 | 86 | **69** | miro (39%) |
+| pennylane | saas | 68* | 72,4 | 49,2 | 88 | **69** | qonto (39%) |
+| webflow | saas | 71* | 69,9 | 47,0 | 90 | **68** | notion (46%) |
+| vite-react | template | 99 | 75,9 | 56,2 | 80 | **68** | astro-paper (39%) |
+| retool | saas | 62* | 72,1 | 55,3 | 80 | **68** | framer (42%) |
+| brevo | saas | 74* | 71,6 | 51,4 | 84 | **68** | qonto (41%) |
+| astro-paper | template | 100 | 71,1 | 37,3 | 98 | **68** | shadcn-taxonomy (44%) |
+| stripe | saas | 54* | 70,2 | 47,2 | 88 | **68** | mintlify (42%) |
+| startbootstrap-grayscale | template | 86 | 70,5 | 44,0 | 90 | **67** | startbootstrap-new-age (48%) |
+| neon | saas | 90* | 69,0 | 41,7 | 92 | **67** | railway (47%) |
+| clerk | saas | 51* | 71,6 | 56,7 | 76 | **66** | attio (41%) |
+| qonto | saas | 64* | 67,3 | 36,6 | 96 | **66** | figma (46%) |
+| startbootstrap-creative | template | 90 | 71,6 | 54,1 | 78 | **66** | startbootstrap-business-frontpage (46%) |
+| figma | saas | 70* | 68,9 | 41,9 | 90 | **66** | qonto (46%) |
+| miro | saas | 35* | 70,0 | 51,4 | 80 | **66** | qonto (43%) |
+| docusaurus-classic | template | 100 | 75,3 | 51,3 | 80 | **66** | startbootstrap-small-business (48%) |
+| sentry | saas | 85* | 68,3 | 37,7 | 92 | **65** | clickup (42%) |
+| alan | saas | 70* | 70,5 | 44,8 | 82 | **63** | mintlify (40%) |
+| vercel-saas-starter | template | 91 | 74,9 | 53,7 | 72 | **63** | shadcn-taxonomy (40%) |
+| astro-landing-page | template | 90 | 69,6 | 44,6 | 80 | **62** | startbootstrap-business-frontpage (41%) |
+| cal-com | saas | 75* | 68,3 | 47,7 | 76 | **62** | attio (45%) |
+| 1password | saas | 85* | 69,5 | 38,5 | 84 | **61** | figma (42%) |
+| loom | saas | 50* | 68,5 | 51,5 | 70 | **61** | figma (43%) |
+| astro-starlog | template | 88 | 72,9 | 49,4 | 72 | **61** | astro-paper (38%) |
+| pitch | saas | 63* | 71,7 | 47,3 | 74 | **61** | airtable (42%) |
+| startbootstrap-agency | template | 94 | 69,7 | 52,6 | 68 | **60** | startbootstrap-business-frontpage (45%) |
+| tailscale | saas | 96* | 69,6 | 41,9 | 78 | **60** | mintlify (45%) |
+| vercel-blog-starter | template | 100 | 70,2 | 35,6 | 84 | **60** | startbootstrap-new-age (40%) |
+| mintlify | saas | 20* | 67,0 | 35,5 | 84 | **60** | dub (49%) |
+| startbootstrap | template | 87 | 72,7 | 51,0 | 68 | **60** | startbootstrap-business-frontpage (46%) |
+| calendly | saas | 84* | 72,7 | 58,7 | 60 | **59** | superhuman (39%) |
+| notion | saas | 59* | 68,4 | 40,3 | 78 | **59** | webflow (46%) |
+| ixartz-landing | template | 70 | 74,7 | 49,8 | 68 | **59** | flowbite-landwind (45%) |
+| nuxt-ui-landing | template | 88 | 74,1 | 55,1 | 62 | **58** | railway (40%) |
+| railway | saas | 55* | 70,8 | 40,3 | 76 | **58** | neon (47%) |
+| attio | saas | 76* | 66,9 | 37,3 | 78 | **58** | supabase (47%) |
+| startbootstrap-new-age | template | 95 | 70,2 | 44,9 | 70 | **58** | startbootstrap-grayscale (48%) |
+| **realize-me-landing** | target | 100 | 74,9 | 53,4 | 60 | **57** | cruip-landing (36%) |
+| supabase | saas | 64* | 67,8 | 39,4 | 68 | **54** | dub (55%) |
+| superhuman | saas | 85* | 70,0 | 46,8 | 60 | **53** | sentry (41%) |
+| astro-portfolio | template | 91 | 70,8 | 42,4 | 64 | **53** | nuxt-ui-saas (40%) |
+| shadcn-taxonomy | template | 100 | 71,2 | 35,2 | 70 | **53** | astro-paper (44%) |
+| clickup | saas | 50* | 67,6 | 47,0 | 58 | **52** | supabase (44%) |
+| render | saas | 75* | 68,7 | 43,2 | 56 | **50** | mintlify (46%) |
+| dub | saas | 75* | 67,6 | 43,1 | 56 | **50** | supabase (55%) |
+| airtable | saas | 84* | 69,8 | 40,3 | 58 | **49** | notion (44%) |
+| startbootstrap-modern-business | template | 99 | 69,6 | 38,1 | 60 | **49** | startbootstrap-business-frontpage (65%) |
+| flowbite-landwind | template | 85 | 69,2 | 43,3 | 50 | **47** | plausible (47%) |
+| plausible | saas | 85* | 71,1 | 43,3 | 44 | **44** | flowbite-landwind (47%) |
+| startbootstrap-business-frontpage | template | 100 | 69,5 | 41,5 | 40 | **41** | startbootstrap-modern-business (65%) |
+| nuxt-ui-saas | template | 85 | 69,9 | 35,7 | 40 | **38** | cal-com (42%) |
+| nextjstemplates-startup | template | 80 | 73,0 | 50,8 | 24 | **37** | tailgrids-play (44%) |
+| cruip-landing | template | 85 | 71,9 | 38,8 | 32 | **35** | cruip-open-react (50%) |
+| cruip-open-react | template | 85 | 70,7 | 38,3 | 30 | **34** | cruip-landing (50%) |
+| nextjstemplates-play | template | 75 | 68,8 | 44,1 | 20 | **32** | tailgrids-play (90%) |
+| tailgrids-play | template | 80 | 68,4 | 41,7 | 20 | **31** | nextjstemplates-play (90%) |
+| award-yehor-herasymenko | award | 96* | 84,3 | 87,8 | 96 | — | award-garcy-studio (23%) |
+| gatsby-default | template | 94 | 83,2 | 69,7 | 80 | — | astro-paper (34%) |
+| posthog | saas | 63* | 75,9 | 66,2 | 82 | — | vercel-create-next-app (34%) |
+| vercel-create-next-app | template | 95 | 79,1 | 56,6 | 88 | — | posthog (34%) |
+| shadcn-next-template | template | 100 | 79,3 | 52,2 | 84 | — | shadcn-taxonomy (41%) |
+| startbootstrap-small-business | template | 100 | 73,8 | 47,3 | 84 | — | startbootstrap-modern-business (48%) |
 
-Grille IA : remplie pour les 10 pages du premier benchmark ; elle sera remplie pour les 100 pages de la phase suivante.
-« — » en score final : grille pas encore remplie, ou page de moins de 3 sections (starter presque vide, non notée).
-T-score : 50 = moyenne du corpus.
+Score final : moyenne du score maths (T) et de la grille IA, seulement si le contrôle qualité passe et que la page a au
+moins 3 sections. `*` : capture `.mhtml`, qualité indicative (les scripts ne tournent pas, la mise en page est figée au
+moment de la capture et seules les images chargées à ce moment-là sont dans le fichier). T-score : 50 = moyenne du
+corpus.
 
 </details>
 
-![Atypicité](benchmarks/img/atypicite.png)
+![Diversité réelle du corpus](benchmarks/img/diversite.png)
 
 ## Benchmark 2 — fiabilité du skill
 
 | Test | Résultat |
 |---|---|
-| Deux calculs maths sur les mêmes captures | Identiques à l'octet près (`scores.json` comparé avec `cmp`) |
+| Deux calculs maths sur les mêmes captures | Identiques à l'octet près sur 82 pages (`scores.json` comparé avec `cmp`) |
 | Contraste WCAG | Fond lu deux fois (DOM et pixels de la capture) pour éviter les fausses alertes ; vraies fautes repérées sur ixartz (gris #718096 sur blanc, 4,02:1) et Start Bootstrap (bleu #0d6efd, 4,39:1) |
 | Capture `.mhtml` d'une page puis mesure hors ligne | Même découpage que la page servie en direct (Start Bootstrap : 7 sections et 30 blocs de texte dans les deux cas) |
-| Validation par groupes connus (templates < SaaS < primés) | Prête dans le benchmark (AUC et Spearman) ; à mesurer sur les 100 pages |
+| Validation par groupes connus (templates < SaaS < primés) | Primé > template : AUC 0,92 (maths), 0,99 (final). SaaS ≈ template en maths (AUC 0,50). Spearman avec l'ordre attendu : 0,27 (maths), 0,52 (final) |
 | Stabilité de la grille IA entre deux passages | À mesurer : objectif, moins de 5 points d'écart sur le même commit |
 | Corrélation avec un classement humain | À mesurer : corrélation de Spearman sur 20 à 30 pages classées par 2 ou 3 personnes |
 
-Les trois dernières lignes sont la prochaine étape. Tant qu'elles ne sont pas faites, le score doit être lu comme
-un indicateur, pas comme un verdict.
+La grille IA de ce benchmark a été remplie par Claude, page par page à partir des captures et sans regarder les
+scores maths, mais en connaissant le groupe de chaque page : l'AUC de la grille est donc moins parlante que celle des
+maths, qui est aveugle. Les deux dernières lignes sont la prochaine étape ; d'ici là, le score est un indicateur, pas un
+verdict.
 
 ## Benchmark 3 — ce qui existe déjà
 
@@ -241,8 +306,10 @@ Toutes les formules, avec leurs détails, sont dans
 - Pendant la mesure d'une page locale, les ressources externes (Google Fonts, CDN) sont bloquées pour que le résultat
   soit reproductible : la police affichée peut être celle de secours, mais la police déclarée dans le code est bien celle
   qui est comparée. Les captures `.mhtml` n'ont pas ce problème : elles contiennent les vraies polices.
-- Dans un `.mhtml`, les scripts de la page ne tournent pas : le contrôle qualité y est partiel (pas d'erreurs JS,
-  mise en page figée au moment de la capture).
+- Dans un `.mhtml`, les scripts de la page ne tournent pas : le contrôle qualité y est indicatif et ne bloque pas le
+  score final (mise en page figée au moment de la capture, images limitées à celles chargées pendant la capture).
+- Une capture statique ne voit pas les sites construits comme une expérience de défilement (écran d'intro, contenu
+  dessiné par des animations de défilement) : 11 des 20 sites primés ont dû être écartés.
 - Les projets du benchmark ont tourné en mode dev, avec des variables d'environnement factices.
 - Les poids des couches ne sont pas encore validés contre un jugement humain (voir Benchmark 2).
 

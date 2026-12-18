@@ -1,0 +1,88 @@
+{
+ "rubric_version": "1.0",
+ "page": "plausible",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Centered headline + subtitle + 'Start free trial' (solid) and 'View live demo' (secondary)."
+  },
+  "gradient_headline": {
+   "value": "present",
+   "evidence": "'Google Analytics alternative' in blue → indigo gradient text."
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Dashboard screenshot in a browser frame with shadow under the hero."
+  },
+  "logo_strip": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "icon_cards": {
+   "value": "present",
+   "evidence": "'Why use Plausible Analytics?': grid of identical check icon + title + text blocks."
+  },
+  "pricing_3": {
+   "value": "uncertain",
+   "evidence": "Starter / Growth / Business + dark Enterprise column — four columns, monthly/yearly toggle."
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "'Ready to ditch Google Analytics? Start your free trial today' right before the footer."
+  },
+  "same_rhythm": {
+   "value": "present",
+   "evidence": "Centered title + grey subtitle + content on most sections."
+  },
+  "default_font": {
+   "value": "present",
+   "evidence": "system-ui only."
+  },
+  "violet_accent": {
+   "value": "uncertain",
+   "evidence": "Indigo buttons and indigo/blue gradient text."
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "present",
+   "evidence": "Emoji in headings ('People ❤️ Plausible', flag in hero)."
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "uncertain",
+   "evidence": "Quotes with name and role, a few with concrete context."
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Long founder-voice text section signed 'Uku and Marko'",
+   "evidence": "'It's time to ditch Google Analytics'"
+  }
+ ]
+}

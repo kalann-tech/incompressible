@@ -1,0 +1,96 @@
+{
+ "rubric_version": "1.0",
+ "page": "stripe",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Phone checkout and dashboard mockups in the product cards."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "OpenAI / Amazon / Mistral / Nvidia / Le Monde / Figma logos under the hero."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "uncertain",
+   "evidence": "Stripe blurple buttons and violet/orange gradient ribbons; long-standing brand colours."
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Animated gradient ribbon as brand signature",
+   "evidence": "hero background and lower sections"
+  },
+  {
+   "choice": "Bento of product cards each with its own live UI",
+   "evidence": "'Des solutions flexibles…'"
+  },
+  {
+   "choice": "Large figures band (135+, 1.9 Bn $US, 99.999 %)",
+   "evidence": "'Le pilier du commerce mondial'"
+  }
+ ]
+}

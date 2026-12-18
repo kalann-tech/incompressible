@@ -285,7 +285,7 @@ def page_report(S, name, g, hist_rows, out_dir):
     b.append(f'<div class="final"><div class="v">{fmt(O, 0) if O is not None else "—"}</div><div><div style="font-weight:600;font-size:17px">{te("report.final_title")}</div><p>{E(verdict(c))}</p></div></div>')
     b.append('<div class="grid3">')
     b.append(f'<div class="score"><div class="kicker">{te("report.card_quality")}</div><div class="v" style="color:{color_for(q["score"], 85, 60)}">{fmt(q["score"], 0)}</div>'
-             f'<div class="l">{te("report.gate_ok" if q["gate"] else "report.gate_ko")} · {te("report.card_contrast", v=T.pct(100 * q["contrast"]["pass_rate"], 1))}</div></div>')
+             f'<div class="l">{te("report.gate_snapshot" if q.get("snapshot") else ("report.gate_ok" if q["gate"] else "report.gate_ko"))} · {te("report.card_contrast", v=T.pct(100 * q["contrast"]["pass_rate"], 1))}</div></div>')
     b.append(f'<div class="score"><div class="kicker">{te("report.card_math")}</div><div class="v" style="color:{color_for(p["math_score"], 60, 45)}">{fmt(p["math_score"], 0)}</div>'
              f'<div class="l">{te("report.card_math_sub", rank=p["rank"], n=S["n"], a=fmt(p["atypicality"]["total"]))}</div></div>')
     gs = g["score"] if g else None

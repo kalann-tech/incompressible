@@ -1,0 +1,83 @@
+{
+ "rubric_version": "1.0",
+ "page": "nextjstemplates-play",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Blue centered hero: headline + subtitle + 'Download Now' (solid white) and 'Star on Github' (secondary)."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Dashboard screenshot in a browser frame under the hero."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale graygrids / Lineicons / Uideck / Ayro UI / TailGrids strip."
+  },
+  "icon_cards": {
+   "value": "present",
+   "evidence": "'Main Features Of Play': four cards, blue rounded-square icon + title + text + 'Learn More'."
+  },
+  "pricing_3": {
+   "value": "present",
+   "evidence": "Basic $100 / Premium $200 / Business $300, middle tagged 'Recommended'."
+  },
+  "faq_accordion": {
+   "value": "present",
+   "evidence": "'Any Questions? Answered' FAQ grid near the bottom."
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "Blue 'What Are You Looking For? Get Started Now' band."
+  },
+  "same_rhythm": {
+   "value": "present",
+   "evidence": "Small blue label + centered title + lorem subtitle on every section."
+  },
+  "default_font": {
+   "value": "present",
+   "evidence": "Inter only."
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "present",
+   "evidence": "Same white rounded cards with soft shadow everywhere."
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "present",
+   "evidence": "Generic icons in identical blue rounded squares."
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "present",
+   "evidence": "'Open-source SaaS Starter Kit and Boilerplate for Next.js'."
+  },
+  "vague_cta": {
+   "value": "present",
+   "evidence": "'Learn More', 'Know More', 'Purchase Now'."
+  },
+  "thin_testimonials": {
+   "value": "present",
+   "evidence": "Star-rated quotes 'Our members are so impressed…' with name only."
+  },
+  "placeholder": {
+   "value": "present",
+   "evidence": "'There are many variations of passages of Lorem Ipsum' under each title."
+  }
+ },
+ "distinctive": []
+}

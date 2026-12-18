@@ -1,0 +1,92 @@
+{
+ "rubric_version": "1.0",
+ "page": "retool",
+ "answers": {
+  "hero_stack": {
+   "value": "uncertain",
+   "evidence": "Centered headline + prompt box mockup + small pill; buttons are in the nav only."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Prompt input card floating on a gradient, then app gallery screenshots."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale Philips / Pinterest / ramp / Brex / Databricks logos."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "'Start today' with the prompt box again over glass shapes, before the footer."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "present",
+   "evidence": "Glowing gradient blur behind the prompt box in hero and final section."
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Giant 'Retool' wordmark filling the footer",
+   "evidence": "footer"
+  },
+  {
+   "choice": "Glass 3D shapes held by a hand",
+   "evidence": "'Start today'"
+  }
+ ]
+}

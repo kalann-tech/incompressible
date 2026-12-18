@@ -1,0 +1,83 @@
+{
+ "rubric_version": "1.0",
+ "page": "startbootstrap-business-frontpage",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Centered dark hero: headline + subtitle + 'Get Started' (solid) and 'Learn More' (outline)."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "logo_strip": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "icon_cards": {
+   "value": "present",
+   "evidence": "Three identical columns: blue rounded-square icon + 'Featured title' + paragraph."
+  },
+  "pricing_3": {
+   "value": "present",
+   "evidence": "'Pay as you grow': Free / Pro $9 / Enterprise $49, middle plan with solid button."
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "same_rhythm": {
+   "value": "present",
+   "evidence": "Each section: centered title + grey subtitle + content."
+  },
+  "default_font": {
+   "value": "present",
+   "evidence": "system-ui stack only, no chosen typeface."
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "present",
+   "evidence": "Generic Bootstrap Icons in identical blue rounded squares."
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "present",
+   "evidence": "'Present your business in a whole new way'."
+  },
+  "vague_cta": {
+   "value": "present",
+   "evidence": "'Get Started', 'Learn More', 'Call to action'."
+  },
+  "thin_testimonials": {
+   "value": "present",
+   "evidence": "Two testimonials signed 'Client Name, Location'."
+  },
+  "placeholder": {
+   "value": "present",
+   "evidence": "'Featured title', 'Client Name', 'Your Website 2023'."
+  }
+ },
+ "distinctive": []
+}

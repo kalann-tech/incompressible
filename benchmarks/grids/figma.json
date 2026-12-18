@@ -1,0 +1,96 @@
+{
+ "rubric_version": "1.0",
+ "page": "figma",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Canvas frames and editing panels shown as product visuals throughout."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Mercado Libre / Microsoft / Netflix / Pentagram / Slack / Stripe strip (twice)."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "uncertain",
+   "evidence": "Big black 'Commencer' bar."
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Hero is a live canvas of design frames being edited",
+   "evidence": "hero"
+  },
+  {
+   "choice": "Large 95 % statistic beside a long quote",
+   "evidence": "'Les produits que vous aimez…'"
+  },
+  {
+   "choice": "Expressive poster artworks grid",
+   "evidence": "'Une grande expressivité'"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "rubric_version": "1.0",
+ "page": "nextjstemplates-startup",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Centered dark hero: headline + subtitle + 'Get Pro' (solid) and 'Star on GitHub' (secondary)."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Video thumbnail and UI placeholder illustrations framed below 'We are ready to help' and 'Crafted for Startup'."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale FormBold / Uideck / TailGrids / Lineicons / TailAdmin / PlainAdmin strip."
+  },
+  "icon_cards": {
+   "value": "present",
+   "evidence": "'Main Features': six identical icon + title + paragraph blocks."
+  },
+  "pricing_3": {
+   "value": "present",
+   "evidence": "'Simple and Affordable Pricing': Lite / Basic / Plus with monthly/yearly toggle."
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "same_rhythm": {
+   "value": "present",
+   "evidence": "Every section: centered title + lorem subtitle + grid."
+  },
+  "default_font": {
+   "value": "present",
+   "evidence": "Inter only."
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "present",
+   "evidence": "Same dark rounded cards for testimonials, pricing, blog."
+  },
+  "decor_glow": {
+   "value": "present",
+   "evidence": "Blurred blue circles and swooshes in the hero background."
+  },
+  "emoji_icons": {
+   "value": "present",
+   "evidence": "Generic icons in identical blue squares on the features."
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "present",
+   "evidence": "'Free and Open-Source Next.js Template for Startup & SaaS'."
+  },
+  "vague_cta": {
+   "value": "present",
+   "evidence": "'Start Free Trial', 'Sign Up'."
+  },
+  "thin_testimonials": {
+   "value": "present",
+   "evidence": "Three star quotes 'Our members are so impressed…' with name only."
+  },
+  "placeholder": {
+   "value": "present",
+   "evidence": "'There are many variations of passages of Lorem Ipsum' under titles, grey placeholder illustrations."
+  }
+ },
+ "distinctive": []
+}

@@ -1,0 +1,92 @@
+{
+ "rubric_version": "1.0",
+ "page": "resend",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Email editor window and code panels framed in the dark sections."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Two rows of white customer logos (Warner Bros, Max, Raycast, Replit…)."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "uncertain",
+   "evidence": "Glowing blurred lights behind the editor and analytics panels."
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "present",
+   "evidence": "'Get started' as main button."
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "uncertain",
+   "evidence": "Demo email 'Welcome to ACME, user!'."
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "First letter of each heading drawn inside a circle",
+   "evidence": "every section title"
+  },
+  {
+   "choice": "Serif display face 'domaine' on a black developer site",
+   "evidence": "headings"
+  }
+ ]
+}

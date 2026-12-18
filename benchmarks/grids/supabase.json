@@ -1,0 +1,92 @@
+{
+ "rubric_version": "1.0",
+ "page": "supabase",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Dashboard (Table/SQL editor) framed under 'Stay productive…'."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale Lovable / Figma / bolt / GitHub… logos under the product grid."
+  },
+  "icon_cards": {
+   "value": "present",
+   "evidence": "Product bento: Database, Authentication, Edge Functions, Storage, Realtime, Vector with icon + title + text."
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "'Build in a weekend, scale to millions' + 'Start your project' right before the footer."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "present",
+   "evidence": "'Build in a weekend / Scale to millions'."
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "present",
+   "evidence": "'Join the community' wall of tweets, handle + one line, no figures."
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Green brand colour on light/dark with code-oriented layout",
+   "evidence": "whole page"
+  },
+  {
+   "choice": "Big ASCII-style GitHub star counter (116.1K)",
+   "evidence": "'Open source from day one'"
+  }
+ ]
+}
