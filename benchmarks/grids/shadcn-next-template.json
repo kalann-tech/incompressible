@@ -39,7 +39,7 @@
    "evidence": ""
   },
   "default_font": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Inter (next/font) partout."
   },
   "violet_accent": {
@@ -63,7 +63,7 @@
    "evidence": ""
   },
   "buzz_headline": {
-   "value": "présent",
+   "value": "present",
    "evidence": "« Beautifully designed components built with Radix UI and Tailwind CSS. »"
   },
   "vague_cta": {

@@ -3,7 +3,7 @@
  "page": "shadcn-taxonomy",
  "answers": {
   "hero_stack": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Pastille « Follow along on Twitter » au-dessus du titre centré, sous-titre, « Get Started » + « GitHub »."
   },
   "gradient_headline": {
@@ -19,7 +19,7 @@
    "evidence": ""
   },
   "icon_cards": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Section Features : 6 cartes icône + titre + 2 lignes."
   },
   "pricing_3": {
@@ -35,7 +35,7 @@
    "evidence": ""
   },
   "same_rhythm": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Hero, Features, Open Source : même gabarit titre centré + sous-titre."
   },
   "default_font": {
@@ -47,7 +47,7 @@
    "evidence": ""
   },
   "uniform_radius": {
-   "value": "incertain",
+   "value": "uncertain",
    "evidence": "Cartes au même arrondi + bordure fine (réglage shadcn par défaut probable)."
   },
   "decor_glow": {
@@ -67,7 +67,7 @@
    "evidence": ""
   },
   "vague_cta": {
-   "value": "présent",
+   "value": "present",
    "evidence": "« Get Started »."
   },
   "thin_testimonials": {

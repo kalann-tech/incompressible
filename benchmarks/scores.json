@@ -1,4 +1,5 @@
 {
+ "schema": 2,
  "names": [
   "cruip-landing",
   "cruip-open-react",
@@ -640,55 +641,55 @@
  "atypicality_mean": 71.82,
  "atypicality_sd": 2.86,
  "token_df": {
-  "section : hero": 10,
-  "thème clair": 8,
-  "section : pied de page": 7,
-  "peu ou pas de dégradés": 7,
-  "hero centré": 6,
-  "section : contenu": 6,
-  "police : inter": 5,
-  "enchaînement : hero → grille de fonctionnalités": 4,
-  "section : grille de fonctionnalités": 4,
-  "enchaînement : navigation → hero": 4,
-  "hero aligné à gauche": 4,
-  "section : navigation": 4,
-  "dégradés": 3,
-  "flou / glassmorphism": 3,
-  "rayon dominant : pilule/17+": 3,
-  "enchaînement : contenu → pied de page": 3,
-  "rayon dominant : 0": 3,
-  "rayon dominant : 5-8": 3,
-  "enchaînement : bande de logos → contenu": 2,
-  "enchaînement : hero → bande de logos": 2,
-  "section : appel à l'action": 2,
-  "section : bande de logos": 2,
-  "enchaînement : grille de fonctionnalités → contenu": 2,
-  "section : texte + visuel": 2,
-  "thème sombre": 2,
-  "enchaînement : appel à l'action → pied de page": 1,
-  "enchaînement : contenu → appel à l'action": 1,
-  "enchaînement : contenu → texte + visuel": 1,
-  "enchaînement : texte + visuel → pied de page": 1,
-  "rayon dominant : 9-16": 1,
-  "accent : cyan": 1,
-  "police : ui-sans-serif": 1,
-  "accent : jaune": 1,
-  "enchaînement : grille de fonctionnalités → texte + visuel": 1,
-  "enchaînement : texte + visuel → contenu": 1,
-  "police : kalam": 1,
-  "enchaînement : hero → contenu": 1,
-  "accent : bleu": 1,
-  "enchaînement : contenu → témoignages": 1,
-  "enchaînement : formulaire → pied de page": 1,
-  "enchaînement : témoignages → formulaire": 1,
-  "police : lato": 1,
-  "section : formulaire": 1,
-  "section : témoignages": 1,
-  "enchaînement : hero → pied de page": 1,
-  "police : geist": 1,
-  "enchaînement : grille de fonctionnalités → appel à l'action": 1,
-  "police : manrope": 1,
-  "police : ui-monospace": 1
+  "section:hero": 10,
+  "theme:light": 8,
+  "section:footer": 7,
+  "gradients:few": 7,
+  "hero:centered": 6,
+  "section:content": 6,
+  "font:inter": 5,
+  "flow:hero>features-grid": 4,
+  "section:features-grid": 4,
+  "flow:nav>hero": 4,
+  "hero:left": 4,
+  "section:nav": 4,
+  "gradients:yes": 3,
+  "blur": 3,
+  "radius:17+": 3,
+  "flow:content>footer": 3,
+  "radius:0": 3,
+  "radius:5-8": 3,
+  "flow:logos>content": 2,
+  "flow:hero>logos": 2,
+  "section:cta": 2,
+  "section:logos": 2,
+  "flow:features-grid>content": 2,
+  "section:split": 2,
+  "theme:dark": 2,
+  "flow:cta>footer": 1,
+  "flow:content>cta": 1,
+  "flow:content>split": 1,
+  "flow:split>footer": 1,
+  "radius:9-16": 1,
+  "accent:cyan": 1,
+  "font:ui-sans-serif": 1,
+  "accent:yellow": 1,
+  "flow:features-grid>split": 1,
+  "flow:split>content": 1,
+  "font:kalam": 1,
+  "flow:hero>content": 1,
+  "accent:blue": 1,
+  "flow:content>testimonials": 1,
+  "flow:form>footer": 1,
+  "flow:testimonials>form": 1,
+  "font:lato": 1,
+  "section:form": 1,
+  "section:testimonials": 1,
+  "flow:hero>footer": 1,
+  "font:geist": 1,
+  "flow:features-grid>cta": 1,
+  "font:manrope": 1,
+  "font:ui-monospace": 1
  },
  "pages": {
   "cruip-landing": {
@@ -754,105 +755,105 @@
     "normalized": 0.511,
     "tokens": [
      {
-      "token": "section : hero",
+      "token": "section:hero",
       "pages": 9,
       "of": 9,
       "p": 0.909,
       "bits": 0.14
      },
      {
-      "token": "thème clair",
+      "token": "theme:light",
       "pages": 7,
       "of": 9,
       "p": 0.727,
       "bits": 0.46
      },
      {
-      "token": "section : pied de page",
+      "token": "section:footer",
       "pages": 6,
       "of": 9,
       "p": 0.636,
       "bits": 0.65
      },
      {
-      "token": "hero centré",
+      "token": "hero:centered",
       "pages": 5,
       "of": 9,
       "p": 0.545,
       "bits": 0.87
      },
      {
-      "token": "section : contenu",
+      "token": "section:content",
       "pages": 5,
       "of": 9,
       "p": 0.545,
       "bits": 0.87
      },
      {
-      "token": "police : inter",
+      "token": "font:inter",
       "pages": 4,
       "of": 9,
       "p": 0.455,
       "bits": 1.14
      },
      {
-      "token": "dégradés",
+      "token": "gradients:yes",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "flou / glassmorphism",
+      "token": "blur",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "rayon dominant : pilule/17+",
+      "token": "radius:17+",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "enchaînement : bande de logos → contenu",
+      "token": "flow:logos>content",
       "pages": 1,
       "of": 9,
       "p": 0.182,
       "bits": 2.46
      },
      {
-      "token": "enchaînement : hero → bande de logos",
+      "token": "flow:hero>logos",
       "pages": 1,
       "of": 9,
       "p": 0.182,
       "bits": 2.46
      },
      {
-      "token": "section : appel à l'action",
+      "token": "section:cta",
       "pages": 1,
       "of": 9,
       "p": 0.182,
       "bits": 2.46
      },
      {
-      "token": "section : bande de logos",
+      "token": "section:logos",
       "pages": 1,
       "of": 9,
       "p": 0.182,
       "bits": 2.46
      },
      {
-      "token": "enchaînement : appel à l'action → pied de page",
+      "token": "flow:cta>footer",
       "pages": 0,
       "of": 9,
       "p": 0.091,
       "bits": 3.46
      },
      {
-      "token": "enchaînement : contenu → appel à l'action",
+      "token": "flow:content>cta",
       "pages": 0,
       "of": 9,
       "p": 0.091,
@@ -866,11 +867,11 @@
    ],
    "sequence": [
     "hero",
-    "bande de logos",
-    "contenu",
-    "contenu",
-    "appel à l'action",
-    "pied de page"
+    "logos",
+    "content",
+    "content",
+    "cta",
+    "footer"
    ],
    "accent": null,
    "headings": [
@@ -939,8 +940,14 @@
     "gate": true,
     "blocking": [],
     "issues": [
-     "mobile : 14 cible(s) tactile(s) de moins de 24 px",
-     "contraste WCAG : 1.3 % du texte sous le seuil AA"
+     {
+      "code": "tap_targets",
+      "n": 14
+     },
+     {
+      "code": "contrast",
+      "pct": 1.3
+     }
     ],
     "errors": [],
     "contrast": {
@@ -998,7 +1005,8 @@
     "blocked_external": []
    },
    "run_dir": "runs/cruip-landing",
-   "url": "http://127.0.0.1:3107/"
+   "url": "http://127.0.0.1:3107/",
+   "locale": "fr-FR"
   },
   "cruip-open-react": {
    "atypicality": {
@@ -1063,105 +1071,105 @@
     "normalized": 0.541,
     "tokens": [
      {
-      "token": "section : hero",
+      "token": "section:hero",
       "pages": 9,
       "of": 9,
       "p": 0.909,
       "bits": 0.14
      },
      {
-      "token": "section : pied de page",
+      "token": "section:footer",
       "pages": 6,
       "of": 9,
       "p": 0.636,
       "bits": 0.65
      },
      {
-      "token": "hero centré",
+      "token": "hero:centered",
       "pages": 5,
       "of": 9,
       "p": 0.545,
       "bits": 0.87
      },
      {
-      "token": "section : contenu",
+      "token": "section:content",
       "pages": 5,
       "of": 9,
       "p": 0.545,
       "bits": 0.87
      },
      {
-      "token": "police : inter",
+      "token": "font:inter",
       "pages": 4,
       "of": 9,
       "p": 0.455,
       "bits": 1.14
      },
      {
-      "token": "enchaînement : hero → grille de fonctionnalités",
+      "token": "flow:hero>features-grid",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "section : grille de fonctionnalités",
+      "token": "section:features-grid",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "dégradés",
+      "token": "gradients:yes",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "flou / glassmorphism",
+      "token": "blur",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "enchaînement : grille de fonctionnalités → contenu",
+      "token": "flow:features-grid>content",
       "pages": 1,
       "of": 9,
       "p": 0.182,
       "bits": 2.46
      },
      {
-      "token": "section : texte + visuel",
+      "token": "section:split",
       "pages": 1,
       "of": 9,
       "p": 0.182,
       "bits": 2.46
      },
      {
-      "token": "thème sombre",
+      "token": "theme:dark",
       "pages": 1,
       "of": 9,
       "p": 0.182,
       "bits": 2.46
      },
      {
-      "token": "enchaînement : contenu → texte + visuel",
+      "token": "flow:content>split",
       "pages": 0,
       "of": 9,
       "p": 0.091,
       "bits": 3.46
      },
      {
-      "token": "enchaînement : texte + visuel → pied de page",
+      "token": "flow:split>footer",
       "pages": 0,
       "of": 9,
       "p": 0.091,
       "bits": 3.46
      },
      {
-      "token": "rayon dominant : 9-16",
+      "token": "radius:9-16",
       "pages": 0,
       "of": 9,
       "p": 0.091,
@@ -1181,11 +1189,11 @@
    ],
    "sequence": [
     "hero",
-    "grille de fonctionnalités",
-    "contenu",
-    "contenu",
-    "texte + visuel",
-    "pied de page"
+    "features-grid",
+    "content",
+    "content",
+    "split",
+    "footer"
    ],
    "accent": null,
    "headings": [
@@ -1261,7 +1269,10 @@
     "gate": true,
     "blocking": [],
     "issues": [
-     "mobile : 29 cible(s) tactile(s) de moins de 24 px"
+     {
+      "code": "tap_targets",
+      "n": 29
+     }
     ],
     "errors": [],
     "contrast": {
@@ -1314,7 +1325,8 @@
     "blocked_external": []
    },
    "run_dir": "runs/cruip-open-react",
-   "url": "http://127.0.0.1:3108/"
+   "url": "http://127.0.0.1:3108/",
+   "locale": "fr-FR"
   },
   "ixartz-landing": {
    "atypicality": {
@@ -1379,91 +1391,91 @@
     "normalized": 0.482,
     "tokens": [
      {
-      "token": "section : hero",
+      "token": "section:hero",
       "pages": 9,
       "of": 9,
       "p": 0.909,
       "bits": 0.14
      },
      {
-      "token": "thème clair",
+      "token": "theme:light",
       "pages": 7,
       "of": 9,
       "p": 0.727,
       "bits": 0.46
      },
      {
-      "token": "peu ou pas de dégradés",
+      "token": "gradients:few",
       "pages": 6,
       "of": 9,
       "p": 0.636,
       "bits": 0.65
      },
      {
-      "token": "section : pied de page",
+      "token": "section:footer",
       "pages": 6,
       "of": 9,
       "p": 0.636,
       "bits": 0.65
      },
      {
-      "token": "hero centré",
+      "token": "hero:centered",
       "pages": 5,
       "of": 9,
       "p": 0.545,
       "bits": 0.87
      },
      {
-      "token": "section : contenu",
+      "token": "section:content",
       "pages": 5,
       "of": 9,
       "p": 0.545,
       "bits": 0.87
      },
      {
-      "token": "enchaînement : contenu → pied de page",
+      "token": "flow:content>footer",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "rayon dominant : 0",
+      "token": "radius:0",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "enchaînement : bande de logos → contenu",
+      "token": "flow:logos>content",
       "pages": 1,
       "of": 9,
       "p": 0.182,
       "bits": 2.46
      },
      {
-      "token": "enchaînement : hero → bande de logos",
+      "token": "flow:hero>logos",
       "pages": 1,
       "of": 9,
       "p": 0.182,
       "bits": 2.46
      },
      {
-      "token": "section : bande de logos",
+      "token": "section:logos",
       "pages": 1,
       "of": 9,
       "p": 0.182,
       "bits": 2.46
      },
      {
-      "token": "accent : cyan",
+      "token": "accent:cyan",
       "pages": 0,
       "of": 9,
       "p": 0.091,
       "bits": 3.46
      },
      {
-      "token": "police : ui-sans-serif",
+      "token": "font:ui-sans-serif",
       "pages": 0,
       "of": 9,
       "p": 0.091,
@@ -1478,13 +1490,13 @@
    ],
    "sequence": [
     "hero",
-    "bande de logos",
-    "contenu",
-    "contenu",
-    "contenu",
-    "contenu",
-    "contenu",
-    "pied de page"
+    "logos",
+    "content",
+    "content",
+    "content",
+    "content",
+    "content",
+    "footer"
    ],
    "accent": "cyan",
    "headings": [
@@ -1523,8 +1535,14 @@
     "gate": true,
     "blocking": [],
     "issues": [
-     "mobile : 12 cible(s) tactile(s) de moins de 24 px",
-     "contraste WCAG : 76.2 % du texte sous le seuil AA"
+     {
+      "code": "tap_targets",
+      "n": 12
+     },
+     {
+      "code": "contrast",
+      "pct": 76.2
+     }
     ],
     "errors": [],
     "contrast": {
@@ -1592,7 +1610,8 @@
     "blocked_external": []
    },
    "run_dir": "runs/ixartz-landing",
-   "url": "http://127.0.0.1:3109/"
+   "url": "http://127.0.0.1:3109/",
+   "locale": "fr-FR"
   },
   "realize-me-landing": {
    "atypicality": {
@@ -1657,112 +1676,112 @@
     "normalized": 0.573,
     "tokens": [
      {
-      "token": "section : hero",
+      "token": "section:hero",
       "pages": 9,
       "of": 9,
       "p": 0.909,
       "bits": 0.14
      },
      {
-      "token": "section : pied de page",
+      "token": "section:footer",
       "pages": 6,
       "of": 9,
       "p": 0.636,
       "bits": 0.65
      },
      {
-      "token": "hero centré",
+      "token": "hero:centered",
       "pages": 5,
       "of": 9,
       "p": 0.545,
       "bits": 0.87
      },
      {
-      "token": "section : contenu",
+      "token": "section:content",
       "pages": 5,
       "of": 9,
       "p": 0.545,
       "bits": 0.87
      },
      {
-      "token": "enchaînement : hero → grille de fonctionnalités",
+      "token": "flow:hero>features-grid",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "section : grille de fonctionnalités",
+      "token": "section:features-grid",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "dégradés",
+      "token": "gradients:yes",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "enchaînement : contenu → pied de page",
+      "token": "flow:content>footer",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "flou / glassmorphism",
+      "token": "blur",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "rayon dominant : pilule/17+",
+      "token": "radius:17+",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "section : texte + visuel",
+      "token": "section:split",
       "pages": 1,
       "of": 9,
       "p": 0.182,
       "bits": 2.46
      },
      {
-      "token": "thème sombre",
+      "token": "theme:dark",
       "pages": 1,
       "of": 9,
       "p": 0.182,
       "bits": 2.46
      },
      {
-      "token": "accent : jaune",
+      "token": "accent:yellow",
       "pages": 0,
       "of": 9,
       "p": 0.091,
       "bits": 3.46
      },
      {
-      "token": "enchaînement : grille de fonctionnalités → texte + visuel",
+      "token": "flow:features-grid>split",
       "pages": 0,
       "of": 9,
       "p": 0.091,
       "bits": 3.46
      },
      {
-      "token": "enchaînement : texte + visuel → contenu",
+      "token": "flow:split>content",
       "pages": 0,
       "of": 9,
       "p": 0.091,
       "bits": 3.46
      },
      {
-      "token": "police : kalam",
+      "token": "font:kalam",
       "pages": 0,
       "of": 9,
       "p": 0.091,
@@ -1774,13 +1793,13 @@
    "cliches": [],
    "sequence": [
     "hero",
-    "grille de fonctionnalités",
-    "grille de fonctionnalités",
-    "texte + visuel",
-    "contenu",
-    "pied de page"
+    "features-grid",
+    "features-grid",
+    "split",
+    "content",
+    "footer"
    ],
-   "accent": "jaune",
+   "accent": "yellow",
    "headings": [
     {
      "tag": "h1",
@@ -1883,7 +1902,8 @@
     "blocked_external": []
    },
    "run_dir": "runs/realize-me-landing",
-   "url": "http://127.0.0.1:3101/"
+   "url": "http://127.0.0.1:3101/",
+   "locale": "fr-FR"
   },
   "shadcn-next-template": {
    "atypicality": {
@@ -1948,56 +1968,56 @@
     "normalized": 0.312,
     "tokens": [
      {
-      "token": "section : hero",
+      "token": "section:hero",
       "pages": 9,
       "of": 9,
       "p": 0.909,
       "bits": 0.14
      },
      {
-      "token": "thème clair",
+      "token": "theme:light",
       "pages": 7,
       "of": 9,
       "p": 0.727,
       "bits": 0.46
      },
      {
-      "token": "peu ou pas de dégradés",
+      "token": "gradients:few",
       "pages": 6,
       "of": 9,
       "p": 0.636,
       "bits": 0.65
      },
      {
-      "token": "police : inter",
+      "token": "font:inter",
       "pages": 4,
       "of": 9,
       "p": 0.455,
       "bits": 1.14
      },
      {
-      "token": "enchaînement : navigation → hero",
+      "token": "flow:nav>hero",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "hero aligné à gauche",
+      "token": "hero:left",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "section : navigation",
+      "token": "section:nav",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "rayon dominant : 5-8",
+      "token": "radius:5-8",
       "pages": 2,
       "of": 9,
       "p": 0.273,
@@ -2011,7 +2031,7 @@
     "open source"
    ],
    "sequence": [
-    "navigation",
+    "nav",
     "hero"
    ],
    "accent": null,
@@ -2073,7 +2093,8 @@
     "blocked_external": []
    },
    "run_dir": "runs/shadcn-next-template",
-   "url": "http://127.0.0.1:3102/"
+   "url": "http://127.0.0.1:3102/",
+   "locale": "fr-FR"
   },
   "shadcn-taxonomy": {
    "atypicality": {
@@ -2138,84 +2159,84 @@
     "normalized": 0.359,
     "tokens": [
      {
-      "token": "section : hero",
+      "token": "section:hero",
       "pages": 9,
       "of": 9,
       "p": 0.909,
       "bits": 0.14
      },
      {
-      "token": "thème clair",
+      "token": "theme:light",
       "pages": 7,
       "of": 9,
       "p": 0.727,
       "bits": 0.46
      },
      {
-      "token": "peu ou pas de dégradés",
+      "token": "gradients:few",
       "pages": 6,
       "of": 9,
       "p": 0.636,
       "bits": 0.65
      },
      {
-      "token": "section : pied de page",
+      "token": "section:footer",
       "pages": 6,
       "of": 9,
       "p": 0.636,
       "bits": 0.65
      },
      {
-      "token": "hero centré",
+      "token": "hero:centered",
       "pages": 5,
       "of": 9,
       "p": 0.545,
       "bits": 0.87
      },
      {
-      "token": "section : contenu",
+      "token": "section:content",
       "pages": 5,
       "of": 9,
       "p": 0.545,
       "bits": 0.87
      },
      {
-      "token": "police : inter",
+      "token": "font:inter",
       "pages": 4,
       "of": 9,
       "p": 0.455,
       "bits": 1.14
      },
      {
-      "token": "enchaînement : navigation → hero",
+      "token": "flow:nav>hero",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "section : navigation",
+      "token": "section:nav",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "enchaînement : contenu → pied de page",
+      "token": "flow:content>footer",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "rayon dominant : 5-8",
+      "token": "radius:5-8",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "enchaînement : hero → contenu",
+      "token": "flow:hero>content",
       "pages": 0,
       "of": 9,
       "p": 0.091,
@@ -2228,11 +2249,11 @@
     "open source"
    ],
    "sequence": [
-    "navigation",
+    "nav",
     "hero",
-    "contenu",
-    "contenu",
-    "pied de page"
+    "content",
+    "content",
+    "footer"
    ],
    "accent": null,
    "headings": [
@@ -2327,7 +2348,8 @@
     ]
    },
    "run_dir": "runs/shadcn-taxonomy",
-   "url": "http://127.0.0.1:3103/"
+   "url": "http://127.0.0.1:3103/",
+   "locale": "fr-FR"
   },
   "startbootstrap": {
    "atypicality": {
@@ -2392,133 +2414,133 @@
     "normalized": 0.579,
     "tokens": [
      {
-      "token": "section : hero",
+      "token": "section:hero",
       "pages": 9,
       "of": 9,
       "p": 0.909,
       "bits": 0.14
      },
      {
-      "token": "thème clair",
+      "token": "theme:light",
       "pages": 7,
       "of": 9,
       "p": 0.727,
       "bits": 0.46
      },
      {
-      "token": "peu ou pas de dégradés",
+      "token": "gradients:few",
       "pages": 6,
       "of": 9,
       "p": 0.636,
       "bits": 0.65
      },
      {
-      "token": "section : pied de page",
+      "token": "section:footer",
       "pages": 6,
       "of": 9,
       "p": 0.636,
       "bits": 0.65
      },
      {
-      "token": "hero centré",
+      "token": "hero:centered",
       "pages": 5,
       "of": 9,
       "p": 0.545,
       "bits": 0.87
      },
      {
-      "token": "section : contenu",
+      "token": "section:content",
       "pages": 5,
       "of": 9,
       "p": 0.545,
       "bits": 0.87
      },
      {
-      "token": "enchaînement : hero → grille de fonctionnalités",
+      "token": "flow:hero>features-grid",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "enchaînement : navigation → hero",
+      "token": "flow:nav>hero",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "section : grille de fonctionnalités",
+      "token": "section:features-grid",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "section : navigation",
+      "token": "section:nav",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "rayon dominant : 5-8",
+      "token": "radius:5-8",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "enchaînement : grille de fonctionnalités → contenu",
+      "token": "flow:features-grid>content",
       "pages": 1,
       "of": 9,
       "p": 0.182,
       "bits": 2.46
      },
      {
-      "token": "accent : bleu",
+      "token": "accent:blue",
       "pages": 0,
       "of": 9,
       "p": 0.091,
       "bits": 3.46
      },
      {
-      "token": "enchaînement : contenu → témoignages",
+      "token": "flow:content>testimonials",
       "pages": 0,
       "of": 9,
       "p": 0.091,
       "bits": 3.46
      },
      {
-      "token": "enchaînement : formulaire → pied de page",
+      "token": "flow:form>footer",
       "pages": 0,
       "of": 9,
       "p": 0.091,
       "bits": 3.46
      },
      {
-      "token": "enchaînement : témoignages → formulaire",
+      "token": "flow:testimonials>form",
       "pages": 0,
       "of": 9,
       "p": 0.091,
       "bits": 3.46
      },
      {
-      "token": "police : lato",
+      "token": "font:lato",
       "pages": 0,
       "of": 9,
       "p": 0.091,
       "bits": 3.46
      },
      {
-      "token": "section : formulaire",
+      "token": "section:form",
       "pages": 0,
       "of": 9,
       "p": 0.091,
       "bits": 3.46
      },
      {
-      "token": "section : témoignages",
+      "token": "section:testimonials",
       "pages": 0,
       "of": 9,
       "p": 0.091,
@@ -2534,15 +2556,15 @@
     "what people are saying"
    ],
    "sequence": [
-    "navigation",
+    "nav",
     "hero",
-    "grille de fonctionnalités",
-    "contenu",
-    "témoignages",
-    "formulaire",
-    "pied de page"
+    "features-grid",
+    "content",
+    "testimonials",
+    "form",
+    "footer"
    ],
-   "accent": "bleu",
+   "accent": "blue",
    "headings": [
     {
      "tag": "h1",
@@ -2595,8 +2617,14 @@
     "gate": true,
     "blocking": [],
     "issues": [
-     "mobile : 4 cible(s) tactile(s) de moins de 24 px",
-     "contraste WCAG : 3.1 % du texte sous le seuil AA"
+     {
+      "code": "tap_targets",
+      "n": 4
+     },
+     {
+      "code": "contrast",
+      "pct": 3.1
+     }
     ],
     "errors": [],
     "contrast": {
@@ -2663,7 +2691,8 @@
     ]
    },
    "run_dir": "runs/startbootstrap",
-   "url": "http://127.0.0.1:8801/index.html"
+   "url": "http://127.0.0.1:8801/index.html",
+   "locale": "fr-FR"
   },
   "vercel-blog-starter": {
    "atypicality": {
@@ -2728,56 +2757,56 @@
     "normalized": 0.355,
     "tokens": [
      {
-      "token": "section : hero",
+      "token": "section:hero",
       "pages": 9,
       "of": 9,
       "p": 0.909,
       "bits": 0.14
      },
      {
-      "token": "thème clair",
+      "token": "theme:light",
       "pages": 7,
       "of": 9,
       "p": 0.727,
       "bits": 0.46
      },
      {
-      "token": "peu ou pas de dégradés",
+      "token": "gradients:few",
       "pages": 6,
       "of": 9,
       "p": 0.636,
       "bits": 0.65
      },
      {
-      "token": "section : pied de page",
+      "token": "section:footer",
       "pages": 6,
       "of": 9,
       "p": 0.636,
       "bits": 0.65
      },
      {
-      "token": "police : inter",
+      "token": "font:inter",
       "pages": 4,
       "of": 9,
       "p": 0.455,
       "bits": 1.14
      },
      {
-      "token": "hero aligné à gauche",
+      "token": "hero:left",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "rayon dominant : 0",
+      "token": "radius:0",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "enchaînement : hero → pied de page",
+      "token": "flow:hero>footer",
       "pages": 0,
       "of": 9,
       "p": 0.091,
@@ -2791,7 +2820,7 @@
    ],
    "sequence": [
     "hero",
-    "pied de page"
+    "footer"
    ],
    "accent": null,
    "headings": [
@@ -2870,7 +2899,8 @@
     "blocked_external": []
    },
    "run_dir": "runs/vercel-blog-starter",
-   "url": "http://127.0.0.1:3105/"
+   "url": "http://127.0.0.1:3105/",
+   "locale": "fr-FR"
   },
   "vercel-create-next-app": {
    "atypicality": {
@@ -2935,42 +2965,42 @@
     "normalized": 0.387,
     "tokens": [
      {
-      "token": "section : hero",
+      "token": "section:hero",
       "pages": 9,
       "of": 9,
       "p": 0.909,
       "bits": 0.14
      },
      {
-      "token": "thème clair",
+      "token": "theme:light",
       "pages": 7,
       "of": 9,
       "p": 0.727,
       "bits": 0.46
      },
      {
-      "token": "peu ou pas de dégradés",
+      "token": "gradients:few",
       "pages": 6,
       "of": 9,
       "p": 0.636,
       "bits": 0.65
      },
      {
-      "token": "hero aligné à gauche",
+      "token": "hero:left",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "rayon dominant : 0",
+      "token": "radius:0",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "police : geist",
+      "token": "font:geist",
       "pages": 0,
       "of": 9,
       "p": 0.091,
@@ -3000,7 +3030,10 @@
     "gate": true,
     "blocking": [],
     "issues": [
-     "1 erreur(s) JavaScript / console"
+     {
+      "code": "js_errors",
+      "n": 1
+     }
     ],
     "errors": [
      "console: Received `%s` for a non-boolean attribute `%s`.\n\nIf you want to write it to the DOM, pass a string instead: %s=\"%s\" or %s={value.toString()}. true preload preload true preload"
@@ -3044,7 +3077,8 @@
     "blocked_external": []
    },
    "run_dir": "runs/vercel-create-next-app",
-   "url": "http://127.0.0.1:3106/"
+   "url": "http://127.0.0.1:3106/",
+   "locale": "fr-FR"
   },
   "vercel-saas-starter": {
    "atypicality": {
@@ -3109,91 +3143,91 @@
     "normalized": 0.517,
     "tokens": [
      {
-      "token": "section : hero",
+      "token": "section:hero",
       "pages": 9,
       "of": 9,
       "p": 0.909,
       "bits": 0.14
      },
      {
-      "token": "thème clair",
+      "token": "theme:light",
       "pages": 7,
       "of": 9,
       "p": 0.727,
       "bits": 0.46
      },
      {
-      "token": "peu ou pas de dégradés",
+      "token": "gradients:few",
       "pages": 6,
       "of": 9,
       "p": 0.636,
       "bits": 0.65
      },
      {
-      "token": "enchaînement : hero → grille de fonctionnalités",
+      "token": "flow:hero>features-grid",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "enchaînement : navigation → hero",
+      "token": "flow:nav>hero",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "hero aligné à gauche",
+      "token": "hero:left",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "section : grille de fonctionnalités",
+      "token": "section:features-grid",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "section : navigation",
+      "token": "section:nav",
       "pages": 3,
       "of": 9,
       "p": 0.364,
       "bits": 1.46
      },
      {
-      "token": "rayon dominant : pilule/17+",
+      "token": "radius:17+",
       "pages": 2,
       "of": 9,
       "p": 0.273,
       "bits": 1.87
      },
      {
-      "token": "section : appel à l'action",
+      "token": "section:cta",
       "pages": 1,
       "of": 9,
       "p": 0.182,
       "bits": 2.46
      },
      {
-      "token": "enchaînement : grille de fonctionnalités → appel à l'action",
+      "token": "flow:features-grid>cta",
       "pages": 0,
       "of": 9,
       "p": 0.091,
       "bits": 3.46
      },
      {
-      "token": "police : manrope",
+      "token": "font:manrope",
       "pages": 0,
       "of": 9,
       "p": 0.091,
       "bits": 3.46
      },
      {
-      "token": "police : ui-monospace",
+      "token": "font:ui-monospace",
       "pages": 0,
       "of": 9,
       "p": 0.091,
@@ -3207,10 +3241,10 @@
     "seamless"
    ],
    "sequence": [
-    "navigation",
+    "nav",
     "hero",
-    "grille de fonctionnalités",
-    "appel à l'action"
+    "features-grid",
+    "cta"
    ],
    "accent": null,
    "headings": [
@@ -3249,8 +3283,14 @@
     "gate": true,
     "blocking": [],
     "issues": [
-     "mobile : 3 cible(s) tactile(s) de moins de 24 px",
-     "contraste WCAG : 1.9 % du texte sous le seuil AA"
+     {
+      "code": "tap_targets",
+      "n": 3
+     },
+     {
+      "code": "contrast",
+      "pct": 1.9
+     }
     ],
     "errors": [],
     "contrast": {
@@ -3298,7 +3338,8 @@
     "blocked_external": []
    },
    "run_dir": "runs/vercel-saas-starter",
-   "url": "http://127.0.0.1:3104/"
+   "url": "http://127.0.0.1:3104/",
+   "locale": "fr-FR"
   }
  }
 }

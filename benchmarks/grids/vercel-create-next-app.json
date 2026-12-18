@@ -39,7 +39,7 @@
    "evidence": ""
   },
   "default_font": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Geist (police par défaut de create-next-app)."
   },
   "violet_accent": {
@@ -75,7 +75,7 @@
    "evidence": ""
   },
   "placeholder": {
-   "value": "présent",
+   "value": "present",
    "evidence": "« To get started, edit the page.tsx file. »"
   }
  },
