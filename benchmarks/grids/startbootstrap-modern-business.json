@@ -1,0 +1,83 @@
+{
+ "rubric_version": "1.0",
+ "page": "startbootstrap-modern-business",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "uncertain",
+   "evidence": "Hero image slot on the right is an empty/broken image placeholder."
+  },
+  "logo_strip": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "icon_cards": {
+   "value": "present",
+   "evidence": "Four identical blocks: blue rounded-square icon + 'Featured title' + paragraph."
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "Blue 'New products, delivered to you.' newsletter banner just before the footer."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "present",
+   "evidence": "system-ui stack only."
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "present",
+   "evidence": "Same rounded corners and light shadow on blog cards, banner and icon tiles."
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "present",
+   "evidence": "Generic Bootstrap Icons in identical blue squares."
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "present",
+   "evidence": "'Get Started', 'Learn More', 'Call to action'."
+  },
+  "thin_testimonials": {
+   "value": "uncertain",
+   "evidence": "One quote from 'Tom Ato, CEO, Pomodoro' with no detail."
+  },
+  "placeholder": {
+   "value": "present",
+   "evidence": "'Featured title', 'Blog post title', lorem ipsum, 'Your Website 2023'."
+  }
+ },
+ "distinctive": []
+}

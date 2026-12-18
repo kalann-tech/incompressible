@@ -1,0 +1,88 @@
+{
+ "rubric_version": "1.0",
+ "page": "attio",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Centered small pill + 'Welcome to agentic revenue.' + subtitle + 'Talk to sales' and 'Start for free'."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "CRM app window with shadow under the hero; framed product panels throughout."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale Granola / turbopuffer / Modal / Railway / Listen… logo grid."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "uncertain",
+   "evidence": "Bottom not fully captured; 'Live from day one' + 'Start for free' is the last visible prompt."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "uncertain",
+   "evidence": "'Welcome to agentic revenue.'"
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Tiempos serif headings with grey run-on sentence continuation",
+   "evidence": "every section title"
+  }
+ ]
+}

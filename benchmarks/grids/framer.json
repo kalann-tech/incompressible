@@ -1,0 +1,88 @@
+{
+ "rubric_version": "1.0",
+ "page": "framer",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Editor canvas windows (HAUS site) and panels framed on dark backgrounds."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "White Dribbble / Lecora / Zapier / Perplexity / Miro / ramp logos under the hero."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Showcase of customer sites as large photographic tiles",
+   "evidence": "'Shipped with Framer'"
+  }
+ ]
+}

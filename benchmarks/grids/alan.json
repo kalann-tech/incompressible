@@ -1,0 +1,92 @@
+{
+ "rubric_version": "1.0",
+ "page": "alan",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Centered headline + subtitle + 'Mon devis en 2 min' (solid) and 'Demander une démo' (secondary)."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "App phone mockup held by 3D characters under the hero; phones in later sections."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale client logos under the key figures."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "uncertain",
+   "evidence": "Bottom of the page not fully rendered in the capture (scroll animations left sections faded)."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "3D clay characters and a purple bear mascot",
+   "evidence": "hero and 'La santé n'attend pas'"
+  },
+  {
+   "choice": "Key figures row (1,1 million, 4,9/5 étoiles, 1 000 Alaners)",
+   "evidence": "under the hero"
+  }
+ ]
+}

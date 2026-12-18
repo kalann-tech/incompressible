@@ -1,0 +1,88 @@
+{
+ "rubric_version": "1.0",
+ "page": "dub",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Centered small pill + 'Turn clicks into revenue' + subtitle + 'Start for free' (solid) and 'Get a demo' (secondary)."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Dashboard framed under the hero, and product panels per feature."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale Framer / Granola / Superhuman / clay / Buffer… logos."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "uncertain",
+   "evidence": "Bottom of page not reached in the capture beyond 'Trusted by startups and enterprises'."
+  },
+  "same_rhythm": {
+   "value": "present",
+   "evidence": "Each section: small coloured label + left title + subtitle + 'Explore…' button + framed panel."
+  },
+  "default_font": {
+   "value": "present",
+   "evidence": "Inter body with Satoshi headings; close to the generic SaaS default."
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "present",
+   "evidence": "Same rounded white cards with soft shadow around every panel."
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "uncertain",
+   "evidence": "'Turn clicks into revenue'."
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "uncertain",
+   "evidence": "Quotes with name and company logo, some with figures ('millions of clicks')."
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Live counters (links created, events tracked, revenue) as social proof",
+   "evidence": "'Built to scale'"
+  }
+ ]
+}

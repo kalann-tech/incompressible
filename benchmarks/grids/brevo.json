@@ -1,0 +1,92 @@
+{
+ "rubric_version": "1.0",
+ "page": "brevo",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Campaign and phone mockups in channel cards."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale Louis Vuitton / Carrefour / Montblanc… logos."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "Green 'Prêt à grandir avec Brevo ?' banner + two buttons right before the footer."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "uncertain",
+   "evidence": "'En savoir plus' links next to concrete 'S'inscrire gratuitement'."
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "uncertain",
+   "evidence": "Several broken images shown as alt text ('Développez votre activité…image')."
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Rotating words in the headline (email / interaction / SMS / achat)",
+   "evidence": "hero"
+  },
+  {
+   "choice": "Real small-business stories with figures (+32 %, 41 %)",
+   "evidence": "'De vraies histoires'"
+  }
+ ]
+}

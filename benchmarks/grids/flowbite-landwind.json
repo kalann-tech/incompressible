@@ -1,0 +1,88 @@
+{
+ "rubric_version": "1.0",
+ "page": "flowbite-landwind",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale airbnb / Google / Microsoft / Spotify / mailchimp / Mashable strip under the hero."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "present",
+   "evidence": "Starter $29 / Company $99 / Enterprise $499 with violet buttons."
+  },
+  "faq_accordion": {
+   "value": "present",
+   "evidence": "'Frequently asked questions' accordion at the bottom."
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "'Start your free trial today' + violet button right before the footer."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "present",
+   "evidence": "ui-sans-serif system stack."
+  },
+  "violet_accent": {
+   "value": "present",
+   "evidence": "Violet primary buttons, links and badges throughout."
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "present",
+   "evidence": "'Building digital products & brands.'"
+  },
+  "vague_cta": {
+   "value": "uncertain",
+   "evidence": "'Get started' buttons on plans; hero links are concrete ('View on GitHub')."
+  },
+  "thin_testimonials": {
+   "value": "present",
+   "evidence": "One quote from 'Micheal Gough, CEO at Google' with no figures."
+  },
+  "placeholder": {
+   "value": "present",
+   "evidence": "Template self-description as body copy ('This free and open-source landing page template…')."
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "3D target illustration with floating UI chips as hero visual",
+   "evidence": "hero"
+  }
+ ]
+}

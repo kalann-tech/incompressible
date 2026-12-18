@@ -1,0 +1,92 @@
+{
+ "rubric_version": "1.0",
+ "page": "webflow",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Designer UI windows and floating site thumbnails around the hero."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Two rows of greyscale Verifone / Dropbox / Spotify / Amazon… logos."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "uncertain",
+   "evidence": "'Commencer' main button."
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Fanned 3D stack of customer sites",
+   "evidence": "#MadeinWebflow"
+  },
+  {
+   "choice": "Customer portraits with large result figures (32, 20 %, 6M$)",
+   "evidence": "'Plus de 300 000 marques…'"
+  }
+ ]
+}

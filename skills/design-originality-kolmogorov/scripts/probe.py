@@ -221,13 +221,15 @@ EXTRACT_JS = r"""
   const isWrapper = (el, sub) => sub.length >= 2 && (el.getBoundingClientRect().height > 1.6 * vh || ['MAIN', 'ARTICLE'].includes(el.tagName) || sub.filter(c => c.tagName === 'SECTION').length >= 2);
   let minW = 0.5;
   let segs = [];
+  // Les conteneurs « display: contents » n'ont pas de boîte (0 × 0) : on les traverse pour voir leurs enfants.
+  const flat = (el) => [...el.children].flatMap(c => getComputedStyle(c).display === 'contents' ? flat(c) : [c]);
   const walk = (el, depth) => {
-    const kids = [...el.children].filter(significant);
+    const kids = flat(el).filter(significant);
     if (kids.length === 0) { if (el !== document.body) segs.push(el); return; }
     if (kids.length === 1 && depth < 8) return walk(kids[0], depth + 1);
     for (const k of kids) {
       const r = k.getBoundingClientRect();
-      const sub = [...k.children].filter(significant);
+      const sub = flat(k).filter(significant);
       if (isWrapper(k, sub) && depth < 8) walk(k, depth + 1); else segs.push(k);
     }
   };
@@ -235,6 +237,18 @@ EXTRACT_JS = r"""
   // Mise en page en colonne étroite (portfolios, sites éditoriaux) : moins de 3 blocs trouvés sur une page
   // haute -> on recommence en acceptant des blocs plus étroits (30 % de la largeur).
   if (segs.length < 3 && pageH > 1.5 * vh) { minW = 0.3; segs = []; walk(document.body, 0); }
+  // Enveloppe géante (layout Next.js / Nuxt qui emballe toute la page dans un seul conteneur, sous une bannière) :
+  // un bloc qui couvre plus de la moitié d'une page haute n'est pas une section ; on descend dans ses enfants
+  // (en sautant les chaînes à enfant unique) tant qu'on trouve au moins 2 blocs.
+  const children = (el) => { let k = flat(el).filter(significant), d = 0;
+    while (k.length === 1 && d++ < 12) { el = k[0]; k = flat(el).filter(significant); } return k; };
+  for (let pass = 0; pass < 6 && pageH > 2 * vh; pass++) {
+    const i = segs.findIndex(s => s.getBoundingClientRect().height > 0.5 * pageH);
+    if (i < 0) break;
+    const k = children(segs[i]);
+    if (k.length < 2) break;
+    segs.splice(i, 1, ...k);
+  }
   const sections = segs.map((s, i) => {
     const r = R(s);
     const q = (x) => s.querySelectorAll(x).length;

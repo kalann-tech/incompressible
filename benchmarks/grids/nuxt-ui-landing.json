@@ -1,0 +1,92 @@
+{
+ "rubric_version": "1.0",
+ "page": "nuxt-ui-landing",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Centered: small pill badge + 'Observe less. Understand more.' + subtitle + 'Start for free' (solid) and 'View demo'."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Terminal window mockup with command output under the hero."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "'TRUSTED BY ENGINEERING TEAMS AT' with greyscale logos."
+  },
+  "icon_cards": {
+   "value": "present",
+   "evidence": "Three identical blocks: small icon square + title + text under 'Every signal, one surface.'"
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "'Ready to stop firefighting?' + 'Start for free' + install command right before the footer."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "present",
+   "evidence": "'Observe less. Understand more.' — slogan pattern that fits any analytics product."
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "uncertain",
+   "evidence": "Fictional product 'telemetry' with invented metrics (99.99%, <50ms, 148+)."
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Lime-green accent on black with monospace labels",
+   "evidence": "whole page"
+  },
+  {
+   "choice": "Install command shown as a CTA",
+   "evidence": "hero and final band"
+  }
+ ]
+}

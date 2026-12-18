@@ -1,0 +1,83 @@
+{
+ "rubric_version": "1.0",
+ "page": "airtable",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Centered headline + subtitle + 'Get started for free' (solid) and 'Book demo' (secondary)."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Product video/app frame under the hero and app cards in the bento."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale Harvey / Mercor / Amazon / Walmart / J&J logos."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "'Start building with Airtable' + button just before the footer."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "present",
+   "evidence": "Archivo alone, generic grotesque with no pairing."
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "present",
+   "evidence": "Same rounded corners on every bento tile."
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "present",
+   "evidence": "'All your teams, all their workflows—connected in one workspace'."
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "uncertain",
+   "evidence": "One eBay quote with name and role, no figures."
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": []
+}

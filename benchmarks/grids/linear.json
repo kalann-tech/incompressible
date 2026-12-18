@@ -1,0 +1,92 @@
+{
+ "rubric_version": "1.0",
+ "page": "linear",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Full app window (issue 'Trip summary') shown under the hero and again for each feature."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "OpenAI / Vercel / ElevenLabs / Salesforce / Figma / coinbase / ramp logos in white under the hero."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "'Built for the future. Available today.' + 'Get started' / 'Talk to sales' right before the footer."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "uncertain",
+   "evidence": "'Get started' as main button, next to the concrete 'Request a demo'."
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Left-aligned two-tone headings (white line + grey line) on every section",
+   "evidence": "all sections"
+  },
+  {
+   "choice": "Testimonials as large quote tiles, one in flat lime yellow",
+   "evidence": "customer quotes"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "rubric_version": "1.0",
+ "page": "tailscale",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Centered headline + subtitle + 'Start connecting devices' (solid) and 'Contact sales' (link)."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Admin console in a laptop frame for 'Business VPN' and a framed machines list."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale cohere / duolingo / Mistral AI / Microsoft / NVIDIA / Revolut logos."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "Dark 'Secure your networking using identity with Tailscale' banner + buttons before the footer."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "uncertain",
+   "evidence": "Wall of tweets 'Developer approved' with handle and one line."
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Self-deprecating headline 'Maybe don't put it on the public internet.'",
+   "evidence": "hero"
+  },
+  {
+   "choice": "Customer stats cards (1,000+ hours, 25x, 90 %) instead of plain logos",
+   "evidence": "'60,000 businesses choose Tailscale'"
+  }
+ ]
+}

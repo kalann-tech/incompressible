@@ -137,6 +137,10 @@ def quality(probe: dict, run_dir=None) -> dict:
     vps = probe.get("viewports", {})
     issues, blocking = [], []
     pen = 0.0
+    # Capture .mhtml : les scripts ne tournent pas, la mise en page est figée dans l'état desktop de la capture et
+    # seules les images chargées à ce moment-là sont dans le fichier. Débordements, images manquantes et erreurs JS
+    # y sont surtout des artefacts : le score qualité reste affiché, mais il ne bloque pas le score final.
+    snapshot = str(probe.get("rendered_from") or probe.get("url", "")).lower().endswith(".mhtml")
     for name, q in vps.items():
         if "load_error" in q:
             blocking.append({"code": "load_error", "vp": name, "error": q["load_error"][:80]})
@@ -214,7 +218,7 @@ def quality(probe: dict, run_dir=None) -> dict:
     pen += 20 * (1 - pass_rate)
     score = max(0.0, 100.0 - pen)
     return {
-        "score": round(score, 1), "gate": not blocking and score >= 60,
+        "score": round(score, 1), "gate": True if snapshot else (not blocking and score >= 60), "snapshot": snapshot,
         "blocking": blocking, "issues": issues, "errors": errs[:10],
         "contrast": {"pass_rate": round(pass_rate, 4), "checked_chars": int(checked), "unverifiable_chars": int(unk),
                      "worst": sorted(worst)[:5]},

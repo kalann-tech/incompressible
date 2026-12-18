@@ -1,0 +1,83 @@
+{
+ "rubric_version": "1.0",
+ "page": "render",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Service graph and terminal panels framed beside the hero and each feature."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Base44 / Fortune / Bluesky / OpenAI / BlackRock / Shopify logos under the hero."
+  },
+  "icon_cards": {
+   "value": "present",
+   "evidence": "'Intuitive infrastructure designed for builders': grid of identical small icon + title + two lines."
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "'Start building with Render' violet band + button right before the footer."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "present",
+   "evidence": "Violet gradient bands and violet highlighted text."
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "present",
+   "evidence": "Blurred violet/pink haze in the stack and closing bands."
+  },
+  "emoji_icons": {
+   "value": "present",
+   "evidence": "Generic line icons repeated in the infrastructure and security grids."
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "uncertain",
+   "evidence": "'Your fastest path to production for any workload'."
+  },
+  "vague_cta": {
+   "value": "present",
+   "evidence": "'Get started', 'Learn more'."
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": []
+}

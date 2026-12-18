@@ -1,0 +1,88 @@
+{
+ "rubric_version": "1.0",
+ "page": "startbootstrap-new-age",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Phone mockup floating on a violet circle in the hero and again beside the features."
+  },
+  "logo_strip": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "icon_cards": {
+   "value": "uncertain",
+   "evidence": "Features: four blocks icon + title + two lines in a 2×2 grid next to the phone."
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "Violet 'Get the app now!' band with store badges right before the footer."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "present",
+   "evidence": "Violet → blue gradient bands (quote band, final band) and violet blob behind the phone."
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "present",
+   "evidence": "Violet circle and scattered dot decorations behind the device mockups."
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "uncertain",
+   "evidence": "Single quote 'An intuitive solution…' credited only to a TNW logo."
+  },
+  "placeholder": {
+   "value": "present",
+   "evidence": "'© Your Website 2023', broken image in 'Enter a new age of web design'."
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Large light-weight Kanit display headings, left aligned",
+   "evidence": "hero and 'Stop waiting. Start building.'"
+  }
+ ]
+}

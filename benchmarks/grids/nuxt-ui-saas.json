@@ -1,0 +1,83 @@
+{
+ "rubric_version": "1.0",
+ "page": "nuxt-ui-saas",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Centered headline with one blue word + subtitle + 'Get started' (solid) and 'Use this template' (secondary)."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Large grey screenshot frame (empty image placeholder) under the hero."
+  },
+  "logo_strip": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "icon_cards": {
+   "value": "present",
+   "evidence": "'Everything You Need to Ship': six identical cards, icon + title + two lines."
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "'Ready to build an amazing SaaS?' + two buttons before the footer."
+  },
+  "same_rhythm": {
+   "value": "present",
+   "evidence": "Centered title + subtitle + grid on most sections."
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "present",
+   "evidence": "Same rounded light cards and soft borders throughout."
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "present",
+   "evidence": "Generic Lucide icons in identical tinted squares."
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "present",
+   "evidence": "'Ship Your SaaS at light speed'."
+  },
+  "vague_cta": {
+   "value": "present",
+   "evidence": "'Get started'."
+  },
+  "thin_testimonials": {
+   "value": "present",
+   "evidence": "Wall of quotes with name and title only, no figures."
+  },
+  "placeholder": {
+   "value": "present",
+   "evidence": "Empty grey image placeholders in the hero and feature rows."
+  }
+ },
+ "distinctive": []
+}

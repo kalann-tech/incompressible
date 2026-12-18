@@ -1,0 +1,92 @@
+{
+ "rubric_version": "1.0",
+ "page": "clerk",
+ "answers": {
+  "hero_stack": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Sign-in and account components framed as floating cards under the hero."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale durable / Higgsfield / samaya / Inngest… logos with usage figures."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "present",
+   "evidence": "'Frequently asked questions' accordion near the bottom."
+  },
+  "final_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "uncertain",
+   "evidence": "Declared ui-sans-serif; headings render in a fallback serif because the brand font was not captured."
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "present",
+   "evidence": "Same dark rounded tiles with identical inner glow in the 'Auth that keeps evolving' bento."
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "present",
+   "evidence": "'Trusted around the world' wall of quotes with name and role only."
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Real UI components (sign-in, org switcher) as the page illustrations",
+   "evidence": "hero and bento"
+  },
+  {
+   "choice": "Chamfered band edges between light and dark sections",
+   "evidence": "section transitions"
+  }
+ ]
+}

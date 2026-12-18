@@ -1,0 +1,88 @@
+{
+ "rubric_version": "1.0",
+ "page": "loom",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Centered headline + subtitle + 'Get Loom for free' (solid) and 'Install Chrome Extension' (secondary)."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Recorded video frame with play button under the hero; app UI pieces on pastel cards."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale Lacoste / Postclick / Tesla / Volvo / Walmart / Disney logos."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "uncertain",
+   "evidence": "Blue 'How to use async video…' blog promo near the end rather than a sign-up band."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "present",
+   "evidence": "Same large-radius blue and pastel cards repeated."
+  },
+  "decor_glow": {
+   "value": "present",
+   "evidence": "Soft pastel blobs behind feature cards."
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "present",
+   "evidence": "'Learn more', 'See all use cases'."
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Statistic as social proof: 64 % of Forbes AI 50 are customers",
+   "evidence": "below the hero"
+  }
+ ]
+}

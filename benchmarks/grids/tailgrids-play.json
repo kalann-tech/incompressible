@@ -1,0 +1,83 @@
+{
+ "rubric_version": "1.0",
+ "page": "tailgrids-play",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Blue centered hero: headline + subtitle + 'Download Now' (solid white) and 'Star on GitHub' (secondary)."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Dashboard screenshot in a browser frame below the hero."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale partner logos (graygrids, Lineicons, Uideck, Ayro UI, TailGrids) above the footer."
+  },
+  "icon_cards": {
+   "value": "present",
+   "evidence": "'Main Features Of Play': four identical cards, blue rounded-square icon + title + text + 'Learn More'."
+  },
+  "pricing_3": {
+   "value": "present",
+   "evidence": "'Awesome Pricing Plan': Starter $25 / Basic $59 / Premium $99, middle tagged 'Recommended'."
+  },
+  "faq_accordion": {
+   "value": "present",
+   "evidence": "'Any Questions? Look Here' FAQ block near the bottom."
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "Blue 'What Are You Looking For? Get Started Now' band."
+  },
+  "same_rhythm": {
+   "value": "present",
+   "evidence": "Each section: small blue label + centered title + lorem subtitle + content."
+  },
+  "default_font": {
+   "value": "present",
+   "evidence": "Inter only."
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "present",
+   "evidence": "Same rounded white cards with soft shadow for features, team, pricing, blog."
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "present",
+   "evidence": "Generic icons in identical blue rounded squares."
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "present",
+   "evidence": "'Open-Source Web Template for SaaS, Startup, Apps, and More'."
+  },
+  "vague_cta": {
+   "value": "present",
+   "evidence": "'Learn More', 'Know More', 'Purchase Now'."
+  },
+  "thin_testimonials": {
+   "value": "present",
+   "evidence": "Three star-rated quotes from 'Sabo Masties', 'Musharof Chowdhury'… no context."
+  },
+  "placeholder": {
+   "value": "present",
+   "evidence": "'There are many variations of passages of Lorem Ipsum' under every title; repeated FAQ question."
+  }
+ },
+ "distinctive": []
+}

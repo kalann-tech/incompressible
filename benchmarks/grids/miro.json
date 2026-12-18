@@ -1,0 +1,92 @@
+{
+ "rubric_version": "1.0",
+ "page": "miro",
+ "answers": {
+  "hero_stack": {
+   "value": "uncertain",
+   "evidence": "Centered headline + subtitle + email field and one blue button; no pill, no second button."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Board screenshots with sticky notes beside each use-case tab."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Greyscale Sony / PayPal / Ubisoft / Asos… logos."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "present",
+   "evidence": "Large violet blurred halo behind the hero."
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "uncertain",
+   "evidence": "'La couche de collaboration dont vos outils d'IA ont besoin.'"
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "absent",
+   "evidence": ""
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Customer photos with large result figures (3.6x, 50 %, 2x)",
+   "evidence": "'Aller vite est essentiel…'"
+  },
+  {
+   "choice": "Hand-written annotations on boards",
+   "evidence": "product visuals"
+  }
+ ]
+}

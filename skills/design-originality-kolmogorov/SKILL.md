@@ -59,8 +59,11 @@ Originality is **relative**: you need the page to audit + comparison pages.
   python scripts/snapshot.py urls.csv --out snapshots/          # urls.csv: name,group,url
   python scripts/probe.py --manifest snapshots/manifest.json --out runs/
   ```
-  In an `.mhtml` file the page's scripts don't run: the quality check is therefore partial (no JS errors,
-  layout frozen as it was at capture time).
+  In an `.mhtml` file the page's scripts don't run: the quality check is shown for information only and does not
+  block the final score (layout frozen as it was at capture time, only the images loaded then are in the file).
+  Before measuring, look at each capture's `.png` preview: leave out captures stuck on an intro/loading screen or
+  mostly blank (content drawn by scroll animations), and say so in the report — they would look alike only because
+  they are empty.
 - **Groups**: give each page a `--group` label (`target` for the audited page, `template`, `saas`, `award`…).
   With several groups, the benchmark adds a known-groups validation (means, AUC award vs templates,
   Spearman correlation with the expected order template < SaaS < award).

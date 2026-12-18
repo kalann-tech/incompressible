@@ -14,7 +14,9 @@
    "file": "linear.mhtml",
    "bytes": 3423586,
    "sha256": "235f018d4762dfb4530907d07e71bc3221b37a1cb8c638956f8b32d0cd7e2409",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.49,
+   "usable": true
   },
   {
    "name": "vercel",
@@ -29,7 +31,9 @@
    "file": "vercel.mhtml",
    "bytes": 1883215,
    "sha256": "f6b27b924d1f9dc43664aafb7de148fb689d5eba5674e0593e1244c78458b28d",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.23,
+   "usable": true
   },
   {
    "name": "stripe",
@@ -44,7 +48,9 @@
    "file": "stripe.mhtml",
    "bytes": 2539190,
    "sha256": "f38e89eea6b98fc376b5ce209c8f88d92eb2a27897771b4c33ab71798dcbb07c",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.77,
+   "usable": true
   },
   {
    "name": "notion",
@@ -59,7 +65,9 @@
    "file": "notion.mhtml",
    "bytes": 3752291,
    "sha256": "40bfc79e9bc7abe09b3cfaf134a41cc9f22316c665d25ca31aeee4de733c2a96",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.7,
+   "usable": true
   },
   {
    "name": "figma",
@@ -74,7 +82,9 @@
    "file": "figma.mhtml",
    "bytes": 2578501,
    "sha256": "2e435a72decf60f4119c2a5df25b8645e9eee4f034e595f896703b155cc984ce",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.68,
+   "usable": true
   },
   {
    "name": "raycast",
@@ -89,7 +99,9 @@
    "file": "raycast.mhtml",
    "bytes": 3464537,
    "sha256": "724a9f0e9c305bd148020fba56083cee53993b9f003ca7eafd58ae6e99ce8439",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.46,
+   "usable": true
   },
   {
    "name": "supabase",
@@ -104,7 +116,9 @@
    "file": "supabase.mhtml",
    "bytes": 2581888,
    "sha256": "66384731df5d107e3971ec17d87052eb7d60cc548beeed0241cbbc982005cdf1",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.59,
+   "usable": true
   },
   {
    "name": "resend",
@@ -119,7 +133,9 @@
    "file": "resend.mhtml",
    "bytes": 3299428,
    "sha256": "403ae47686de740566ef60e4fb24b02ff8c1c288499ac3989bc7b70ea3b69127",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.63,
+   "usable": true
   },
   {
    "name": "cal-com",
@@ -134,7 +150,9 @@
    "file": "cal-com.mhtml",
    "bytes": 1765223,
    "sha256": "4499c5d7be8fdca3013746d79e43cd3c90393bd4131e79fc950e0e9bf121b4f7",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.68,
+   "usable": true
   },
   {
    "name": "posthog",
@@ -149,7 +167,9 @@
    "file": "posthog.mhtml",
    "bytes": 3101084,
    "sha256": "3fe351dbfc89264cae246d2034d1a6c1b5974fcce05e6d07cd2c36b1a4978eaa",
-   "status": "ok"
+   "status": "ok",
+   "painted": 1.0,
+   "usable": true
   },
   {
    "name": "clerk",
@@ -164,7 +184,9 @@
    "file": "clerk.mhtml",
    "bytes": 2635107,
    "sha256": "8c0ad6ed85839d8a623f3712f9ab8c04de1a785963c49a0df9bf54f7d98bef14",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.66,
+   "usable": true
   },
   {
    "name": "neon",
@@ -179,7 +201,9 @@
    "file": "neon.mhtml",
    "bytes": 1707786,
    "sha256": "54b480287e1dd0fea1342427fc82ddfb21fa2c7298688b51204972ee8400df72",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.57,
+   "usable": true
   },
   {
    "name": "railway",
@@ -194,7 +218,9 @@
    "file": "railway.mhtml",
    "bytes": 2954168,
    "sha256": "7b2cf10e6b0aa6d13952b449f772ca55ce5779c29efb4caa117fe13e2cc8e70a",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.59,
+   "usable": true
   },
   {
    "name": "render",
@@ -209,7 +235,9 @@
    "file": "render.mhtml",
    "bytes": 2724340,
    "sha256": "ab1477116b8383972b41a7d1cd520ff9a46e2c9ebdc2e629099db87fdf6f48a2",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.7,
+   "usable": true
   },
   {
    "name": "sentry",
@@ -224,7 +252,9 @@
    "file": "sentry.mhtml",
    "bytes": 2652801,
    "sha256": "1398514e6a5913ee8db3e23a9c63c3af0d2e4095416a736e0e002a5e7c6c64a0",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.81,
+   "usable": true
   },
   {
    "name": "airtable",
@@ -239,7 +269,9 @@
    "file": "airtable.mhtml",
    "bytes": 8301595,
    "sha256": "a6cd4da9e658e7746f51e804126ba2fec6c775d47be1911ee083c88846c1f56c",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.74,
+   "usable": true
   },
   {
    "name": "loom",
@@ -254,7 +286,9 @@
    "file": "loom.mhtml",
    "bytes": 4690660,
    "sha256": "51d17c90aa32d98e148bc8dd49bf1f2216f147408be80ecd6f2a528bacfb3a96",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.74,
+   "usable": true
   },
   {
    "name": "miro",
@@ -269,7 +303,9 @@
    "file": "miro.mhtml",
    "bytes": 2678746,
    "sha256": "ae69b27dde304115eeb9d724255a278b99ea497052c6334f85547712eee16ec5",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.55,
+   "usable": true
   },
   {
    "name": "framer",
@@ -284,7 +320,9 @@
    "file": "framer.mhtml",
    "bytes": 5255171,
    "sha256": "72500415fad8f5982b1d472b7b3939b14df62a0076a46e8679526471cb17c840",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.6,
+   "usable": true
   },
   {
    "name": "webflow",
@@ -299,7 +337,9 @@
    "file": "webflow.mhtml",
    "bytes": 7097882,
    "sha256": "5b026ab501782394a38756b191b9910575ded47978b91f5a12919852f910bace",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.83,
+   "usable": true
   },
   {
    "name": "zapier",
@@ -314,7 +354,9 @@
    "file": "zapier.mhtml",
    "bytes": 2140163,
    "sha256": "5cd4e81b063d32d71efe952418d0a429fa6706aa2b12cc382ff661426c7c47d5",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.6,
+   "usable": true
   },
   {
    "name": "intercom",
@@ -329,7 +371,9 @@
    "file": "intercom.mhtml",
    "bytes": 2490838,
    "sha256": "5cddeef9af054fdf33e26c653311e5ba417d203c3e86bae6820af08b611731ad",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.79,
+   "usable": true
   },
   {
    "name": "calendly",
@@ -344,7 +388,9 @@
    "file": "calendly.mhtml",
    "bytes": 3058071,
    "sha256": "f35a00fd79cbeefe22d0b3656929338c6d5823dd3eea2b09fdfc3fbf1a7dc657",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.61,
+   "usable": true
   },
   {
    "name": "pitch",
@@ -359,7 +405,9 @@
    "file": "pitch.mhtml",
    "bytes": 2497672,
    "sha256": "107b86057c192940656812d2004317eefad5e6490342836c70cedccd1d22731a",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.78,
+   "usable": true
   },
   {
    "name": "superhuman",
@@ -374,7 +422,9 @@
    "file": "superhuman.mhtml",
    "bytes": 1373781,
    "sha256": "ed2b2f5598353aa3f5d0ac2f5b09160edc56dc39440b23ec57caf70013db92d2",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.72,
+   "usable": true
   },
   {
    "name": "retool",
@@ -389,7 +439,9 @@
    "file": "retool.mhtml",
    "bytes": 1803072,
    "sha256": "3139b78812a88ae596752af938586d00350dbce110c08942c86d60de50bb72b3",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.7,
+   "usable": true
   },
   {
    "name": "tailscale",
@@ -404,7 +456,9 @@
    "file": "tailscale.mhtml",
    "bytes": 2008627,
    "sha256": "937dabf99155259ae6c07ac74442b406ed236722d65163d72dc396865510e7eb",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.74,
+   "usable": true
   },
   {
    "name": "1password",
@@ -419,7 +473,9 @@
    "file": "1password.mhtml",
    "bytes": 5175033,
    "sha256": "04e6b744214269f22920b1a24a67c95d62fa4994e909f1c46cf78cd5b4146555",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.75,
+   "usable": true
   },
   {
    "name": "dub",
@@ -434,7 +490,9 @@
    "file": "dub.mhtml",
    "bytes": 12438357,
    "sha256": "1ca56b0f6e8b0ed2db1478646cbbf6b56146345b0c011aaa2639a4cdbf7918fd",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.63,
+   "usable": true
   },
   {
    "name": "plausible",
@@ -449,7 +507,9 @@
    "file": "plausible.mhtml",
    "bytes": 270975,
    "sha256": "ec186e25702b188edf02724c9233a9b61833f611ab53818869747598acde4ec9",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.73,
+   "usable": true
   },
   {
    "name": "mintlify",
@@ -464,7 +524,9 @@
    "file": "mintlify.mhtml",
    "bytes": 2892857,
    "sha256": "d6915df82dbca89bcc2bbb22e3994e59f13ab62cc7936bb8079a5b3fa5cc6600",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.51,
+   "usable": true
   },
   {
    "name": "cursor",
@@ -479,7 +541,9 @@
    "file": "cursor.mhtml",
    "bytes": 3544450,
    "sha256": "6eecc8a88033248e7a8e46459b9af7f17d0b7dea39a5ab03794f194ddef5f2cf",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.72,
+   "usable": true
   },
   {
    "name": "qonto",
@@ -494,7 +558,9 @@
    "file": "qonto.mhtml",
    "bytes": 9109468,
    "sha256": "8e0e72804f6abb7637c52a9f123cc5704164d49078b3f4d6cd224e3ccea307f9",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.77,
+   "usable": true
   },
   {
    "name": "alan",
@@ -509,7 +575,9 @@
    "file": "alan.mhtml",
    "bytes": 3393769,
    "sha256": "3ca8f6cc8b5116e21d272ea301d1e7e74ef341fb85d0c01bde64bac279598c8d",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.69,
+   "usable": true
   },
   {
    "name": "pennylane",
@@ -524,7 +592,9 @@
    "file": "pennylane.mhtml",
    "bytes": 1577927,
    "sha256": "38cc22ae01a001ba57c129b0d816a588e4a249a2574121f1c7040c050fe51ce8",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.86,
+   "usable": true
   },
   {
    "name": "payfit",
@@ -539,7 +609,9 @@
    "file": "payfit.mhtml",
    "bytes": 2729639,
    "sha256": "9d0de02869f157741fc612ea3ebab97b1f69feab9d03d990d62e09c507fc0f73",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.81,
+   "usable": true
   },
   {
    "name": "brevo",
@@ -554,7 +626,9 @@
    "file": "brevo.mhtml",
    "bytes": 3342596,
    "sha256": "b1f9c64157fc46b0a40fa15982431145e2cdbf288a6c55e72b135b59731b648f",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.71,
+   "usable": true
   },
   {
    "name": "mistral",
@@ -569,7 +643,9 @@
    "file": "mistral.mhtml",
    "bytes": 1611456,
    "sha256": "de9db794ffb8ab3f701f8e789ebab4419c4c891a5ba0183011424afb9d48ab91",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.64,
+   "usable": true
   },
   {
    "name": "award-quynh-cao",
@@ -584,7 +660,10 @@
    "file": "award-quynh-cao.mhtml",
    "bytes": 534007,
    "sha256": "07c7d070b1d481f8920253faaa237fd62b1740a4243f450b329857ce3816d94d",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.36,
+   "usable": false,
+   "excluded_reason": "intro_screen"
   },
   {
    "name": "award-merci-michel",
@@ -599,7 +678,10 @@
    "file": "award-merci-michel.mhtml",
    "bytes": 842336,
    "sha256": "8b407f63c5dd4c23043ce7338166390709e3173f27995b320cd5d8fbfd70e0e3",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.44,
+   "usable": false,
+   "excluded_reason": "intro_screen"
   },
   {
    "name": "award-content-architecture",
@@ -614,7 +696,9 @@
    "file": "award-content-architecture.mhtml",
    "bytes": 2327903,
    "sha256": "5596b940ace242b4dbf58a66faccaa09489ac135f73cd6917e604d178312f059",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.56,
+   "usable": true
   },
   {
    "name": "award-yogi-suria",
@@ -629,7 +713,10 @@
    "file": "award-yogi-suria.mhtml",
    "bytes": 74810,
    "sha256": "614b29fdfd80dea0255b01f99641b3c4f2a24c33567c884c3cb80b407fd0662b",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.02,
+   "usable": false,
+   "excluded_reason": "intro_screen"
   },
   {
    "name": "award-fine-acts",
@@ -644,7 +731,9 @@
    "file": "award-fine-acts.mhtml",
    "bytes": 4222666,
    "sha256": "e43498c91c174ca7f37c0ae7dd895241e02f050ec8e4dd5b7849f3f0ef766236",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.28,
+   "usable": true
   },
   {
    "name": "award-ethiack",
@@ -659,7 +748,9 @@
    "file": "award-ethiack.mhtml",
    "bytes": 2252576,
    "sha256": "c36c1dd050e3e321b79ab9f0160aa2916af985b02bdc87597a38a616c4aebb3b",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.39,
+   "usable": true
   },
   {
    "name": "award-yehor-herasymenko",
@@ -674,7 +765,9 @@
    "file": "award-yehor-herasymenko.mhtml",
    "bytes": 36249,
    "sha256": "b77cdf187d963cbdf0474759d44de167ceaef977e6ce620718c93178609d115d",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.28,
+   "usable": true
   },
   {
    "name": "award-monument",
@@ -689,7 +782,10 @@
    "file": "award-monument.mhtml",
    "bytes": 4768756,
    "sha256": "c4a28806f972164bcee5631352ccddb7c1561930d9d53778ef968eb6d19ceecd",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.09,
+   "usable": false,
+   "excluded_reason": "scroll_driven_blank"
   },
   {
    "name": "award-griflan-labs",
@@ -704,7 +800,10 @@
    "file": "award-griflan-labs.mhtml",
    "bytes": 193555,
    "sha256": "64776429db33c5995f4e9f543a4f5143e51feda4f4b4ac952585d44217abbaff",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.12,
+   "usable": false,
+   "excluded_reason": "intro_screen"
   },
   {
    "name": "award-continuance",
@@ -719,7 +818,10 @@
    "file": "award-continuance.mhtml",
    "bytes": 451333,
    "sha256": "4062e22ed9eff3edab78e829c5a153d1396c205e3a201d98d0ec8f2918a5dc70",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.08,
+   "usable": false,
+   "excluded_reason": "intro_screen"
   },
   {
    "name": "award-premotio",
@@ -734,7 +836,10 @@
    "file": "award-premotio.mhtml",
    "bytes": 1250654,
    "sha256": "4925610edf0ef77c38930f0e31b6d8de110e731ea114f70c37e776e1dca717d6",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.05,
+   "usable": false,
+   "excluded_reason": "scroll_driven_blank"
   },
   {
    "name": "award-monet-100",
@@ -749,7 +854,10 @@
    "file": "award-monet-100.mhtml",
    "bytes": 1024662,
    "sha256": "0c618036dc459ae8faef1b76e37578f6225b02d92ea22abfae54e71b4881aa4f",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.08,
+   "usable": false,
+   "excluded_reason": "scroll_driven_blank"
   },
   {
    "name": "award-pda-architecture",
@@ -764,7 +872,9 @@
    "file": "award-pda-architecture.mhtml",
    "bytes": 792843,
    "sha256": "0c89cf4665fb19a7a3705d716f9ecc47c7be7256180104c60482f067da52fa07",
-   "status": "ok"
+   "status": "ok",
+   "painted": 1.0,
+   "usable": true
   },
   {
    "name": "award-garcy-studio",
@@ -779,7 +889,9 @@
    "file": "award-garcy-studio.mhtml",
    "bytes": 336947,
    "sha256": "443b08d38bd7eb2b2de4d7afc5337f977c2d0478e4fdd80237ede143ac5534dd",
-   "status": "ok"
+   "status": "ok",
+   "painted": 1.0,
+   "usable": true
   },
   {
    "name": "award-casa-momo",
@@ -794,7 +906,9 @@
    "file": "award-casa-momo.mhtml",
    "bytes": 6531278,
    "sha256": "a954b06d1d3f0c49a1eb02ed7ea7378ae0c47171ff1b8b805fb9e75533416f67",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.61,
+   "usable": true
   },
   {
    "name": "award-daddy-yankee",
@@ -809,7 +923,9 @@
    "file": "award-daddy-yankee.mhtml",
    "bytes": 4525070,
    "sha256": "c4c7ea1527bc9c346aefb08a3d37197ce1c3eedcb9036595bd92c77a29c07e79",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.36,
+   "usable": true
   },
   {
    "name": "award-chande-bootcamp",
@@ -824,7 +940,9 @@
    "file": "award-chande-bootcamp.mhtml",
    "bytes": 8388709,
    "sha256": "10bd69d95d8449c8a2bfdf72f55ecd34a6a409b7fb9692b1c23a7a394331bfd5",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.59,
+   "usable": true
   },
   {
    "name": "award-arc-marumo",
@@ -839,7 +957,10 @@
    "file": "award-arc-marumo.mhtml",
    "bytes": 919188,
    "sha256": "d22d2e648d474166f6503a42d32961c3c365c05e8967269fda15f039a374cadb",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.84,
+   "usable": false,
+   "excluded_reason": "intro_screen"
   },
   {
    "name": "award-walton-opportunity",
@@ -854,7 +975,10 @@
    "file": "award-walton-opportunity.mhtml",
    "bytes": 2574162,
    "sha256": "1941648239da980ec0806b7438b9b9f0e3e6a428efa9b6e464ad2e9bc7c1c223",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.09,
+   "usable": false,
+   "excluded_reason": "scroll_driven_blank"
   },
   {
    "name": "attio",
@@ -869,7 +993,9 @@
    "file": "attio.mhtml",
    "bytes": 2032260,
    "sha256": "86ab777accec32c8137209b75509371bd52af6e1e0c4c189c51254cafd2080b3",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.57,
+   "usable": true
   },
   {
    "name": "clickup",
@@ -884,7 +1010,9 @@
    "file": "clickup.mhtml",
    "bytes": 6052322,
    "sha256": "5514e4cf80d1092abfad81de2c4d34555b1c1d2c38b9c9c596d8df9ddc94fc19",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.74,
+   "usable": true
   },
   {
    "name": "award-pragen-hatlen",
@@ -899,7 +1027,11 @@
    "file": "award-pragen-hatlen.mhtml",
    "bytes": 9245015,
    "sha256": "635ce6354e4fc0401fff587b6458cceaaab66d3dc6484ae865d388a5e68e7074",
-   "status": "ok"
+   "status": "ok",
+   "painted": 0.05,
+   "usable": false,
+   "excluded_reason": "scroll_driven_blank"
   }
- ]
+ ],
+ "exclusion_rule": "A capture is left out of the benchmark when it stopped on an intro/loading screen (flagged at capture time) or when less than 10 % of the full-page screenshot is painted (content drawn only by scroll-driven animation). Pages with fewer than 3 sections are kept in the similarity matrix but get no final score, as for every audit."
 }

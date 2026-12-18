@@ -1,0 +1,88 @@
+{
+ "rubric_version": "1.0",
+ "page": "notion",
+ "answers": {
+  "hero_stack": {
+   "value": "present",
+   "evidence": "Centered headline + subtitle + 'Get Notion free' (solid) and 'Request a demo' (secondary)."
+  },
+  "gradient_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "floating_mockup": {
+   "value": "present",
+   "evidence": "Notion app window on a nature-photo background under the hero."
+  },
+  "logo_strip": {
+   "value": "present",
+   "evidence": "Customer workspaces (OpenAI, Figma, ramp, Cursor) shown as app columns under 'The smartest teams…'."
+  },
+  "icon_cards": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "pricing_3": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "faq_accordion": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "final_cta": {
+   "value": "present",
+   "evidence": "'Join the new way of working.' + same two buttons before the footer."
+  },
+  "same_rhythm": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "default_font": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "violet_accent": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "uniform_radius": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "decor_glow": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "emoji_icons": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "new_default": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "buzz_headline": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "vague_cta": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "thin_testimonials": {
+   "value": "absent",
+   "evidence": ""
+  },
+  "placeholder": {
+   "value": "uncertain",
+   "evidence": "Demo workspace 'Acme HQ' in the product mockup."
+  }
+ },
+ "distinctive": [
+  {
+   "choice": "Real customer workspaces as social proof instead of logos",
+   "evidence": "'The smartest teams already work this way.'"
+  }
+ ]
+}

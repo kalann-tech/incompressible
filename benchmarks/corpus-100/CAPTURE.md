@@ -42,3 +42,23 @@ python probe.py --manifest ~/incompressible-snapshots/manifest.json --out ~/inco
 ```
 
 Then send back the `~/incompressible-runs` folder (or the `.mhtml` files + `manifest.json`) to compute the full benchmark.
+
+## Status (18/12/2026)
+
+All 60 live pages were captured on 18/12/2026 and measured offline. Five SaaS pages (Notion, Airtable, Superhuman,
+1Password, PayFit) were captured again with a stronger cookie-refusal script.
+
+Eleven award captures are kept in `manifest.json` but left out of the benchmark (`"usable": false`). The rule is
+mechanical: a capture is left out when it stopped on an intro/loading screen (noted at capture time), or when less than
+10 % of the full-page screenshot is painted (`painted` field), which happens when the content is drawn only by
+scroll-driven animation.
+
+| Page | Reason | Painted |
+|---|---|---:|
+| award-quynh-cao, award-merci-michel, award-yogi-suria, award-griflan-labs, award-continuance, award-arc-marumo | Intro / loading screen | 0.02 – 0.84 |
+| award-monument, award-premotio, award-monet-100, award-walton-opportunity, award-pragen-hatlen | Scroll-driven, mostly blank | 0.05 – 0.09 |
+
+What this says about the method: a static capture does not see sites built as a scroll experience. Award-winning
+sites are the most exposed, so the `award` group is smaller than planned (9 usable pages). Pages whose document is a
+single screen (inner scroll container: PostHog, PDA, Garcy, Yehor Herasymenko) stay in the matrix; those with fewer
+than 3 sections get no final score, as for any audit.
