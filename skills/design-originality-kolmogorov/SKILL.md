@@ -1,118 +1,119 @@
 ---
 name: design-originality-kolmogorov
-description: "Mesure de façon reproductible l'originalité d'une page web ou d'une landing (Next.js, React, HTML…) face à un corpus de pages de référence : contrôle qualité et responsive dans Chrome, scores mathématiques (atypicité, Vendi score, compression, surprisal), grille IA fixe versionnée, historique, et rapport HTML/PDF/PNG mis en forme. À utiliser dès qu'on demande si un site « fait template », « fait IA », est générique, original, ou se démarque de shadcn / Vercel / Tailwind, ou pour comparer plusieurs sites et suivre l'évolution d'un design dans le temps. Les rapports sont rendus dans la langue de l'utilisateur (français, anglais, extensible). Also use when asked in English whether a site “looks like a template”, “looks AI-generated”, is generic or original."
+description: "Reproducibly measures how original a web page or landing page (Next.js, React, HTML…) is against a corpus of reference pages: quality and responsive checks in Chrome, mathematical scores (atypicality, Vendi score, compression, surprisal), a fixed versioned AI rubric, history, and a formatted HTML/PDF/PNG report. Use whenever someone asks whether a site “looks like a template”, “looks AI-generated”, is generic or original, or stands out from shadcn / Vercel / Tailwind, or to compare several sites and track a design over time. Reports are rendered in the user's language (English, French, extensible). Aussi en français : quand on demande si un site « fait template », « fait IA », est générique ou original."
 ---
 
-# design-originality-kolmogorov — audit d'originalité web (maths + grille IA)
+# design-originality-kolmogorov — web originality audit (maths + AI rubric)
 
-Ce skill répond à « ce site est-il original ? » avec des **chiffres reproductibles**, pas une impression.
-Il combine trois mesures, affichées séparément puis combinées :
+This skill answers "is this site original?" with **reproducible numbers**, not an impression.
+It combines three measures, shown separately and then combined:
 
-| Étape | Quoi | Nature |
+| Step | What | Nature |
 |---|---|---|
-| 1. Qualité | Débordements, meta viewport, erreurs JS, cibles tactiles, petits textes, contraste WCAG, sur 4 largeurs | Déterministe, **bloquante** |
-| 2. Maths | Similarité par couche (structure, style, visuel, texte) avec chaque page du corpus → atypicité, plus proche voisin, Vendi score, surprisal, clichés | Déterministe, relative au corpus |
-| 3. Grille IA | 19 questions oui / non / incertain, versionnées, preuve obligatoire | Jugement cadré |
-| 4. Score final | O = (T + G) / 2, **seulement si l'étape 1 passe** | — |
-| 5. Historique | Une ligne JSON par audit (`history.jsonl`) | — |
+| 1. Quality | Overflow, meta viewport, JS errors, touch targets, small text, WCAG contrast, at 4 widths | Deterministic, **blocking** |
+| 2. Maths | Per-layer similarity (structure, style, visual, text) to every corpus page → atypicality, nearest neighbour, Vendi score, surprisal, clichés | Deterministic, relative to the corpus |
+| 3. AI rubric | 19 yes / no / uncertain questions, versioned, evidence required | Framed judgement |
+| 4. Final score | O = (T + G) / 2, **only if step 1 passes** | — |
+| 5. History | One JSON line per audit (`history.jsonl`) | — |
 
-Pourquoi les deux : les maths sont stables mais aveugles au sens ; l'IA est plus fine mais varie d'un passage à l'autre.
-Le détail des formules, vulgarisé, est dans `references/method.md` : lis-le si l'utilisateur demande « comment c'est calculé ».
+Why both: the maths are stable but blind to meaning; the AI is finer but varies from one run to the next.
+The formulas, explained plainly, are in `references/method.md` (French copy: `references/method.fr.md`): read it if the
+user asks "how is this computed".
 
-## Langue des rendus
+## Output language
 
-Tout ce que l'utilisateur lit (rapports HTML / PDF / PNG, questions de la grille, messages) doit être **dans sa langue**.
-- Passe `--lang <code>` à `grid.py` et `report.py` avec la langue de la conversation (`fr`, `en`…). Sans `--lang`, les scripts
-  prennent `ORIGINALITY_LANG`, puis la langue du système, puis l'anglais.
-- Rédige les preuves de la grille (`evidence`, `distinctive`) et ton résumé final dans cette même langue.
-- Langues fournies : `references/i18n/fr.json` et `en.json`. Pour une autre langue, copie `en.json` vers
-  `references/i18n/<code>.json`, traduis les valeurs (pas les clés ni les `{paramètres}`), puis passe `--lang <code>`.
-  Une clé non traduite retombe sur l'anglais.
-- La langue ne change **aucun score** : `scores.json`, les grilles et l'historique ne contiennent que des codes neutres
-  (`section:hero`, `present`…). Un même audit peut être rendu en plusieurs langues sans rien recalculer.
-- À ne pas confondre avec `--locale` de `probe.py` : c'est la langue du **navigateur** pendant la mesure (celle que le site reçoit).
-  Elle fait partie de la mesure : choisis celle du public du site et garde la même pour tout le corpus (défaut : `fr-FR`).
+Everything the user reads (HTML / PDF / PNG reports, rubric questions, messages) must be **in their language**.
+- Pass `--lang <code>` to `grid.py` and `report.py` with the language of the conversation (`en`, `fr`…). Without `--lang`,
+  the scripts use `ORIGINALITY_LANG`, then the system language, then English.
+- Write the rubric evidence (`evidence`, `distinctive`) and your final summary in that same language.
+- Bundled languages: `references/i18n/en.json` and `fr.json`. For another language, copy `en.json` to
+  `references/i18n/<code>.json`, translate the values (not the keys or the `{parameters}`), then pass `--lang <code>`.
+  An untranslated key falls back to English.
+- Language changes **no score**: `scores.json`, the rubrics and the history only hold neutral codes
+  (`section:hero`, `present`…). The same audit can be rendered in several languages without recomputing anything.
+- Don't confuse it with `probe.py --locale`: that is the **browser** language during the measurement (what the site receives).
+  It is part of the measurement: pick the language of the site's audience and keep it the same across the corpus (default: `fr-FR`).
 
-## Prérequis
+## Requirements
 
-- Python 3 avec `playwright`, `numpy`, `Pillow` (`pip install playwright numpy pillow`), et un Chrome/Chromium
-  (`/usr/bin/google-chrome` est utilisé s'il existe ; sinon `CHROME_PATH=...` ou `python -m playwright install chromium`).
-- Les pages doivent être servies en local (`npm run dev`, `npx serve dist`, `python -m http.server`…).
-  Par défaut, la sonde **bloque toute requête hors localhost** pour que la mesure soit reproductible ;
-  `--allow-external` lève ce blocage (à éviter pour comparer des audits entre eux).
+- Python 3 with `playwright`, `numpy`, `Pillow` (`pip install playwright numpy pillow`), and a Chrome/Chromium
+  (`/usr/bin/google-chrome` is used if it exists; otherwise `CHROME_PATH=...` or `python -m playwright install chromium`).
+- Pages must be served locally (`npm run dev`, `npx serve dist`, `python -m http.server`…).
+  By default the probe **blocks every request outside localhost** so the measurement is reproducible;
+  `--allow-external` lifts that block (avoid it when comparing audits with each other).
 
-## Déroulé
+## Workflow
 
-### 0. Constituer le corpus
-L'originalité est **relative** : il faut la page à auditer + des pages de comparaison.
-- Minimum 3 pages, **8 ou plus recommandées** (le T-score repose sur un écart-type).
-- Choisis le corpus selon la question : templates du même écosystème (shadcn, Vercel, Cruip, Tailwind UI…),
-  concurrents directs, ou anciennes versions du même site.
-- Pour un repo : cloner, `npm install`, lancer le serveur de dev sur un port libre, sonder, arrêter.
-  Les variables d'environnement manquantes peuvent être remplacées par des valeurs factices si la page publique n'en dépend pas.
-- Garde le même corpus d'un audit à l'autre pour pouvoir comparer dans l'historique (l'identifiant du corpus est enregistré).
-- **Sites en ligne** (concurrents, vraies landings, sites primés) : capture-les une fois en `.mhtml` avec `snapshot.py`,
-  sur une machine qui a accès au web, puis sonde les fichiers hors ligne. La mesure est fidèle (vraies polices, vraies images)
-  et reproductible (le fichier ne change plus). Les `.mhtml` restent privés : ne publie que `manifest.json`.
+### 0. Build the corpus
+Originality is **relative**: you need the page to audit + comparison pages.
+- At least 3 pages, **8 or more recommended** (the T-score relies on a standard deviation).
+- Choose the corpus to fit the question: templates from the same ecosystem (shadcn, Vercel, Cruip, Tailwind UI…),
+  direct competitors, or earlier versions of the same site.
+- For a repository: clone, `npm install`, start the dev server on a free port, probe, stop it.
+  Missing environment variables can be replaced with dummy values if the public page doesn't depend on them.
+- Keep the same corpus from one audit to the next so they can be compared in the history (the corpus id is recorded).
+- **Live sites** (competitors, real landing pages, award-winning sites): capture them once as `.mhtml` with `snapshot.py`,
+  on a machine with web access, then probe the files offline. The measurement is faithful (real fonts, real images)
+  and reproducible (the file no longer changes). Keep the `.mhtml` files private: publish only `manifest.json`.
   ```bash
-  python scripts/snapshot.py urls.csv --out snapshots/          # urls.csv : name,group,url
+  python scripts/snapshot.py urls.csv --out snapshots/          # urls.csv: name,group,url
   python scripts/probe.py --manifest snapshots/manifest.json --out runs/
   ```
-  Dans un `.mhtml`, les scripts de la page ne tournent pas : le contrôle qualité y est donc partiel (pas d'erreurs JS,
-  mise en page figée telle qu'au moment de la capture).
-- **Groupes** : donne à chaque page une étiquette `--group` (`target` pour la page auditée, `template`, `saas`, `award`…).
-  Avec plusieurs groupes, le benchmark ajoute une validation par groupes connus (moyennes, AUC primés vs templates,
-  corrélation de Spearman avec l'ordre attendu template < SaaS < primé).
+  In an `.mhtml` file the page's scripts don't run: the quality check is therefore partial (no JS errors,
+  layout frozen as it was at capture time).
+- **Groups**: give each page a `--group` label (`target` for the audited page, `template`, `saas`, `award`…).
+  With several groups, the benchmark adds a known-groups validation (means, AUC award vs templates,
+  Spearman correlation with the expected order template < SaaS < award).
 
-### 1. Sonder chaque page
+### 1. Probe each page
 ```bash
-python scripts/probe.py http://127.0.0.1:3000/ --name ma-page --out runs/ma-page --group target [--locale en-US]
+python scripts/probe.py http://127.0.0.1:3000/ --name my-page --out runs/my-page --group target [--locale en-US]
 ```
-Produit `probe.json` (mesures qualité + empreintes) et des captures (`desktop_full.png`, `mobile_full.png`, `*_viewport.png`).
-Regarde `desktop_viewport.png` pour vérifier que la page s'est bien rendue (pas d'écran d'erreur, pas de page vide).
-Si la page est cassée à cause de l'environnement (variable manquante, API locale absente), corrige l'environnement plutôt que de noter le site.
+Produces `probe.json` (quality measures + fingerprints) and screenshots (`desktop_full.png`, `mobile_full.png`, `*_viewport.png`).
+Look at `desktop_viewport.png` to check the page rendered properly (no error screen, no blank page).
+If the page is broken because of the environment (missing variable, missing local API), fix the environment rather than scoring the site.
 
-### 2. Calculer les maths
+### 2. Compute the maths
 ```bash
 python scripts/originality.py runs --out runs/scores.json
 ```
-Affiche, pour chaque page : qualité, atypicité, T-score, plus proche voisin, séquence de sections détectée.
+Prints, for each page: quality, atypicality, T-score, nearest neighbour, detected section sequence.
 
-### 3. Remplir la grille IA (toi)
-Pour chaque page à noter :
+### 3. Fill in the AI rubric (you)
+For each page to score:
 ```bash
-python scripts/grid.py template ma-page --lang fr > grids/ma-page.json
+python scripts/grid.py template my-page --lang en > grids/my-page.json
 ```
-Le gabarit contient les questions et les règles dans la langue demandée. Remplis `grids/ma-page.json` en regardant `desktop_full.png` et `mobile_full.png` (Read sur les images) et, si besoin, le code.
-Règles, à respecter strictement pour que la grille reste stable d'un audit à l'autre :
-- **Remplis la grille avant de lire `scores.json`**, pour ne pas être influencé par les chiffres.
-- Valeurs autorisées, identiques dans toutes les langues : `present`, `absent`, `uncertain`. `present` exige une preuve précise (section, texte exact, classe CSS).
-- Un motif ne compte que s'il ressemble à un **réglage par défaut non choisi**. Un dégradé, une serif ou un thème sombre voulus et cohérents avec la marque = `absent`.
-- Ce que tu ne vois pas = `uncertain`, jamais deviné.
-- `distinctive` : 0 à 3 choix délibérés et distinctifs, avec preuve (affichés, non notés).
-Vérifie : `python scripts/grid.py score grids/ma-page.json --lang fr` (code retour 1 = grille incomplète).
+The template holds the questions and rules in the requested language. Fill in `grids/my-page.json` by looking at `desktop_full.png` and `mobile_full.png` (Read the images) and, if needed, the code.
+Rules, to follow strictly so the rubric stays stable from one audit to the next:
+- **Fill in the rubric before reading `scores.json`**, so the numbers don't influence you.
+- Allowed values, identical in every language: `present`, `absent`, `uncertain`. `present` requires precise evidence (section, exact text, CSS class).
+- A pattern only counts if it looks like an **unchosen default**. A deliberate gradient, serif or dark theme consistent with the brand = `absent`.
+- What you can't see = `uncertain`, never guessed.
+- `distinctive`: 0 to 3 deliberate, distinctive choices, with evidence (shown, not scored).
+Check: `python scripts/grid.py score grids/my-page.json --lang en` (exit code 1 = incomplete rubric).
 
-### 4–5. Rapports et historique
+### 4–5. Reports and history
 ```bash
-python scripts/report.py runs/scores.json --grids grids --out rapport --target ma-page --lang fr
+python scripts/report.py runs/scores.json --grids grids --out report --target my-page --lang en
 ```
-- `rapport/ma-page/report.html` + `.pdf` + `.png` : rapport détaillé (captures, qualité, atypicité, couches, plus proche voisin, surprise de chaque choix, clichés, grille, formules vulgarisées, historique).
-- `rapport/benchmark.html` + `.pdf` + `.png` : classement de tout le corpus, carte de similarité, diversité (Vendi).
-- `rapport/history.jsonl` : une ligne par audit. Pour suivre un projet dans le temps, passe `--history chemin/du/projet/.originality/history.jsonl`.
+- `report/my-page/report.html` + `.pdf` + `.png`: detailed report (screenshots, quality, atypicality, layers, nearest neighbour, surprisal of each choice, clichés, rubric, plain-language formulas, history).
+- `report/benchmark.html` + `.pdf` + `.png`: ranking of the whole corpus, similarity map, diversity (Vendi).
+- `report/history.jsonl`: one line per audit. To follow a project over time, pass `--history path/to/project/.originality/history.jsonl`.
 
-Livre à l'utilisateur le rapport (publie le HTML comme artifact si l'outil existe, sinon envoie le PDF/PNG) et résume en 2-3 phrases, dans sa langue :
-score final, ce qui rend la page générique (tokens à faible surprise + motifs présents de la grille), et l'action qui aiderait le plus.
+Deliver the report to the user (publish the HTML as an artifact if the tool exists, otherwise send the PDF/PNG) and summarise in 2-3 sentences, in their language:
+final score, what makes the page generic (low-surprisal tokens + rubric patterns present), and the action that would help most.
 
-## Lire les résultats
+## Reading the results
 
-- **Atypicité** = 100 − similarité moyenne aux autres pages. Ce n'est pas un jugement de goût.
-- **T-score maths** : 50 = moyenne du corpus, 60 = un écart-type au-dessus.
-- **Plus proche voisin ≥ 70 %** : les deux pages sont très proches.
-- **Surprise (bits)** : un choix partagé par presque tout le corpus vaut ~0 bit → c'est là que la page est générique.
-- **Qualité < 60 ou erreur bloquante** : pas de score final. Corriger d'abord.
+- **Atypicality** = 100 − mean similarity to the other pages. It is not a judgement of taste.
+- **Maths T-score**: 50 = corpus average, 60 = one standard deviation above.
+- **Nearest neighbour ≥ 70%**: the two pages are very close.
+- **Surprisal (bits)**: a choice shared by almost the whole corpus is worth ~0 bits → that is where the page is generic.
+- **Quality < 60 or a blocking error**: no final score. Fix it first.
 
-## Limites (à dire à l'utilisateur quand c'est pertinent)
+## Limitations (tell the user when relevant)
 
-- Le score dépend du corpus : un petit corpus donne des écarts-types fragiles.
-- Sans réseau externe, la police affichée peut être celle de secours ; c'est la police déclarée qui est comparée.
-- Les poids des couches ne sont pas encore validés contre un classement humain : pour le faire, faire classer 20–30 pages par des humains et calculer une corrélation de Spearman avec le score.
+- The score depends on the corpus: a small corpus gives fragile standard deviations.
+- Without external network access, the displayed font may be the fallback; the declared font is the one compared.
+- The layer weights are not yet validated against a human ranking: to do so, have humans rank 20–30 pages and compute a Spearman correlation with the score.

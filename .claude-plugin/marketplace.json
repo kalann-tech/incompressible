@@ -1,6 +1,6 @@
 {
   "name": "kalann",
-  "description": "Skills et plugins open source de Kalann pour Claude Code.",
+  "description": "Open-source Claude Code skills and plugins by Kalann.",
   "owner": {
     "name": "Kalann",
     "url": "https://github.com/kalann-tech"
@@ -9,7 +9,7 @@
     {
       "name": "incompressible",
       "source": "./",
-      "description": "Score d'originalité mathématique pour pages web (Kolmogorov / NCD, atypicité, Vendi, Shannon) + grille IA fixe + rapport HTML / PDF."
+      "description": "Mathematical originality score for web pages (Kolmogorov / NCD, atypicality, Vendi, Shannon) + fixed AI rubric + HTML / PDF report."
     }
   ]
 }

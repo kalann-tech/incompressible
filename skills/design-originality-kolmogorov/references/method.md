@@ -1,121 +1,124 @@
-# Méthode — les formules, expliquées simplement
+# Method — the formulas, explained simply
 
-Chaque formule ci-dessous est calculée par `scripts/originality.py` (étapes 1–2), `scripts/grid.py` (étape 3)
-et `scripts/report.py` (étape 4). Pour chacune : la formule, l'idée en une phrase, d'où elle vient.
+**English** · [Français](method.fr.md)
 
-## 1. Similarité entre deux pages (4 couches)
+Each formula below is computed by `scripts/originality.py` (steps 1–2), `scripts/grid.py` (step 3)
+and `scripts/report.py` (step 4). For each one: the formula, the idea in one sentence, where it comes from.
 
-S(x, y) = 0,35·S_structure + 0,30·S_style + 0,15·S_visuel + 0,20·S_texte   (chaque terme entre 0 et 1)
+## 1. Similarity between two pages (4 layers)
 
-- **Structure** = ½ · (1 − distance d'édition normalisée entre les séquences de sections)
-  + ½ · cosinus entre les « cartes de blocs » (grille 48×16 × 3 canaux : texte, média, contrôle, légèrement floutée).
-  La séquence de sections vient d'une classification déterministe : navigation, hero, logos, grille de fonctionnalités,
-  texte + visuel, témoignages, tarifs, FAQ, formulaire, appel à l'action, contenu, pied de page.
-- **Style** = 0,4 · intersection des palettes (couleurs en Lab quantifiées, pondérées par la surface)
-  + 0,3 · typographie (intersection des familles pondérées par la quantité de texte, et rapport titre/corps)
-  + 0,3 · cosinus des « formes » (répartition des arrondis, part d'ombres, dégradés, flou, thème sombre/clair).
-- **Visuel** = ½ · corrélation des captures réduites (32×96, niveaux de gris) + ½ · intersection d'histogrammes HSV.
-- **Texte** = 1 − NCD (voir §4).
+S(x, y) = 0.35·S_structure + 0.30·S_style + 0.15·S_visual + 0.20·S_text   (each term between 0 and 1)
 
-*Idée :* comparer le plan, la déco, la photo et le texte de deux maisons. La structure pèse le plus, parce qu'un simple
-changement de couleurs ne fait pas un nouveau design (constat du Design Creativity Bench : les embeddings d'image bruts
-confondent restyle et vraie nouvelle mise en page).
+- **Structure** = ½ · (1 − normalised edit distance between the section sequences)
+  + ½ · cosine between the "block maps" (48×16 grid × 3 channels: text, media, control, slightly blurred).
+  The section sequence comes from a deterministic classification: navigation, hero, logos, feature grid,
+  text + visual, testimonials, pricing, FAQ, form, call to action, content, footer.
+- **Style** = 0.4 · intersection of the palettes (colours in quantised Lab, weighted by area)
+  + 0.3 · typography (intersection of font families weighted by amount of text, and heading/body ratio)
+  + 0.3 · cosine of the "shapes" (distribution of border radii, share of shadows, gradients, blur, dark/light theme).
+- **Visual** = ½ · correlation of downscaled screenshots (32×96, greyscale) + ½ · intersection of HSV histograms.
+- **Text** = 1 − NCD (see §4).
 
-## 2. Atypicité
+*Idea:* compare the floor plan, the decoration, the photo and the text of two houses. Structure weighs the most,
+because a simple colour change doesn't make a new design (finding of the Design Creativity Bench: raw image embeddings
+confuse a restyle with a genuinely new layout).
 
-A(x) = 100 × (1 − moyenne_{y≠x} S(x, y))
+## 2. Atypicality
 
-*Idée :* la distance moyenne entre ta page et toutes les autres. Si elle ressemble à 40 % aux autres en moyenne → 60.
-*Source :* même définition que « One Tool, One Taste? » (73 sites Lovable : originalité = 100 − similarité moyenne).
+A(x) = 100 × (1 − mean_{y≠x} S(x, y))
 
-## 3. Vendi score — nombre effectif de designs
+*Idea:* the average distance between your page and all the others. If it is 40% similar to the others on average → 60.
+*Source:* same definition as "One Tool, One Taste?" (73 Lovable sites: originality = 100 − mean similarity).
 
-VS = exp(−Σ λᵢ log λᵢ), λᵢ = valeurs propres de K/n, K = matrice des similarités (diagonale = 1).
-Contribution d'une page = VS(corpus) − VS(corpus sans elle).
+## 3. Vendi score — effective number of designs
 
-*Idée :* 10 copies = 1 design effectif ; 10 pages toutes différentes = 10.
-*Source :* Friedman & Dieng (2022).
+VS = exp(−Σ λᵢ log λᵢ), λᵢ = eigenvalues of K/n, K = similarity matrix (diagonal = 1).
+Contribution of a page = VS(corpus) − VS(corpus without it).
 
-## 4. Distance par compression
+*Idea:* 10 copies = 1 effective design; 10 pages that are all different = 10.
+*Source:* Friedman & Dieng (2022).
 
-NCD(x, y) = (C(xy) − min(C(x), C(y))) / max(C(x), C(y)), C = taille compressée (LZMA).
+## 4. Compression distance
 
-*Idée :* un compresseur repère les répétitions. Si zipper A+B ne coûte presque rien de plus que A seul, B répète A.
-C'est une approximation calculable de la complexité de Kolmogorov (qui est incalculable).
-*Source :* Cilibrasi & Vitányi (2005).
+NCD(x, y) = (C(xy) − min(C(x), C(y))) / max(C(x), C(y)), C = compressed size (LZMA).
 
-## 5. Nouveauté du texte
+*Idea:* a compressor spots repetition. If zipping A+B costs almost nothing more than A alone, B repeats A.
+It is a computable approximation of Kolmogorov complexity (which is uncomputable).
+*Source:* Cilibrasi & Vitányi (2005).
+
+## 5. Text novelty
 
 N(x | K) = (C(K·x) − C(K)) / C(x)
 
-*Idée :* la part du texte qui reste « à apprendre » quand on a déjà lu tout le corpus. 0 = prévisible, 1 = neuf.
+*Idea:* the share of the text that is still "to be learned" once the whole corpus has been read. 0 = predictable, 1 = new.
 
-## 6. Surprise d'un choix (surprisal)
+## 6. Surprise of a choice (surprisal)
 
-I(t) = −log₂ p(t), p(t) = (k + 1) / (n − 1 + 2), k = nombre d'AUTRES pages qui font le même choix t.
+I(t) = −log₂ p(t), p(t) = (k + 1) / (n − 1 + 2), k = number of OTHER pages that make the same choice t.
 
-Les « choix » sont : police (≥ 10 % du texte), rayon dominant, thème clair/sombre, teinte d'accent, dégradés, flou,
-hero centré ou non, types de sections présents, enchaînements de sections.
+The "choices" are: font (≥ 10% of the text), dominant radius, light/dark theme, accent hue, gradients, blur,
+centred hero or not, section types present, section sequences.
 
-*Idée :* un choix partagé par tout le monde ne surprend pas (≈ 0 bit) ; un choix que personne n'a fait surprend au maximum.
-Le +1/+2 est un lissage de Laplace (jamais de division par zéro).
-*Source :* Shannon (1948).
+*Idea:* a choice everyone shares is no surprise (≈ 0 bits); a choice nobody made is the most surprising.
+The +1/+2 is Laplace smoothing (never a division by zero).
+*Source:* Shannon (1948).
 
-## 7. Score maths calibré (T-score)
+## 7. Calibrated maths score (T-score)
 
-r = 0,7 · A/100 + 0,3 · (surprise moyenne / surprise max)
-T = 50 + 10 · (r − μ) / σ   (μ, σ : moyenne et écart-type de r sur le corpus), borné à [0, 100]
+r = 0.7 · A/100 + 0.3 · (mean surprisal / max surprisal)
+T = 50 + 10 · (r − μ) / σ   (μ, σ: mean and standard deviation of r over the corpus), clamped to [0, 100]
 
-*Idée :* une note de concours. 50 = moyenne du groupe ; 60 = un écart-type au-dessus.
-*Source :* présentation identique au classement du Design Creativity Bench.
+*Idea:* an exam-style grade. 50 = group average; 60 = one standard deviation above.
+*Source:* same presentation as the Design Creativity Bench ranking.
 
-## 8. Qualité (étape 1, bloquante)
+## 8. Quality (step 1, blocking)
 
-Q = 100 − pénalités :
-- débordement horizontal : −25 par largeur (bloquant) ; meta viewport absente : −20 (bloquant) ; page qui ne charge pas : −50 (bloquant)
-- erreurs JS/console : −5 chacune (max −15) ; images cassées : −5 par largeur
-- cibles tactiles < 24 px (WCAG 2.5.8) : −3 chacune (max −15) ; textes < 12 px sur mobile : −1 chacun (max −10)
-- contraste : −20 × part du texte sous le seuil WCAG
+Q = 100 − penalties:
+- horizontal overflow: −25 per width (blocking); missing meta viewport: −20 (blocking); page that doesn't load: −50 (blocking)
+- JS/console errors: −5 each (max −15); broken images: −5 per width
+- touch targets < 24 px (WCAG 2.5.8): −3 each (max −15); text < 12 px on mobile: −1 each (max −10)
+- contrast: −20 × share of text below the WCAG threshold
 
-Contraste WCAG : CR = (L₁ + 0,05) / (L₂ + 0,05) ≥ 4,5 (≥ 3 pour un texte ≥ 24 px ou ≥ 18,66 px gras),
-L = luminance relative ; la couleur du texte est d'abord fusionnée avec son fond selon son opacité.
-Le fond est lu de deux façons : dans le DOM (premier fond opaque en remontant les parents) et dans la capture
-(couleur dominante d'un anneau de 3 px autour du texte). On garde la lecture la plus favorable : chacune a ses angles
-morts (pseudo-éléments pour le DOM, boutons pour les pixels), une vraie faute de contraste échoue aux deux.
-Le texte transparent (dégradé via background-clip) et le texte sur image sont comptés « non vérifiables ».
-Validation : aucune erreur bloquante **et** Q ≥ 60.
+WCAG contrast: CR = (L₁ + 0.05) / (L₂ + 0.05) ≥ 4.5 (≥ 3 for text ≥ 24 px or ≥ 18.66 px bold),
+L = relative luminance; the text colour is first blended with its background according to its opacity.
+The background is read in two ways: in the DOM (first opaque background walking up the parents) and in the screenshot
+(dominant colour of a 3 px ring around the text). The more favourable reading is kept: each has its blind spots
+(pseudo-elements for the DOM, buttons for pixels), and a real contrast failure fails both.
+Transparent text (gradient via background-clip) and text over an image are counted as "not verifiable".
+Pass: no blocking error **and** Q ≥ 60.
 
-## 9. Grille IA (étape 3)
+## 9. AI rubric (step 3)
 
-G = 100 × (1 − Σ wᵢ·vᵢ / Σ wᵢ), v = 1 (`present`), 0,5 (`uncertain`), 0 (`absent`).
-Identifiants et poids : `rubric.json` ; texte des questions, par langue : `i18n/<langue>.json` (clé `rubric`).
-Traduire une question ne change pas la version de la grille ; changer son sens ou son poids, si.
+G = 100 × (1 − Σ wᵢ·vᵢ / Σ wᵢ), v = 1 (`present`), 0.5 (`uncertain`), 0 (`absent`).
+Identifiers and weights: `rubric.json`; question text, per language: `i18n/<language>.json` (key `rubric`).
+Translating a question doesn't change the rubric version; changing its meaning or weight does.
 
-## 10. Score final
+## 10. Final score
 
-O = (T + G) / 2, uniquement si l'étape 1 est validée.
+O = (T + G) / 2, only if step 1 passes.
 
-## Langue
+## Language
 
-Les calculs ne produisent que des codes neutres (`section:hero`, `flow:hero>logos`, `theme:dark`, `present`…).
-La langue n'intervient qu'à l'affichage (`--lang`), à partir de `references/i18n/<langue>.json` : deux rendus du même
-`scores.json` dans deux langues affichent exactement les mêmes nombres.
+The computations only produce neutral codes (`section:hero`, `flow:hero>logos`, `theme:dark`, `present`…).
+Language only comes in at display time (`--lang`), from `references/i18n/<language>.json`: two renderings of the same
+`scores.json` in two languages show exactly the same numbers.
 
-## Valider la méthode (à faire sur ton propre corpus)
+## Validating the method (to do on your own corpus)
 
-1. Faire classer 20–30 pages par 2–3 personnes, de la plus générique à la plus originale.
-2. Calculer la corrélation de Spearman entre ce classement et T, G et O.
-3. ρ > 0,6 : la mesure tient ; 0,3–0,6 : garder l'hybride et ajuster les poids ; < 0,3 : revoir les couches.
-4. Relancer deux fois l'audit sur le même commit : les maths doivent être identiques ; la grille doit varier de moins de 5 points.
+1. Have 2–3 people rank 20–30 pages, from the most generic to the most original.
+2. Compute the Spearman correlation between that ranking and T, G and O.
+3. ρ > 0.6: the measure holds; 0.3–0.6: keep the hybrid and adjust the weights; < 0.3: rethink the layers.
+4. Run the audit twice on the same commit: the maths must be identical; the rubric must vary by less than 5 points.
 
-## Validation par groupes connus (benchmark)
+## Known-groups validation (benchmark)
 
-Quand les pages portent un groupe (`template`, `saas`, `award`), le benchmark vérifie que la mesure range les groupes
-dans l'ordre attendu, sans avoir besoin d'un classement humain :
+When pages carry a group (`template`, `saas`, `award`), the benchmark checks that the measure ranks the groups
+in the expected order, without needing a human ranking:
 
-- **AUC primés vs templates** : probabilité qu'un site primé, tiré au hasard, ait un score plus haut qu'un template tiré au hasard
-  (statistique de Mann-Whitney ; 0,5 = hasard, 1 = séparation parfaite). Calculée pour le score maths, la grille et le score final.
-- **Spearman** : corrélation de rang entre l'ordre attendu (template = 0, SaaS = 1, primé = 2) et le score final.
+- **AUC award vs templates**: probability that a randomly drawn award-winning site scores higher than a randomly drawn
+  template (Mann-Whitney statistic; 0.5 = chance, 1 = perfect separation). Computed for the maths score, the rubric and
+  the final score.
+- **Spearman**: rank correlation between the expected order (template = 0, SaaS = 1, award = 2) and the final score.
 
-C'est une validation de « validité de construit » : elle ne remplace pas un classement humain, mais elle montre vite
-si un score mesure autre chose que l'originalité.
+This is a "construct validity" check: it doesn't replace a human ranking, but it quickly shows
+whether a score measures something other than originality.

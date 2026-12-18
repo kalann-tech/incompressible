@@ -1,42 +1,44 @@
-# Capture des 60 pages en ligne (corpus 100)
+# Capturing the 60 live pages (corpus 100)
 
-Le corpus de 100 pages mélange trois groupes :
+**English** · [Français](CAPTURE.fr.md)
 
-| Groupe | Pages | Mesure |
+The 100-page corpus mixes three groups:
+
+| Group | Pages | Measurement |
 |---|---:|---|
-| `template` | 40 | Templates open source lancés en local (voir `../corpus.md`) |
-| `saas` | 40 | Pages d'accueil réelles, capturées en `.mhtml` |
-| `award` | 20 | Sites récompensés (Awwwards « Site of the Day »), capturés en `.mhtml` |
+| `template` | 40 | Open-source templates run locally (see `../corpus.md`) |
+| `saas` | 40 | Real home pages, captured as `.mhtml` |
+| `award` | 20 | Award-winning sites (Awwwards "Site of the Day"), captured as `.mhtml` |
 
-Les pages en ligne sont capturées une fois avec `snapshot.py` sur une machine qui a accès au web,
-puis mesurées hors ligne par `probe.py`. Les fichiers `.mhtml` restent privés (copies de sites de tiers) :
-seul `manifest.json` (url, date, taille, sha256) est publié.
+Live pages are captured once with `snapshot.py` on a machine with web access,
+then measured offline by `probe.py`. The `.mhtml` files stay private (copies of third-party sites):
+only `manifest.json` (url, date, size, sha256) is published.
 
-## 1. Compléter la liste
+## 1. Complete the list
 
-`urls-live.csv` contient déjà les 40 pages SaaS. Ajouter à la fin 20 lignes `award` :
+`urls-live.csv` already contains the 40 SaaS pages. Append 20 `award` lines:
 
-- ouvrir https://www.awwwards.com/websites/sites_of_the_day/ ;
-- prendre les 20 « Site of the Day » les plus récents dont l'adresse du site est encore en ligne ;
-- une ligne par site : `award-<nom-court>,award,<url du site lui-même>` (pas la page Awwwards).
+- open https://www.awwwards.com/websites/sites_of_the_day/;
+- take the 20 most recent "Site of the Day" winners whose site is still online;
+- one line per site: `award-<short-name>,award,<url of the site itself>` (not the Awwwards page).
 
-## 2. Capturer
+## 2. Capture
 
 ```bash
 pip install playwright numpy pillow
-python -m playwright install chromium          # si aucun Chrome n'est installé
+python -m playwright install chromium          # if no Chrome is installed
 cd skills/design-originality-kolmogorov/scripts
 python snapshot.py ../../../benchmarks/corpus-100/urls-live.csv --out ~/incompressible-snapshots --timeout 60
 ```
 
-- Relancer avec `--skip-done` pour ne refaire que les échecs.
-- Si une page SaaS échoue deux fois (blocage anti-robot, page vide), la remplacer par un remplaçant commenté dans le CSV.
-- Vérifier quelques aperçus `.png` : la page doit être visible, sans bannière de cookies.
+- Rerun with `--skip-done` to redo only the failures.
+- If a SaaS page fails twice (anti-bot block, empty page), replace it with one of the commented replacements in the CSV.
+- Check a few `.png` previews: the page must be visible, with no cookie banner.
 
-## 3. Mesurer
+## 3. Measure
 
 ```bash
 python probe.py --manifest ~/incompressible-snapshots/manifest.json --out ~/incompressible-runs
 ```
 
-Puis renvoyer le dossier `~/incompressible-runs` (ou les `.mhtml` + `manifest.json`) pour le calcul du benchmark complet.
+Then send back the `~/incompressible-runs` folder (or the `.mhtml` files + `manifest.json`) to compute the full benchmark.
