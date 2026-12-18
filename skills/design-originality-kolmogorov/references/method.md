@@ -87,11 +87,19 @@ Validation : aucune erreur bloquante **et** Q ≥ 60.
 
 ## 9. Grille IA (étape 3)
 
-G = 100 × (1 − Σ wᵢ·vᵢ / Σ wᵢ), v = 1 (présent), 0,5 (incertain), 0 (absent). Questions et poids : `rubric.json`.
+G = 100 × (1 − Σ wᵢ·vᵢ / Σ wᵢ), v = 1 (`present`), 0,5 (`uncertain`), 0 (`absent`).
+Identifiants et poids : `rubric.json` ; texte des questions, par langue : `i18n/<langue>.json` (clé `rubric`).
+Traduire une question ne change pas la version de la grille ; changer son sens ou son poids, si.
 
 ## 10. Score final
 
 O = (T + G) / 2, uniquement si l'étape 1 est validée.
+
+## Langue
+
+Les calculs ne produisent que des codes neutres (`section:hero`, `flow:hero>logos`, `theme:dark`, `present`…).
+La langue n'intervient qu'à l'affichage (`--lang`), à partir de `references/i18n/<langue>.json` : deux rendus du même
+`scores.json` dans deux langues affichent exactement les mêmes nombres.
 
 ## Valider la méthode (à faire sur ton propre corpus)
 

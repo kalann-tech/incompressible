@@ -7,9 +7,11 @@ Sortie : scores.json — qualité, similarités par couche, atypicité,
 plus proche voisin, Vendi score, surprisal des choix de style, clichés.
 
 Toutes les formules sont documentées dans references/method.md.
+scores.json ne contient que des codes neutres (« section:hero », « theme:dark »…) :
+la langue est appliquée à l'affichage par report.py (--lang), jamais au calcul.
 
 Usage :
-  python originality.py RUNS_DIR [--corpus AUTRE_DOSSIER ...] --out scores.json
+  python originality.py RUNS_DIR [AUTRE_DOSSIER ...] --out scores.json [--lang fr]
 Chaque sous-dossier contenant un probe.json est une page.
 Toutes les pages sont comparées entre elles (le corpus = les autres pages).
 """
@@ -20,8 +22,11 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
+import i18n
+
+SCHEMA = 2  # 2 = codes neutres (tokens, sections, problèmes de qualité) ; 1 = libellés rédigés en français
 SKILL = Path(__file__).resolve().parent.parent
-CLICHES = [l.strip().lower() for l in (SKILL / "references" / "cliches.txt").read_text().splitlines()
+CLICHES = [l.strip().lower() for l in (SKILL / "references" / "cliches.txt").read_text(encoding="utf-8").splitlines()
            if l.strip() and not l.startswith("#")]
 
 LAYER_WEIGHTS = {"structure": 0.35, "style": 0.30, "visual": 0.15, "copy": 0.20}
@@ -108,53 +113,55 @@ def hue_name(rgb):
     r, g, b = [x / 255 for x in rgb[:3]]
     mx, mn = max(r, g, b), min(r, g, b)
     if mx - mn < 0.12:
-        return "neutre"
+        return "neutral"
     if mx == r:
         h = (60 * ((g - b) / (mx - mn)) + 360) % 360
     elif mx == g:
         h = 60 * ((b - r) / (mx - mn)) + 120
     else:
         h = 60 * ((r - g) / (mx - mn)) + 240
-    for lim, name in [(15, "rouge"), (45, "orange"), (70, "jaune"), (160, "vert"), (200, "cyan"),
-                      (245, "bleu"), (290, "violet"), (335, "rose"), (360, "rouge")]:
+    for lim, name in [(15, "red"), (45, "orange"), (70, "yellow"), (160, "green"), (200, "cyan"),
+                      (245, "blue"), (290, "violet"), (335, "pink"), (360, "red")]:
         if h < lim:
             return name
-    return "rouge"
+    return "red"
 
 
 # ----------------------------------------------------------------------------
 # Étape 1 — score qualité (déterministe)
 # ----------------------------------------------------------------------------
 def quality(probe: dict, run_dir=None) -> dict:
+    """Les problèmes sont des codes + paramètres ({"code": "overflow", "vp": "mobile", "px": 12, …}) :
+    i18n.Tr.issue() en fait une phrase dans la langue du rapport."""
     vps = probe.get("viewports", {})
     issues, blocking = [], []
     pen = 0.0
     for name, q in vps.items():
         if "load_error" in q:
-            blocking.append(f"{name} : la page ne se charge pas ({q['load_error'][:80]})")
+            blocking.append({"code": "load_error", "vp": name, "error": q["load_error"][:80]})
             pen += 50
             continue
         over = q["scrollWidth"] - q["viewportWidth"]
         if over > 1:
-            blocking.append(f"{name} : défilement horizontal de {over} px ({', '.join(o['sel'] for o in q['overflowOffenders'][:2]) or 'élément inconnu'})")
+            blocking.append({"code": "overflow", "vp": name, "px": over, "sel": ", ".join(o["sel"] for o in q["overflowOffenders"][:2])})
             pen += 25
         if q.get("brokenImages"):
-            issues.append(f"{name} : {len(q['brokenImages'])} image(s) cassée(s)")
+            issues.append({"code": "broken_images", "vp": name, "n": len(q["brokenImages"])})
             pen += 5
         if name == "mobile":
             if not q.get("metaViewport"):
-                blocking.append("balise meta viewport absente")
+                blocking.append({"code": "no_meta_viewport"})
                 pen += 20
             n = q.get("tapTooSmallCount", 0)
             if n:
-                issues.append(f"mobile : {n} cible(s) tactile(s) de moins de 24 px")
+                issues.append({"code": "tap_targets", "n": n})
                 pen += min(15, 3 * n)
             if q.get("tinyText", 0):
-                issues.append(f"mobile : {q['tinyText']} texte(s) de moins de 12 px")
+                issues.append({"code": "tiny_text", "n": q["tinyText"]})
                 pen += min(10, q["tinyText"])
     errs = sorted(set(e for q in vps.values() for e in q.get("errors", [])))
     if errs:
-        issues.append(f"{len(errs)} erreur(s) JavaScript / console")
+        issues.append({"code": "js_errors", "n": len(errs)})
         pen += min(15, 5 * len(errs))
     # contraste WCAG sur les textes du rendu desktop
     texts = probe.get("features", {}).get("texts", [])
@@ -199,7 +206,7 @@ def quality(probe: dict, run_dir=None) -> dict:
     checked = ok + bad
     pass_rate = ok / checked if checked else 1.0
     if pass_rate < 0.999:
-        issues.append(f"contraste WCAG : {100 * (1 - pass_rate):.1f} % du texte sous le seuil AA")
+        issues.append({"code": "contrast", "pct": round(100 * (1 - pass_rate), 1)})
     pen += 20 * (1 - pass_rate)
     score = max(0.0, 100.0 - pen)
     return {
@@ -245,11 +252,6 @@ def classify_section(s: dict, idx: int, n: int) -> str:
     return "content"
 
 
-SECTION_FR = {"nav": "navigation", "hero": "hero", "footer": "pied de page", "pricing": "tarifs", "faq": "FAQ",
-              "testimonials": "témoignages", "form": "formulaire", "logos": "bande de logos", "features-grid": "grille de fonctionnalités",
-              "split": "texte + visuel", "cta": "appel à l'action", "content": "contenu"}
-
-
 def block_grid(blocks, rows=48, cols=16):
     g = np.zeros((3, rows, cols))
     ch = {"text": 0, "media": 1, "control": 2}
@@ -280,7 +282,7 @@ def norm_family(f: str) -> str:
 
 
 def fingerprint(run_dir: Path) -> dict:
-    probe = json.loads((run_dir / "probe.json").read_text())
+    probe = json.loads((run_dir / "probe.json").read_text(encoding="utf-8"))
     f = probe.get("features", {})
     secs = f.get("sections", [])
     seq = [classify_section(s, i, len(secs)) for i, s in enumerate(secs)]
@@ -320,7 +322,7 @@ def fingerprint(run_dir: Path) -> dict:
     rad = Counter()
     for s in surf:
         r = s["radius"]
-        bucket = "0" if r < 1 else "1-4" if r <= 4 else "5-8" if r <= 8 else "9-16" if r <= 16 else "pilule/17+"
+        bucket = "0" if r < 1 else "1-4" if r <= 4 else "5-8" if r <= 8 else "9-16" if r <= 16 else "17+"
         rad[bucket] += 1
     nsurf = sum(rad.values()) or 1
     rad = {k: v / nsurf for k, v in rad.items()}
@@ -329,7 +331,7 @@ def fingerprint(run_dir: Path) -> dict:
     big = sorted([s for s in surf if s["color"]], key=lambda s: -s["area"])[:3]
     if big:
         bgL = float(np.mean([rel_luminance(s["color"]) for s in big]))
-    shape_vec = np.array([rad.get(k, 0) for k in ("0", "1-4", "5-8", "9-16", "pilule/17+")] +
+    shape_vec = np.array([rad.get(k, 0) for k in ("0", "1-4", "5-8", "9-16", "17+")] +
                          [min(1, counts.get("shadows", 0) / max(10, nsurf)), min(1, counts.get("gradients", 0) / 5),
                           1.0 if counts.get("blurs", 0) else 0.0, 1 - bgL])
     # visuel (capture pleine page)
@@ -345,25 +347,26 @@ def fingerprint(run_dir: Path) -> dict:
         chist = {int(i): float(c) / cnt.sum() for i, c in enumerate(cnt) if c}
     copy = re.sub(r"\s+", " ", f.get("copy", "").lower()).strip()
     hero = next((s for s, k in zip(secs, seq) if k == "hero"), None)
+    # « choix de design » : des codes neutres, traduits à l'affichage (i18n.Tr.token)
     tokens = set()
     for k, v in fam.items():
         if v >= 0.10:
-            tokens.add(f"police : {k}")
+            tokens.add(f"font:{k}")
     if rad:
-        tokens.add(f"rayon dominant : {max(rad, key=rad.get)}")
-    tokens.add("thème sombre" if bgL < 0.25 else "thème clair")
+        tokens.add(f"radius:{max(rad, key=rad.get)}")
+    tokens.add("theme:dark" if bgL < 0.25 else "theme:light")
     if accent:
-        tokens.add(f"accent : {hue_name(accent)}")
-    tokens.add("dégradés" if counts.get("gradients", 0) >= 2 else "peu ou pas de dégradés")
+        tokens.add(f"accent:{hue_name(accent)}")
+    tokens.add("gradients:yes" if counts.get("gradients", 0) >= 2 else "gradients:few")
     if counts.get("blurs", 0):
-        tokens.add("flou / glassmorphism")
+        tokens.add("blur")
     if hero is not None:
-        tokens.add("hero centré" if hero["centered"] >= 0.6 else "hero aligné à gauche")
+        tokens.add("hero:centered" if hero["centered"] >= 0.6 else "hero:left")
     for k in set(seq):
-        tokens.add(f"section : {SECTION_FR.get(k, k)}")
+        tokens.add(f"section:{k}")
     for a, b in zip(seq, seq[1:]):
         if a != b:
-            tokens.add(f"enchaînement : {SECTION_FR.get(a, a)} → {SECTION_FR.get(b, b)}")
+            tokens.add(f"flow:{a}>{b}")
     cl = sorted({c for c in CLICHES if c in copy})
     return {
         "name": probe["name"], "url": probe["url"], "probe": probe, "seq": seq,
@@ -438,7 +441,7 @@ def analyse(fps: list) -> dict:
             "surprisal": {"mean_bits": round(mean_bits, 2), "max_bits": round(max_bits, 2),
                           "normalized": round(mean_bits / max_bits, 3) if max_bits else 0, "tokens": sur},
             "copy_novelty": round(novelty, 3) if novelty is not None else None,
-            "cliches": f["cliches"], "sequence": [SECTION_FR.get(s, s) for s in f["seq"]],
+            "cliches": f["cliches"], "sequence": list(f["seq"]),
             "accent": hue_name(f["accent"]) if f["accent"] else None,
             "headings": f["headings"], "ctas": f["ctas"],
         }
@@ -460,7 +463,7 @@ def analyse(fps: list) -> dict:
         pages[x]["math_raw"] = round(raw[x], 4)
         pages[x]["math_score"] = round(max(0.0, min(100.0, 50 + 10 * (raw[x] - rm) / rs)), 1)
     return {
-        "names": names, "n": n, "weights": LAYER_WEIGHTS, "vendi": round(vs_all, 3),
+        "schema": SCHEMA, "names": names, "n": n, "weights": LAYER_WEIGHTS, "vendi": round(vs_all, 3),
         "vendi_layers": {L: round(vendi(M[L]), 3) for L in LAYER_WEIGHTS},
         "matrix": {L: [[round(float(v), 4) for v in row] for row in M[L]] for L in layers},
         "atypicality_mean": round(mu, 2), "atypicality_sd": round(sd, 2),
@@ -469,9 +472,11 @@ def analyse(fps: list) -> dict:
 
 
 def main():
+    tr = i18n.Tr(i18n.peek_lang())
     ap = argparse.ArgumentParser()
-    ap.add_argument("runs", nargs="+", help="dossiers contenant des sous-dossiers probe (un par page)")
+    ap.add_argument("runs", nargs="+", help=tr.t("cli.help_runs"))
     ap.add_argument("--out", required=True)
+    ap.add_argument("--lang", default=None, help=tr.t("cli.help_lang"))
     a = ap.parse_args()
     dirs = []
     for r in a.runs:
@@ -479,20 +484,24 @@ def main():
             if (p / "probe.json").exists():
                 dirs.append(p)
     if len(dirs) < 3:
-        sys.exit("Il faut au moins 3 pages (la cible + 2 de comparaison) ; 8 ou plus recommandées.")
+        sys.exit(tr.t("cli.need_3"))
     fps = [fingerprint(d) for d in dirs]
     res = analyse(fps)
     for f, d in zip(fps, dirs):
         res["pages"][f["name"]]["quality"] = quality(f["probe"], d)
         res["pages"][f["name"]]["run_dir"] = str(d.resolve())
         res["pages"][f["name"]]["url"] = f["url"]
-    Path(a.out).write_text(json.dumps(res, ensure_ascii=False, indent=1))
+        res["pages"][f["name"]]["locale"] = f["probe"].get("locale", "fr-FR")  # sondes d'avant --locale : fr-FR
+    Path(a.out).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     for x in res["names"]:
         p = res["pages"][x]
-        print(f"{x:28s} qualité {p['quality']['score']:5.1f} {'OK ' if p['quality']['gate'] else 'KO '} "
-              f"atyp {p['atypicality']['total']:5.1f}  maths {p['math_score']:5.1f}  "
-              f"voisin {p['nearest']['name']} ({p['nearest']['similarity']})  seq {p['sequence']}")
-    print("Vendi (designs effectifs) :", res["vendi"], "sur", res["n"])
+        print(tr.t("cli.row", name=x, q=p["quality"]["score"], gate="OK " if p["quality"]["gate"] else "KO ",
+                   a=p["atypicality"]["total"], m=p["math_score"], nn=p["nearest"]["name"], sim=p["nearest"]["similarity"],
+                   seq=" > ".join(p["sequence"])))
+    print(tr.t("cli.vendi", vs=res["vendi"], n=res["n"]))
+    locales = sorted({res["pages"][x]["locale"] for x in res["names"]})
+    if len(locales) > 1:
+        print(tr.t("cli.mixed_locales", locales=", ".join(locales)), file=sys.stderr)
 
 
 if __name__ == "__main__":

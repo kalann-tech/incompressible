@@ -31,15 +31,15 @@
    "evidence": ""
   },
   "final_cta": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Bandeau « Start your Free Trial » + « Get Started » avant le pied de page."
   },
   "same_rhythm": {
-   "value": "incertain",
+   "value": "uncertain",
    "evidence": "Alternance image / texte gauche-droite, mais blocs identiques."
   },
   "default_font": {
-   "value": "présent",
+   "value": "present",
    "evidence": "ui-sans-serif (police par défaut de Tailwind)."
   },
   "violet_accent": {
@@ -63,11 +63,11 @@
    "evidence": ""
   },
   "buzz_headline": {
-   "value": "présent",
+   "value": "present",
    "evidence": "« The modern landing page for React developers »."
   },
   "vague_cta": {
-   "value": "présent",
+   "value": "present",
    "evidence": "« Get Started »."
   },
   "thin_testimonials": {
@@ -75,7 +75,7 @@
    "evidence": ""
   },
   "placeholder": {
-   "value": "présent",
+   "value": "present",
    "evidence": "« Your title here » et lorem ipsum dans trois sections."
   }
  },

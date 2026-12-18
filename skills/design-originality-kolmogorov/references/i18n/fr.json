@@ -1,0 +1,264 @@
+{
+  "_meta": {
+    "name": "Français",
+    "html_lang": "fr",
+    "decimal": ",",
+    "percent": "{v} %",
+    "date": "%d/%m/%Y",
+    "datetime": "%d/%m/%Y %H:%M",
+    "note": "Les clés qui finissent par _html sont insérées telles quelles (balises permises) ; toutes les autres sont du texte brut. Les {accolades} sont des paramètres : ne pas les traduire."
+  },
+  "layers": {"structure": "Structure", "style": "Style", "visual": "Visuel", "copy": "Texte"},
+  "sections": {
+    "nav": "navigation", "hero": "hero", "footer": "pied de page", "pricing": "tarifs", "faq": "FAQ",
+    "testimonials": "témoignages", "form": "formulaire", "logos": "bande de logos",
+    "features-grid": "grille de fonctionnalités", "split": "texte + visuel", "cta": "appel à l'action", "content": "contenu"
+  },
+  "hues": {
+    "neutral": "neutre", "red": "rouge", "orange": "orange", "yellow": "jaune", "green": "vert",
+    "cyan": "cyan", "blue": "bleu", "violet": "violet", "pink": "rose"
+  },
+  "tokens": {
+    "font": "police : {v}",
+    "radius": "rayon dominant : {v}",
+    "radius_values": {"17+": "pilule/17+"},
+    "accent": "accent : {v}",
+    "section": "section : {v}",
+    "flow": "enchaînement : {a} → {b}",
+    "fixed": {
+      "theme:dark": "thème sombre",
+      "theme:light": "thème clair",
+      "gradients:yes": "dégradés",
+      "gradients:few": "peu ou pas de dégradés",
+      "blur": "flou / glassmorphism",
+      "hero:centered": "hero centré",
+      "hero:left": "hero aligné à gauche"
+    }
+  },
+  "issues": {
+    "load_error": "{vp} : la page ne se charge pas ({error})",
+    "overflow": "{vp} : défilement horizontal de {px} px ({sel})",
+    "unknown_element": "élément inconnu",
+    "broken_images": "{vp} : {n} image(s) cassée(s)",
+    "no_meta_viewport": "balise meta viewport absente",
+    "tap_targets": "mobile : {n} cible(s) tactile(s) de moins de 24 px",
+    "tiny_text": "mobile : {n} texte(s) de moins de 12 px",
+    "js_errors": "{n} erreur(s) JavaScript / console",
+    "contrast": "contraste WCAG : {pct} du texte sous le seuil AA"
+  },
+  "values": {"present": "présent", "uncertain": "incertain", "absent": "absent"},
+  "rubric": {
+    "cats": {"hero": "Hero", "layout": "Mise en page", "style": "Style", "copy": "Texte"},
+    "rules": [
+      "Répondre à partir des captures (desktop + mobile) et du code ; ne jamais deviner ce qui n'est pas visible : dans ce cas « uncertain ».",
+      "« present » exige une preuve précise : section, composant, texte exact ou classe CSS.",
+      "Un motif ne compte que s'il ressemble à un réglage par défaut non choisi. Un dégradé, une serif ou un thème sombre visiblement voulus et cohérents avec la marque = « absent ».",
+      "Répondre aux questions dans l'ordre, sans regarder les scores mathématiques avant d'avoir fini (pour ne pas être influencé)."
+    ],
+    "distinctive": "Lister 0 à 3 choix délibérés et distinctifs, avec preuve. Non noté, mais affiché dans le rapport.",
+    "items": {
+      "hero_stack": "Hero centré empilé : pastille/badge au-dessus d'un grand titre, sous-titre, puis deux boutons côte à côte (plein + secondaire).",
+      "gradient_headline": "Titre (ou un mot du titre) en texte dégradé.",
+      "floating_mockup": "Capture d'application / mockup flottant (incliné, ombré ou dans un cadre de navigateur) sous le hero.",
+      "logo_strip": "Bande « ils nous font confiance » de logos en niveaux de gris.",
+      "icon_cards": "Grille de 3 ou 6 cartes identiques : icône dans un carré arrondi + titre + deux lignes de texte.",
+      "pricing_3": "Tarifs en trois colonnes avec la colonne centrale mise en avant (« Populaire »).",
+      "faq_accordion": "FAQ en accordéon en fin de page.",
+      "final_cta": "Bandeau final « Prêt à… ? » + bouton juste avant le pied de page.",
+      "same_rhythm": "Toutes les sections suivent le même gabarit (titre centré + sous-titre + contenu), sans aucune rupture de rythme.",
+      "default_font": "Police par défaut non choisie (Inter, Geist, system-ui, Roboto, Arial) sans association typographique délibérée.",
+      "violet_accent": "Accent indigo/violet ou dégradé violet → bleu/rose de type « startup IA ».",
+      "uniform_radius": "Même grand arrondi et même ombre douce appliqués à tous les blocs.",
+      "decor_glow": "Halos flous, blobs ou effets « glow » décoratifs sans rôle fonctionnel.",
+      "emoji_icons": "Emoji utilisés comme icônes, ou icônes génériques (Lucide/Heroicons) dans des pastilles toutes identiques.",
+      "new_default": "Nouveau « défaut de bon goût » : fond crème + titres serif + vert sauge / terracotta, sans lien avec la marque.",
+      "buzz_headline": "Titre interchangeable (Boost / Supercharge / All-in-one / « X, réinventé ») qui pourrait servir à n'importe quel produit.",
+      "vague_cta": "Boutons vagues (« Get started », « Learn more », « Commencer ») sans bénéfice concret.",
+      "thin_testimonials": "Témoignages sans détail vérifiable (nom seul, aucun chiffre ni contexte).",
+      "placeholder": "Contenu de démo resté en place (lorem ipsum, ACME, « Your Company », liens vides)."
+    }
+  },
+  "grid": {
+    "err_version": "version de grille {got} ≠ {want}",
+    "err_value": "{id} : valeur « {value} » invalide (attendu : present, uncertain ou absent)",
+    "err_evidence": "{id} : « present » sans preuve"
+  },
+  "report": {
+    "page_title": "Audit d'originalité — {name}",
+    "search_meta": "Rapport d'audit d'originalité d'une page web : scores de qualité, d'originalité mathématique et de grille IA, captures du rendu, graphiques de comparaison avec un corpus de templates et formules expliquées. Ressemble à un rapport d'audit ou un benchmark de design imprimable.",
+    "kicker": "Audit d'originalité · grille v{version} · corpus de {n} pages",
+    "final_title": "Score final d'originalité",
+    "verdict_gate": "Contrôle qualité non validé : on corrige d'abord, on mesure l'originalité ensuite.",
+    "verdict_short": "Page trop courte (moins de 3 sections) : une page presque vide n'est pas « originale », score final non calculé.",
+    "verdict_nogrid": "Grille IA non remplie : score final non calculé.",
+    "verdict_65": "Se démarque nettement du corpus, avec peu de motifs génériques.",
+    "verdict_50": "Au-dessus de la moyenne du corpus, mais plusieurs motifs génériques restent visibles.",
+    "verdict_35": "Proche de la moyenne : la page ressemble fortement à ce qui existe déjà.",
+    "verdict_low": "Très proche des templates du corpus : la page passe pour générique.",
+    "card_quality": "1 · Qualité",
+    "gate_ok": "✓ contrôle validé",
+    "gate_ko": "✗ contrôle bloquant",
+    "card_contrast": "contraste {v}",
+    "card_math": "2 · Maths",
+    "card_math_sub": "T-score · rang {rank}/{n} · atypicité {a}",
+    "card_grid": "3 · Grille IA",
+    "card_grid_sub": "{present} motif(s) générique(s) sur {total}",
+    "card_grid_empty": "non remplie",
+    "shots_title": "Captures du rendu",
+    "shots_sub": "Rendu réel dans Chrome, 1280 px (desktop) et 375 px (mobile).",
+    "step": "Étape {n}",
+    "quality_title": "Le site est-il correct et responsive ?",
+    "quality_sub_html": "Inspiré de <i>responsiveness-check</i> (largeurs testées) et de <i>design-auditor</i> (contraste WCAG). Une erreur bloquante empêche le calcul du score final.",
+    "th_width": "Largeur",
+    "th_overflow": "Défilement horizontal",
+    "th_tap": "Cibles tactiles < 24 px",
+    "th_tiny": "Textes < 12 px",
+    "overflow_yes": "débordement {px} px",
+    "overflow_no": "aucun débordement",
+    "no_issue": "Aucun problème détecté.",
+    "contrast_note": "Contraste vérifié sur {checked} caractères ; {unk} non vérifiables (texte sur image ou en dégradé).",
+    "blocked_note": "Ressources externes bloquées pendant la mesure : {hosts}.",
+    "atyp_title": "Atypicité face au corpus",
+    "atyp_sub": "Plus la barre est longue, plus la page s'éloigne des autres (100 − similarité moyenne).",
+    "mean_value": "moyenne {v}",
+    "mean": "moyenne",
+    "axis": "axe de {lo} à {hi}",
+    "layers_title": "Par couche",
+    "layers_sub": "Où la page se distingue, et où elle ressemble aux autres.",
+    "legend_this": "cette page",
+    "legend_others": "moyenne des autres pages",
+    "nn_title": "Son plus proche voisin : {name} — {sim} de similarité",
+    "nn_note": "Au-dessus de {threshold}, deux pages sont considérées comme très proches (seuil utilisé dans l'étude Lovable).",
+    "seq_label": "Enchaînement des sections détecté :",
+    "surprise_title": "Surprise de chaque choix de design",
+    "surprise_sub_html": "En haut, les choix les plus partagés avec les autres pages (peu de bits = générique) ; en bas, les plus rares. Moyenne : <b class=\"mono\">{mean} bit</b> sur un maximum de {max}.",
+    "th_choice": "Choix",
+    "th_shared": "Autres pages qui le font",
+    "th_surprise": "Surprise",
+    "copy_title": "Texte",
+    "copy_novelty_html": "Nouveauté du texte face au corpus : <b class=\"mono\">{v}</b> du texte reste « à apprendre » après avoir lu les autres sites.",
+    "cliches_label": "Formules toutes faites repérées ({n}) :",
+    "cliches_none": "aucune",
+    "vendi_note_html": "Contribution à la diversité du corpus (Vendi) : <b class=\"mono\">{c}</b> design effectif · corpus = {vs} designs effectifs pour {n} pages.",
+    "grid_title": "Grille IA fixe (v{version})",
+    "grid_sub_html": "Mêmes questions à chaque audit, réponse oui / non / incertain avec preuve obligatoire (principe repris de <i>audit-ai-design-slop</i>). Remplie sans regarder les scores mathématiques.",
+    "th_pattern": "Motif générique",
+    "th_answer": "Réponse",
+    "th_evidence": "Preuve",
+    "distinctive_title": "Choix distinctifs relevés",
+    "distinctive_none": "aucun relevé",
+    "history_title": "Historique",
+    "history_sub": "Chaque audit est ajouté au fichier d'historique ; deux audits du même commit doivent donner le même résultat.",
+    "series_final": "score final",
+    "series_math": "maths",
+    "series_grid": "grille IA",
+    "series_quality": "qualité",
+    "method_kicker": "Méthode",
+    "method_title": "Comment c'est calculé",
+    "limits_title": "Limites à garder en tête",
+    "limits_html": [
+      "Le score maths est <b>relatif au corpus</b> : changer les pages de comparaison change la note. Avec moins d'une dizaine de pages, les écarts-types sont fragiles.",
+      "Les ressources externes (Google Fonts, CDN) sont bloquées pendant la mesure pour qu'elle soit reproductible : la police affichée peut être la police de secours, mais la police <i>déclarée</i> est bien celle comparée.",
+      "Les similarités n'ont pas encore été validées contre un jugement humain sur ce corpus : c'est la prochaine étape (corrélation de Spearman avec un classement humain).",
+      "La grille IA réduit la variabilité, sans la supprimer : relancer l'audit sur le même commit et comparer dans l'historique."
+    ],
+    "foot": "Inspirations : unslop-ui (motifs pondérés par les données), audit-ai-design-slop (preuve obligatoire, pas de jugement isolé), design-auditor (notes séparées, contraste, suivi), responsiveness-check (largeurs testées) ; études « One Tool, One Taste? » (atypicité, Vendi) et Design Creativity Bench (structure ≠ style, hybride maths + IA)."
+  },
+  "benchmark": {
+    "page_title": "Benchmark d'originalité",
+    "kicker": "Benchmark · {n} pages · {date}",
+    "h1_targets": "{targets} face à {k} autres pages",
+    "h1_all": "Originalité mesurée sur {n} pages",
+    "intro_html": "Chaque page a été rendue dans un vrai Chrome à 4 largeurs, puis comparée à toutes les autres sur 4 couches (structure, style, visuel, texte). Corpus : {n} pages = <b>{vs} designs effectifs</b> (Vendi score).",
+    "ranking_title": "Classement",
+    "th_page": "Page",
+    "th_quality": "Qualité",
+    "th_atyp": "Atypicité",
+    "th_math": "Maths (T)",
+    "th_grid": "Grille IA",
+    "th_final": "Final",
+    "th_nearest": "Plus proche voisin",
+    "ranking_note": "✗ = contrôle qualité bloquant. « — » en score final = contrôle bloquant ou page de moins de 3 sections (starter quasi vide) : ces pages servent de points de comparaison mais ne sont pas notées. T-score : 50 = moyenne du corpus.",
+    "atyp_title": "Atypicité",
+    "atyp_sub": "100 − similarité moyenne avec les autres pages.",
+    "heatmap_title": "Qui ressemble à qui ?",
+    "heatmap_sub": "Similarité globale (%) entre chaque paire de pages. Plus la case est foncée, plus les deux pages se ressemblent.",
+    "diversity_title": "Diversité réelle du corpus",
+    "diversity_html": "Sur {n} pages, il n'y a que <b class=\"mono\">{vs}</b> designs effectivement différents. Par couche : {layers}.",
+    "common_choices": "Choix les plus répandus dans le corpus : {list}.",
+    "method_title": "La méthode en bref"
+  },
+  "formulas": {
+    "math_with": "avec",
+    "math_eigen": "valeurs propres de",
+    "math_only_if": "seulement si le contrôle qualité est validé",
+    "similarity": {
+      "title": "Similarité entre deux pages",
+      "text": "On compare deux pages comme deux maisons : le plan (ordre des sections + carte des blocs), la déco (palette, polices, arrondis, ombres), la photo de la façade (capture d'écran réduite) et ce qui est écrit dessus (le texte). Chaque couche donne un nombre entre 0 (rien en commun) et 1 (identique). La structure pèse le plus, parce qu'un simple changement de couleurs ne crée pas un nouveau design.",
+      "source": "Découpage en couches inspiré du Design Creativity Bench (structure mesurée à part du style)."
+    },
+    "atypicality": {
+      "title": "Atypicité (originalité relative)",
+      "text": "C'est la distance moyenne entre ta page et toutes les autres du corpus. Si ta page ressemble en moyenne à 40 % aux autres, son atypicité vaut 60. Ce n'est pas un jugement de goût : c'est « à quel point tu sors du lot ».",
+      "source": "Même définition que l'étude « One Tool, One Taste? » (73 sites faits avec Lovable)."
+    },
+    "vendi": {
+      "title": "Nombre effectif de designs (Vendi score)",
+      "text": "Combien de designs vraiment différents contient le corpus. Dix pages qui sont des copies l'une de l'autre = 1 design effectif ; dix pages toutes différentes = 10. La « contribution » d'une page, c'est ce que le corpus perd en diversité si on la retire.",
+      "source": "Friedman & Dieng (2022), utilisé comme mesure principale de diversité dans l'étude Lovable."
+    },
+    "ncd": {
+      "title": "Distance par compression (texte)",
+      "text": "C(·) = la taille une fois compressé (comme un .zip). Un compresseur repère les répétitions : si zipper A et B ensemble ne coûte presque rien de plus que A seul, c'est que B répète A. C'est une approximation calculable de la complexité de Kolmogorov, qui, elle, est incalculable.",
+      "source": "Cilibrasi & Vitányi (2005)."
+    },
+    "novelty": {
+      "title": "Nouveauté du texte face au corpus",
+      "text": "La part de ton texte qui reste « à apprendre » quand on a déjà lu tous les autres sites. 0 = tout était prévisible, 1 = tout est neuf.",
+      "source": "Complexité conditionnelle approchée par compression."
+    },
+    "surprisal": {
+      "title": "Surprise d'un choix de design (surprisal)",
+      "text": "Une info rare surprend, une info banale ne surprend pas. Un choix présent sur presque toutes les autres pages (même police, hero centré) vaut presque 0 bit ; un choix que personne d'autre n'a fait vaut le maximum. k = nombre d'autres pages qui font le même choix (+1 et +2 : lissage de Laplace, pour ne jamais diviser par zéro).",
+      "source": "Théorie de l'information de Shannon (1948)."
+    },
+    "tscore": {
+      "title": "Score maths calibré (T-score)",
+      "text": "Une note normalisée, comme à un concours : 50 = la moyenne du groupe, 60 = un écart-type au-dessus, 40 = un écart-type en dessous. Elle est donc toujours relative au corpus choisi.",
+      "source": "Même présentation que le classement du Design Creativity Bench."
+    },
+    "contrast": {
+      "title": "Lisibilité (contraste WCAG)",
+      "text": "L = luminance relative du texte et de son fond. En dessous de 4,5:1 (3:1 pour un gros titre), une partie des lecteurs ne lit pas correctement le texte.",
+      "source": "W3C, WCAG 2.2 — critère 1.4.3."
+    },
+    "grid": {
+      "title": "Grille IA fixe",
+      "text": "Les mêmes 19 questions à chaque fois, en oui / non / incertain, avec une preuve obligatoire. Chaque motif générique présent fait perdre des points selon son poids w. Des questions binaires sont beaucoup plus stables qu'une note globale « au feeling ».",
+      "source": "Questions inspirées de unslop-ui, audit-ai-design-slop et design-anti-slop."
+    },
+    "final": {
+      "title": "Score final",
+      "text": "L'originalité n'a de valeur que sur un site qui marche : si la page déborde sur mobile ou plante, on ne calcule pas de score final. Les maths sont stables mais aveugles au sens ; l'IA est plus fine mais variable. On garde les deux côte à côte.",
+      "source": "Hybride justifié par le Design Creativity Bench : le meilleur juge LLM était plus précis mais pas assez stable pour un classement."
+    }
+  },
+  "cli": {
+    "lang_missing": "Langue « {lang} » indisponible (disponibles : {have}) : rendu en anglais. Pour l'ajouter, copier references/i18n/en.json vers references/i18n/{lang}.json et traduire les valeurs.",
+    "help_lang": "langue des rendus (ex. fr, en) ; par défaut : ORIGINALITY_LANG, puis la langue du système, puis l'anglais",
+    "help_runs": "dossiers contenant des sous-dossiers probe (un par page)",
+    "help_allow_external": "laisser passer les requêtes hors localhost",
+    "help_locale": "langue du navigateur pendant la mesure (ex. en-US) ; garder la même pour tout le corpus et d'un audit à l'autre",
+    "help_target": "pages pour lesquelles produire un rapport détaillé (défaut : toutes)",
+    "help_history": "fichier history.jsonl (défaut : OUT/history.jsonl)",
+    "help_no_export": "ne pas exporter en PDF / PNG",
+    "need_3": "Il faut au moins 3 pages (la cible + 2 de comparaison) ; 8 ou plus recommandées.",
+    "mixed_locales": "Attention : les pages n'ont pas toutes été sondées avec la même langue de navigateur ({locales}). Resonder avec le même --locale pour une comparaison fiable.",
+    "row": "{name:28s} qualité {q:5.1f} {gate} atyp {a:5.1f}  maths {m:5.1f}  voisin {nn} ({sim})  sections {seq}",
+    "vendi": "Vendi (designs effectifs) : {vs} sur {n}",
+    "grid_errors": "[grille {name}] {errors}",
+    "report_done": "rapport : {path}",
+    "benchmark_done": "benchmark : {path}",
+    "grid_usage": "python grid.py template NOM [--lang fr]   -> écrit un gabarit vide à remplir (JSON)\npython grid.py score FICHIER.json [--lang fr] -> vérifie le remplissage et calcule G\n\nG = 100 × (1 − Σ wᵢ·vᵢ / Σ wᵢ)   avec v = 1 (present), 0,5 (uncertain), 0 (absent)"
+  }
+}

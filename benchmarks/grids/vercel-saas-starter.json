@@ -11,7 +11,7 @@
    "evidence": ""
   },
   "floating_mockup": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Fenêtre de terminal à pastilles rouge/jaune/vert à droite du hero."
   },
   "logo_strip": {
@@ -19,7 +19,7 @@
    "evidence": ""
   },
   "icon_cards": {
-   "value": "présent",
+   "value": "present",
    "evidence": "3 blocs icône dans un carré orange arrondi + titre + 2 lignes."
   },
   "pricing_3": {
@@ -31,7 +31,7 @@
    "evidence": ""
   },
   "final_cta": {
-   "value": "présent",
+   "value": "present",
    "evidence": "« Ready to launch your SaaS? » + « View the code » avant la fin."
   },
   "same_rhythm": {
@@ -63,7 +63,7 @@
    "evidence": ""
   },
   "buzz_headline": {
-   "value": "présent",
+   "value": "present",
    "evidence": "« Build Your SaaS Faster Than Ever »."
   },
   "vague_cta": {
@@ -75,7 +75,7 @@
    "evidence": ""
   },
   "placeholder": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Marque « ACME »."
   }
  },

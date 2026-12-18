@@ -10,10 +10,13 @@ probe.py — Étape 1 du skill : rendre la page dans un vrai Chrome et mesurer.
      ombres, dégradés), texte (copywriting), captures d'écran.
 
 Usage :
-  python probe.py URL --name NOM --out DOSSIER [--allow-external]
+  python probe.py URL --name NOM --out DOSSIER [--allow-external] [--locale en-US] [--lang fr]
 
 Par défaut, toutes les requêtes hors localhost / 127.0.0.1 / file:// sont
 bloquées : la mesure est reproductible et ne dépend pas du réseau.
+
+--locale est la langue du NAVIGATEUR pendant la mesure (celle que le site reçoit) : elle fait partie
+de la mesure, donc on garde la même pour tout le corpus. --lang ne change que les messages affichés.
 """
 import argparse, json, os, sys, time
 from pathlib import Path
@@ -26,6 +29,7 @@ VIEWPORTS = [  # (nom, largeur, hauteur, mobile ?)
     ("wide", 1920, 1080, False),
 ]
 MAX_SHOT_HEIGHT = 9000  # px, pour éviter des captures géantes
+DEFAULT_LOCALE = "fr-FR"  # inchangé depuis la v0.1, pour que les anciens audits restent comparables
 
 QUALITY_JS = r"""
 (isMobile) => {
@@ -285,10 +289,11 @@ def _slow_scroll(page):
                        "[data-aos],[data-animate],.aos-init,.reveal,.wow{opacity:1!important;transform:none!important;visibility:visible!important}")
 
 
-def probe(url, name, out_dir, allow_external=False, chrome=None):
+def probe(url, name, out_dir, allow_external=False, chrome=None, locale=DEFAULT_LOCALE):
     from playwright.sync_api import sync_playwright
     out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
-    result = {"name": name, "url": url, "probed_at": time.strftime("%Y-%m-%dT%H:%M:%S"), "viewports": {}, "blocked_external": []}
+    result = {"name": name, "url": url, "probed_at": time.strftime("%Y-%m-%dT%H:%M:%S"), "locale": locale,
+              "viewports": {}, "blocked_external": []}
     chrome = chrome or os.environ.get("CHROME_PATH") or ("/usr/bin/google-chrome" if Path("/usr/bin/google-chrome").exists() else None)
     with sync_playwright() as pw:
         launch = {"headless": True, "args": ["--no-proxy-server", "--disable-gpu", "--font-render-hinting=none"]}
@@ -297,7 +302,7 @@ def probe(url, name, out_dir, allow_external=False, chrome=None):
         browser = pw.chromium.launch(**launch)
         for vname, w, h, mobile in VIEWPORTS:
             ctx = browser.new_context(viewport={"width": w, "height": h}, device_scale_factor=1,
-                                      is_mobile=mobile, has_touch=mobile, locale="fr-FR")
+                                      is_mobile=mobile, has_touch=mobile, locale=locale)
             page = ctx.new_page()
             errors, failed = [], []
             page.on("pageerror", lambda e: errors.append(str(e)[:300]))
@@ -344,19 +349,23 @@ def probe(url, name, out_dir, allow_external=False, chrome=None):
             ctx.close()
         browser.close()
     result["blocked_external"] = sorted(set(h for h in result["blocked_external"] if h))
-    (out / "probe.json").write_text(json.dumps(result, ensure_ascii=False, indent=1))
+    (out / "probe.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
     return result
 
 
 if __name__ == "__main__":
+    import i18n
+    tr = i18n.Tr(i18n.peek_lang())
     ap = argparse.ArgumentParser()
     ap.add_argument("url")
     ap.add_argument("--name", required=True)
     ap.add_argument("--out", required=True)
-    ap.add_argument("--allow-external", action="store_true", help="laisser passer les requêtes hors localhost")
+    ap.add_argument("--allow-external", action="store_true", help=tr.t("cli.help_allow_external"))
+    ap.add_argument("--locale", default=DEFAULT_LOCALE, help=tr.t("cli.help_locale"))
+    ap.add_argument("--lang", default=None, help=tr.t("cli.help_lang"))
     a = ap.parse_args()
-    r = probe(a.url, a.name, a.out, a.allow_external)
+    r = probe(a.url, a.name, a.out, a.allow_external, locale=a.locale)
     f = r.get("features", {})
-    print(json.dumps({"name": a.name, "sections": len(f.get("sections", [])), "texts": len(f.get("texts", [])),
+    print(json.dumps({"name": a.name, "locale": a.locale, "sections": len(f.get("sections", [])), "texts": len(f.get("texts", [])),
                       "viewports": {k: {kk: v.get(kk) for kk in ("scrollWidth", "viewportWidth", "tapTooSmallCount", "tinyText")} for k, v in r["viewports"].items()},
                       "blocked": r["blocked_external"][:5]}, ensure_ascii=False))

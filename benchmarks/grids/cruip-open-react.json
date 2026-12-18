@@ -3,15 +3,15 @@
  "page": "cruip-open-react",
  "answers": {
   "hero_stack": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Titre centré + sous-titre + « Start Building » (plein indigo) + bouton secondaire."
   },
   "gradient_headline": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Titres en texte dégradé (couleur de texte transparente détectée, background-clip: text)."
   },
   "floating_mockup": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Grande vignette vidéo « Watch Demo · 3:47 » encadrée sous le hero."
   },
   "logo_strip": {
@@ -19,7 +19,7 @@
    "evidence": ""
   },
   "icon_cards": {
-   "value": "présent",
+   "value": "present",
    "evidence": "6 blocs icône + titre + 2 lignes (Project Milestones, Team Views…)."
   },
   "pricing_3": {
@@ -31,11 +31,11 @@
    "evidence": ""
   },
   "final_cta": {
-   "value": "présent",
+   "value": "present",
    "evidence": "« Join the content-first platform » + bouton avant le pied de page."
   },
   "same_rhythm": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Chaque section : étiquette « — Tailored Workflows — » + h2 centré + sous-titre."
   },
   "default_font": {
@@ -43,19 +43,19 @@
    "evidence": "Nacelle (police locale) pour les titres, choix délibéré ; Inter pour le texte."
   },
   "violet_accent": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Boutons et halos indigo / violet sur fond sombre."
   },
   "uniform_radius": {
-   "value": "incertain",
+   "value": "uncertain",
    "evidence": "Cartes au même arrondi, difficile à confirmer partout."
   },
   "decor_glow": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Halos indigo flous derrière le hero et les illustrations."
   },
   "emoji_icons": {
-   "value": "incertain",
+   "value": "uncertain",
    "evidence": "Petites icônes génériques sans pastille."
   },
   "new_default": {
@@ -63,19 +63,19 @@
    "evidence": ""
   },
   "buzz_headline": {
-   "value": "présent",
+   "value": "present",
    "evidence": "« AI-driven tools for product teams »."
   },
   "vague_cta": {
-   "value": "présent",
+   "value": "present",
    "evidence": "« Start Building »."
   },
   "thin_testimonials": {
-   "value": "incertain",
+   "value": "uncertain",
    "evidence": "Grille de témoignages non lisible dans la capture."
   },
   "placeholder": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Texte identique sous les 6 fonctionnalités (« Track progress across custom flows… »)."
   }
  },

@@ -58,9 +58,26 @@ Dans Claude, il suffit de demander :
 
 > Est-ce que ma landing fait template ? Compare-la aux templates shadcn et Vercel.
 
-Le skill lance la page en local, la sonde, calcule les scores, remplit la grille et produit le rapport.
+Le skill lance la page en local, la sonde, calcule les scores, remplit la grille et produit le rapport,
+dans la langue de la conversation.
 Les commandes sont détaillées dans [`benchmarks/corpus.md`](benchmarks/corpus.md#reproduire) et dans le
 [`SKILL.md`](skills/design-originality-kolmogorov/SKILL.md).
+
+## Langues
+
+Les rapports, la grille et les messages suivent la langue de l'utilisateur : `--lang fr`, `--lang en`, ou à défaut
+`ORIGINALITY_LANG`, puis la langue du système, puis l'anglais.
+
+```bash
+python skills/design-originality-kolmogorov/scripts/report.py benchmarks/scores.json --grids benchmarks/grids --out rapport --lang en
+```
+
+- Les scores ne dépendent pas de la langue : `scores.json`, les grilles et l'historique ne contiennent que des codes
+  neutres (`section:hero`, `present`…), traduits au moment du rendu. Le benchmark de ce dépôt se régénère tel quel en anglais.
+- Ajouter une langue = un fichier : copier [`references/i18n/en.json`](skills/design-originality-kolmogorov/references/i18n/en.json)
+  vers `<code>.json` et traduire les valeurs. Une clé manquante retombe sur l'anglais.
+- `probe.py --locale` est autre chose : la langue du navigateur pendant la mesure (défaut `fr-FR`), à garder identique
+  pour tout le corpus.
 
 ## Benchmark 1 — 10 landings face à face
 
@@ -189,8 +206,9 @@ Toutes les formules, avec leurs détails, sont dans
 skills/
   design-originality-kolmogorov/
     SKILL.md
-    scripts/             probe.py, originality.py, grid.py, report.py
+    scripts/             probe.py, originality.py, grid.py, report.py, i18n.py
     references/          method.md, rubric.json, cliches.txt
+      i18n/              fr.json, en.json (textes des rendus, un fichier par langue)
 benchmarks/              corpus, scores, grilles, historique, images
 ```
 

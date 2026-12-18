@@ -19,7 +19,7 @@
    "evidence": ""
   },
   "icon_cards": {
-   "value": "incertain",
+   "value": "uncertain",
    "evidence": "« Ton kit de démarrage IA » : 4 cartes icône + titre + 2 lignes, mais bordures pointillées et légèrement inclinées (style croquis voulu)."
   },
   "pricing_3": {
@@ -31,11 +31,11 @@
    "evidence": ""
   },
   "final_cta": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Bloc « Ton projet t'attend. Prêt à le faire naître ? » + bouton « Je démarre maintenant » juste avant le pied de page."
   },
   "same_rhythm": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Chaque section : titre h2 centré + trait de soulignement coloré + contenu centré (kit, 3 étapes, déclic, CTA)."
   },
   "default_font": {
@@ -43,7 +43,7 @@
    "evidence": "Police Kalam (manuscrite) déclarée via next/font : choix délibéré."
   },
   "violet_accent": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Fond en dégradé violet sombre (hero, kit, « déclic ») typique des landings IA."
   },
   "uniform_radius": {
@@ -51,11 +51,11 @@
    "evidence": ""
   },
   "decor_glow": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Rectangle flou derrière le titre et points lumineux décoratifs dans le hero."
   },
   "emoji_icons": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Emoji dans les boutons et notes : « ✨ », « 💡 », « 📋 », « ⚡ »."
   },
   "new_default": {
@@ -63,11 +63,11 @@
    "evidence": ""
   },
   "buzz_headline": {
-   "value": "incertain",
+   "value": "uncertain",
    "evidence": "« Donne vie à tes idées » : formule assez générique, mais le nom produit porte le titre."
   },
   "vague_cta": {
-   "value": "présent",
+   "value": "present",
    "evidence": "« Démarre ton projet » / « Je démarre maintenant » : variantes de « Commencer », sans bénéfice précis."
   },
   "thin_testimonials": {

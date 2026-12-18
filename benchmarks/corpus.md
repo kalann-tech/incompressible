@@ -21,8 +21,9 @@ sous sa propre licence.
 
 ## Fichiers
 
-- `scores.json` : sortie complète de `originality.py` (matrices de similarité par couche, atypicité, voisins, surprisal, qualité).
-- `grids/*.json` : grille IA v1.0 remplie pour chaque page, avec preuves.
+- `scores.json` : sortie complète de `originality.py` (matrices de similarité par couche, atypicité, voisins, surprisal, qualité),
+  en codes neutres (schéma 2) : elle se rend dans n'importe quelle langue avec `report.py --lang`.
+- `grids/*.json` : grille IA v1.0 remplie pour chaque page, avec preuves (rédigées en français).
 - `history.jsonl` : historique des audits de realize-me-landing.
 - `img/` : images du rapport et du benchmark.
 
@@ -34,7 +35,7 @@ python skills/design-originality-kolmogorov/scripts/probe.py http://127.0.0.1:30
 # 2. maths
 python skills/design-originality-kolmogorov/scripts/originality.py runs --out runs/scores.json
 # 3. grille IA (à remplir à la main ou par Claude)
-python skills/design-originality-kolmogorov/scripts/grid.py template ma-page > grids/ma-page.json
+python skills/design-originality-kolmogorov/scripts/grid.py template ma-page --lang fr > grids/ma-page.json
 # 4. rapports HTML / PDF / PNG
-python skills/design-originality-kolmogorov/scripts/report.py runs/scores.json --grids grids --out rapport --target ma-page
+python skills/design-originality-kolmogorov/scripts/report.py runs/scores.json --grids grids --out rapport --target ma-page --lang fr
 ```

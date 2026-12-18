@@ -3,7 +3,7 @@
  "page": "cruip-landing",
  "answers": {
   "hero_stack": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Rangée d'avatars au-dessus du titre centré, sous-titre, puis « Start Free Trial » (plein) + « Learn More » (secondaire)."
   },
   "gradient_headline": {
@@ -11,7 +11,7 @@
    "evidence": ""
   },
   "floating_mockup": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Fenêtre de navigateur sombre « cruip.com » avec ombre sous le hero."
   },
   "logo_strip": {
@@ -19,7 +19,7 @@
    "evidence": ""
   },
   "icon_cards": {
-   "value": "présent",
+   "value": "present",
    "evidence": "6 blocs identiques petite icône + titre + 2 lignes (Instant Analytics, Metadata, SEO…)."
   },
   "pricing_3": {
@@ -31,15 +31,15 @@
    "evidence": ""
   },
   "final_cta": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Section « Create your next project with Simple » + « Start Free Trial » avant le pied de page."
   },
   "same_rhythm": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Titres centrés à chaque section, même gabarit."
   },
   "default_font": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Inter (next/font) sur toute la page."
   },
   "violet_accent": {
@@ -47,15 +47,15 @@
    "evidence": ""
   },
   "uniform_radius": {
-   "value": "incertain",
+   "value": "uncertain",
    "evidence": "Arrondis similaires mais page en partie mal rendue hors réseau."
   },
   "decor_glow": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Halos bleus flous autour du hero et du cercle d'intégrations."
   },
   "emoji_icons": {
-   "value": "incertain",
+   "value": "uncertain",
    "evidence": "Icônes de trait génériques sans pastille."
   },
   "new_default": {
@@ -63,19 +63,19 @@
    "evidence": ""
   },
   "buzz_headline": {
-   "value": "présent",
+   "value": "present",
    "evidence": "« The website builder you're looking for » : interchangeable."
   },
   "vague_cta": {
-   "value": "présent",
+   "value": "present",
    "evidence": "« Learn More »."
   },
   "thin_testimonials": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Une citation « Mary Sullivan / CTO at Microsoft » sans chiffre ni contexte."
   },
   "placeholder": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Même texte de démo répété sous les 6 fonctionnalités (« Collect essential insights about how visitors… »)."
   }
  },

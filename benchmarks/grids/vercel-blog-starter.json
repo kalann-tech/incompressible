@@ -31,7 +31,7 @@
    "evidence": ""
   },
   "final_cta": {
-   "value": "présent",
+   "value": "present",
    "evidence": "« Statically Generated with Next.js. » + « Read Documentation » en bas de page."
   },
   "same_rhythm": {
@@ -39,7 +39,7 @@
    "evidence": ""
   },
   "default_font": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Inter partout."
   },
   "violet_accent": {
@@ -75,7 +75,7 @@
    "evidence": ""
   },
   "placeholder": {
-   "value": "présent",
+   "value": "present",
    "evidence": "Articles en lorem ipsum."
   }
  },
