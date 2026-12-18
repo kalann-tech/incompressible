@@ -216,10 +216,11 @@ EXTRACT_JS = r"""
     const cs = getComputedStyle(el);
     if (cs.position === 'absolute' && !(el.innerText || '').trim()) return false;  // calques décoratifs
     if (['SCRIPT', 'STYLE', 'NOSCRIPT'].includes(el.tagName)) return false;
-    const r = el.getBoundingClientRect(); return r.height >= 60 && r.width >= 0.5 * vw;
+    const r = el.getBoundingClientRect(); return r.height >= 60 && r.width >= minW * vw;
   };
   const isWrapper = (el, sub) => sub.length >= 2 && (el.getBoundingClientRect().height > 1.6 * vh || ['MAIN', 'ARTICLE'].includes(el.tagName) || sub.filter(c => c.tagName === 'SECTION').length >= 2);
-  const segs = [];
+  let minW = 0.5;
+  let segs = [];
   const walk = (el, depth) => {
     const kids = [...el.children].filter(significant);
     if (kids.length === 0) { if (el !== document.body) segs.push(el); return; }
@@ -231,6 +232,9 @@ EXTRACT_JS = r"""
     }
   };
   walk(document.body, 0);
+  // Mise en page en colonne étroite (portfolios, sites éditoriaux) : moins de 3 blocs trouvés sur une page
+  // haute -> on recommence en acceptant des blocs plus étroits (30 % de la largeur).
+  if (segs.length < 3 && pageH > 1.5 * vh) { minW = 0.3; segs = []; walk(document.body, 0); }
   const sections = segs.map((s, i) => {
     const r = R(s);
     const q = (x) => s.querySelectorAll(x).length;
@@ -277,22 +281,33 @@ def _is_local(url: str) -> bool:
 
 
 def _slow_scroll(page):
-    page.evaluate("""async () => {
-      const step = Math.max(300, innerHeight * 0.8);
-      for (let y = 0; y < document.documentElement.scrollHeight && y < 20000; y += step) {
-        window.scrollTo(0, y); await new Promise(r => setTimeout(r, 120));
-      }
-      window.scrollTo(0, 0); await new Promise(r => setTimeout(r, 300));
-    }""")
+    # Défilement piloté depuis Python : dans un .mhtml les scripts de la page (et leurs minuteries)
+    # ne tournent pas, donc une boucle setTimeout côté page ne se terminerait jamais.
+    vh = (page.viewport_size or {"height": 800})["height"]
+    step, y = max(300, int(vh * 0.8)), 0
+    while y < min(page.evaluate("document.documentElement.scrollHeight"), 20000):
+        page.evaluate(f"window.scrollTo(0, {y})")
+        page.wait_for_timeout(120)
+        y += step
+    page.evaluate("window.scrollTo(0, 0)")
+    page.wait_for_timeout(300)
     # force les animations « reveal on scroll » à leur état final
-    page.add_style_tag(content="*,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;transition:none!important}"
-                       "[data-aos],[data-animate],.aos-init,.reveal,.wow{opacity:1!important;transform:none!important;visibility:visible!important}")
+    # (insertion directe plutôt que add_style_tag, qui attend un événement de chargement jamais émis dans un .mhtml)
+    page.evaluate("""css => { const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st); }""",
+                  "*,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;transition:none!important}"
+                  "[data-aos],[data-animate],.aos-init,.reveal,.wow{opacity:1!important;transform:none!important;visibility:visible!important}")
 
 
-def probe(url, name, out_dir, allow_external=False, chrome=None, locale=DEFAULT_LOCALE):
+def probe(url, name, out_dir, allow_external=False, chrome=None, locale=DEFAULT_LOCALE, group=None, source=None):
+    """url : adresse http(s), ou chemin d'un fichier local (.html, .mhtml capturé par snapshot.py).
+    group : étiquette du corpus (template, saas, award, target…), reprise dans scores.json.
+    source : métadonnées de la capture (url d'origine, date, sha256) quand on mesure un .mhtml."""
     from playwright.sync_api import sync_playwright
+    if os.path.exists(url):
+        url = Path(url).resolve().as_uri()
     out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
-    result = {"name": name, "url": url, "probed_at": time.strftime("%Y-%m-%dT%H:%M:%S"), "locale": locale,
+    result = {"name": name, "url": (source or {}).get("url", url), "rendered_from": url, "group": group, "source": source,
+              "probed_at": time.strftime("%Y-%m-%dT%H:%M:%S"), "locale": locale,
               "viewports": {}, "blocked_external": []}
     chrome = chrome or os.environ.get("CHROME_PATH") or ("/usr/bin/google-chrome" if Path("/usr/bin/google-chrome").exists() else None)
     with sync_playwright() as pw:
@@ -301,8 +316,11 @@ def probe(url, name, out_dir, allow_external=False, chrome=None, locale=DEFAULT_
             launch["executable_path"] = chrome
         browser = pw.chromium.launch(**launch)
         for vname, w, h, mobile in VIEWPORTS:
+            # Fichier local (.html / .mhtml) : tout est dans le fichier, on coupe le réseau.
+            # Pas d'interception de requêtes : Chrome sert les ressources archivées d'un .mhtml lui-même.
+            is_file = url.startswith("file:")
             ctx = browser.new_context(viewport={"width": w, "height": h}, device_scale_factor=1,
-                                      is_mobile=mobile, has_touch=mobile, locale=locale)
+                                      is_mobile=mobile, has_touch=mobile, locale=locale, offline=is_file)
             page = ctx.new_page()
             errors, failed = [], []
             page.on("pageerror", lambda e: errors.append(str(e)[:300]))
@@ -313,7 +331,7 @@ def probe(url, name, out_dir, allow_external=False, chrome=None, locale=DEFAULT_
                     failed.append(req.url[:160])
             page.on("requestfailed", on_failed)
             page.on("response", lambda r: failed.append(f"{r.status} {r.url[:150]}") if (r.status >= 400 and _is_local(r.url) and not r.url.endswith("favicon.ico")) else None)
-            if not allow_external:
+            if not allow_external and not is_file:
                 def route(r):
                     if _is_local(r.request.url):
                         r.continue_()
@@ -357,14 +375,30 @@ if __name__ == "__main__":
     import i18n
     tr = i18n.Tr(i18n.peek_lang())
     ap = argparse.ArgumentParser()
-    ap.add_argument("url")
-    ap.add_argument("--name", required=True)
-    ap.add_argument("--out", required=True)
+    ap.add_argument("url", nargs="?", help="adresse ou fichier local ; omis avec --manifest")
+    ap.add_argument("--name")
+    ap.add_argument("--out", required=True, help="dossier de la sonde (ou dossier parent avec --manifest)")
+    ap.add_argument("--group", default=None, help="étiquette du corpus : template, saas, award, target…")
+    ap.add_argument("--manifest", default=None, help="manifest.json de snapshot.py : sonde toutes les captures « ok »")
     ap.add_argument("--allow-external", action="store_true", help=tr.t("cli.help_allow_external"))
     ap.add_argument("--locale", default=DEFAULT_LOCALE, help=tr.t("cli.help_locale"))
     ap.add_argument("--lang", default=None, help=tr.t("cli.help_lang"))
     a = ap.parse_args()
-    r = probe(a.url, a.name, a.out, a.allow_external, locale=a.locale)
+    if a.manifest:
+        mpath = Path(a.manifest)
+        pages = [p for p in json.loads(mpath.read_text(encoding="utf-8"))["pages"] if p.get("status") == "ok"]
+        for p in pages:
+            src = {k: p.get(k) for k in ("url", "final_url", "captured_at", "sha256", "bytes", "file")}
+            try:
+                r = probe(str(mpath.parent / p["file"]), p["name"], Path(a.out) / p["name"], a.allow_external,
+                          locale=a.locale, group=p.get("group"), source=src)
+                print(json.dumps({"name": p["name"], "group": p.get("group"), "sections": len(r.get("features", {}).get("sections", []))}, ensure_ascii=False), flush=True)
+            except Exception as e:
+                print(json.dumps({"name": p["name"], "error": str(e)[:200]}, ensure_ascii=False), flush=True)
+        sys.exit(0)
+    if not a.url or not a.name:
+        ap.error("url et --name sont requis sans --manifest")
+    r = probe(a.url, a.name, a.out, a.allow_external, locale=a.locale, group=a.group)
     f = r.get("features", {})
     print(json.dumps({"name": a.name, "locale": a.locale, "sections": len(f.get("sections", [])), "texts": len(f.get("texts", [])),
                       "viewports": {k: {kk: v.get(kk) for kk in ("scrollWidth", "viewportWidth", "tapTooSmallCount", "tinyText")} for k, v in r["viewports"].items()},

@@ -63,6 +63,18 @@ dans la langue de la conversation.
 Les commandes sont détaillées dans [`benchmarks/corpus.md`](benchmarks/corpus.md#reproduire) et dans le
 [`SKILL.md`](skills/design-originality-kolmogorov/SKILL.md).
 
+**Comparer à des sites en ligne** (concurrents, vraies landings) : on les capture une fois en `.mhtml`, un fichier qui
+contient la page avec ses polices et ses images, puis on les mesure hors ligne. La mesure reste identique même si le site
+change ensuite.
+
+```bash
+python scripts/snapshot.py urls.csv --out snapshots/        # urls.csv : name,group,url
+python scripts/probe.py --manifest snapshots/manifest.json --out runs/
+```
+
+Les `.mhtml` sont des copies de sites tiers : on les garde en privé et on ne publie que `manifest.json`
+(adresse, date, empreinte sha256).
+
 ## Langues
 
 Les rapports, la grille et les messages suivent la langue de l'utilisateur : `--lang fr`, `--lang en`, ou à défaut
@@ -79,39 +91,76 @@ python skills/design-originality-kolmogorov/scripts/report.py benchmarks/scores.
 - `probe.py --locale` est autre chose : la langue du navigateur pendant la mesure (défaut `fr-FR`), à garder identique
   pour tout le corpus.
 
-## Benchmark 1 — 10 landings face à face
+## Benchmark 1 — 33 pages face à face
 
-Corpus : notre landing `realize-me-landing` et 9 templates open source (shadcn, Vercel, Cruip, ixartz, Start Bootstrap).
-Détails, commits et licences : [`benchmarks/corpus.md`](benchmarks/corpus.md).
+Corpus : notre landing `realize-me-landing` et **32 templates open source** (Start Bootstrap, shadcn, Vercel, Cruip,
+TailGrids, NextJSTemplates, Flowbite, Magic UI, Astro, Nuxt UI, Docusaurus, Vite, Gatsby, ixartz).
+Commits et licences : [`benchmarks/corpus.md`](benchmarks/corpus.md). Phase suivante : 100 pages, avec 40 vraies
+landings SaaS et 20 sites primés capturés en ligne (voir [`benchmarks/corpus-100/CAPTURE.md`](benchmarks/corpus-100/CAPTURE.md)).
 
-| Page | Qualité | Atypicité | Maths (T) | Grille IA | Final | Plus proche voisin |
-|---|---:|---:|---:|---:|---:|---|
-| startbootstrap | 87 | 71,5 | 59 | 68 | **63** | shadcn-taxonomy (41 %) |
-| realize-me-landing | 100 | 74,6 | 64 | 60 | **62** | cruip-landing (36 %) |
-| vercel-saas-starter | 91 | 71,0 | 53 | 72 | **62** | shadcn-taxonomy (41 %) |
-| ixartz-landing | 70 | 73,3 | 54 | 68 | **61** | vercel-blog-starter (36 %) |
-| shadcn-taxonomy | 100 | 65,6 | 30 | 70 | **50** | shadcn-next-template (41 %) |
-| cruip-open-react | 85 | 72,7 | 58 | 30 | **44** | cruip-landing (50 %) |
-| cruip-landing | 85 | 70,1 | 51 | 32 | **41** | cruip-open-react (50 %) |
-| shadcn-next-template | 100 | 73,8 | 42 | 84 | — | shadcn-taxonomy (41 %) |
-| vercel-blog-starter | 100 | 69,5 | 37 | 84 | — | vercel-create-next-app (37 %) |
-| vercel-create-next-app | 95 | 76,1 | 52 | 88 | — | vercel-blog-starter (37 %) |
+**Notre landing** : maths (T) **60,7**, 5e sur 33 ; atypicité 74,3 ; plus proche voisin cruip-landing à 36 % ;
+qualité 100 ; grille IA 60 ; **score final 60**.
 
-« — » : page de moins de 3 sections (starter presque vide). Elle sert de point de comparaison mais n'est pas notée :
-une page vide n'est pas « originale ». T-score : 50 = moyenne du corpus.
-
-![Similarité entre les pages](benchmarks/img/similarite.png)
+![Similarité entre les 33 pages](benchmarks/img/similarite.png)
 
 **Ce que montrent les chiffres**
 
-- **Les familles se retrouvent toutes seules.** Sans qu'on lui dise d'où viennent les pages, le calcul désigne les
-  deux templates Cruip comme plus proches voisins l'un de l'autre (50 %), et de même pour les deux templates shadcn (41 %).
-- **10 pages, 7,66 designs.** Le Vendi score du corpus vaut 7,66 : un peu plus de deux pages sur dix sont redondantes.
-  Par couche, c'est le style qui se répète le plus (5,72 designs effectifs) et le texte le moins (9,40).
-- **Le score est relatif, et c'est voulu.** Le template Bootstrap arrive premier parce que, au milieu de templates
-  Tailwind récents, son style plus ancien est le plus éloigné des autres. Changer de corpus change la note.
-- **Maths et grille ne disent pas la même chose.** Les deux Cruip ont une atypicité moyenne mais la pire grille
+- **Le calcul trouve les copies tout seul.** La paire la plus proche du corpus est à **90 %** : « Play » (TailGrids,
+  HTML + Tailwind) et « Play Next.js » (NextJSTemplates), le même design décliné sur deux stacks, publié dans deux dépôts
+  différents. Viennent ensuite deux thèmes Start Bootstrap (business-frontpage et modern-business, 65 %) et les deux
+  templates Cruip (50 %). Personne n'a donné ces liens au calcul.
+- **33 pages, 18,6 designs.** Le Vendi score vaut 18,58 : près de la moitié du corpus est redondante. La structure et le
+  style se répètent le plus (13,1 designs effectifs chacun) ; le texte le moins (27,9).
+- **Le score est relatif.** Une page reste comparée à ce corpus de templates : un style simplement différent des templates
+  (une page de CV, une page de blog) peut sortir haut sans être « belle ». C'est pour ça que la grille IA et, bientôt, les
+  groupes SaaS et primés existent.
+- **Maths et grille se complètent.** Les deux Cruip ont une atypicité dans la moyenne mais la pire grille
   (11 motifs génériques sur 19) : la grille repère les clichés que la distance seule ne voit pas.
+
+<details>
+<summary>Classement complet (maths)</summary>
+
+| Page | Qualité | Atypicité | Maths (T) | Grille IA | Final | Plus proche voisin |
+|---|---:|---:|---:|---:|---:|---|
+| magicui-portfolio | 75 | 75,0 | 70,1 | — | — | astro-starlog (37 %) |
+| nuxt-ui-landing | 88 | 77,0 | 66,0 | — | — | vercel-blog-starter (37 %) |
+| startbootstrap-resume | 94 | 74,4 | 65,8 | — | — | astro-starlog (37 %) |
+| gatsby-default | 94 | 79,1 | 61,9 | — | — | astro-paper (34 %) |
+| **realize-me-landing** | 100 | 74,3 | 60,7 | 60 | **60** | cruip-landing (36 %) |
+| nextjstemplates-startup | 80 | 72,2 | 58,6 | — | — | tailgrids-play (44 %) |
+| astro-landing-page | 90 | 69,7 | 58,3 | — | — | startbootstrap-business-frontpage (41 %) |
+| startbootstrap-agency | 94 | 67,6 | 57,9 | — | — | startbootstrap-business-frontpage (45 %) |
+| startbootstrap-creative | 90 | 69,2 | 57,0 | — | — | startbootstrap-business-frontpage (46 %) |
+| cruip-open-react | 85 | 73,3 | 56,9 | 30 | **43** | cruip-landing (50 %) |
+| vercel-saas-starter | 91 | 71,7 | 54,3 | 72 | **63** | shadcn-taxonomy (40 %) |
+| vite-react | 99 | 73,2 | 52,6 | — | — | astro-paper (39 %) |
+| astro-starlog | 88 | 72,0 | 52,4 | — | — | astro-paper (38 %) |
+| cruip-landing | 85 | 72,2 | 51,8 | 32 | **42** | cruip-open-react (50 %) |
+| startbootstrap-new-age | 95 | 69,3 | 51,7 | — | — | startbootstrap-grayscale (48 %) |
+| startbootstrap-grayscale | 86 | 70,3 | 51,6 | — | — | startbootstrap-new-age (48 %) |
+| startbootstrap-freelancer | 83 | 71,3 | 50,8 | — | — | startbootstrap-creative (37 %) |
+| vercel-create-next-app | 95 | 76,2 | 50,3 | 88 | — | vercel-blog-starter (37 %) |
+| flowbite-landwind | 85 | 67,6 | 49,3 | — | — | ixartz-landing (45 %) |
+| nextjstemplates-play | 75 | 67,3 | 49,3 | — | — | tailgrids-play (90 %) |
+| ixartz-landing | 70 | 73,0 | 49,2 | 68 | **59** | flowbite-landwind (45 %) |
+| tailgrids-play | 80 | 67,0 | 48,0 | — | — | nextjstemplates-play (90 %) |
+| astro-portfolio | 91 | 69,7 | 46,3 | — | — | flowbite-landwind (39 %) |
+| startbootstrap | 87 | 68,7 | 46,1 | 68 | **57** | startbootstrap-business-frontpage (46 %) |
+| shadcn-next-template | 100 | 75,2 | 44,1 | 84 | — | shadcn-taxonomy (41 %) |
+| nuxt-ui-saas | 85 | 70,7 | 42,6 | — | — | shadcn-taxonomy (41 %) |
+| startbootstrap-business-frontpage | 100 | 65,9 | 41,5 | — | — | startbootstrap-modern-business (65 %) |
+| docusaurus-classic | 100 | 70,4 | 39,7 | — | — | startbootstrap-small-business (48 %) |
+| startbootstrap-modern-business | 99 | 66,1 | 35,5 | — | — | startbootstrap-business-frontpage (65 %) |
+| startbootstrap-small-business | 100 | 68,8 | 35,2 | — | — | startbootstrap-modern-business (48 %) |
+| astro-paper | 100 | 67,7 | 35,1 | — | — | shadcn-taxonomy (44 %) |
+| vercel-blog-starter | 100 | 69,0 | 32,9 | 84 | — | startbootstrap-small-business (45 %) |
+| shadcn-taxonomy | 100 | 65,7 | 26,7 | 70 | **48** | astro-paper (44 %) |
+
+Grille IA : remplie pour les 10 pages du premier benchmark ; elle sera remplie pour les 100 pages de la phase suivante.
+« — » en score final : grille pas encore remplie, ou page de moins de 3 sections (starter presque vide, non notée).
+T-score : 50 = moyenne du corpus.
+
+</details>
 
 ![Atypicité](benchmarks/img/atypicite.png)
 
@@ -121,10 +170,12 @@ une page vide n'est pas « originale ». T-score : 50 = moyenne du corpus.
 |---|---|
 | Deux calculs maths sur les mêmes captures | Identiques à l'octet près (`scores.json` comparé avec `cmp`) |
 | Contraste WCAG | Fond lu deux fois (DOM et pixels de la capture) pour éviter les fausses alertes ; vraies fautes repérées sur ixartz (gris #718096 sur blanc, 4,02:1) et Start Bootstrap (bleu #0d6efd, 4,39:1) |
+| Capture `.mhtml` d'une page puis mesure hors ligne | Même découpage que la page servie en direct (Start Bootstrap : 7 sections et 30 blocs de texte dans les deux cas) |
+| Validation par groupes connus (templates < SaaS < primés) | Prête dans le benchmark (AUC et Spearman) ; à mesurer sur les 100 pages |
 | Stabilité de la grille IA entre deux passages | À mesurer : objectif, moins de 5 points d'écart sur le même commit |
 | Corrélation avec un classement humain | À mesurer : corrélation de Spearman sur 20 à 30 pages classées par 2 ou 3 personnes |
 
-Les deux dernières lignes sont la prochaine étape. Tant qu'elles ne sont pas faites, le score doit être lu comme
+Les trois dernières lignes sont la prochaine étape. Tant qu'elles ne sont pas faites, le score doit être lu comme
 un indicateur, pas comme un verdict.
 
 ## Benchmark 3 — ce qui existe déjà
@@ -185,8 +236,11 @@ Toutes les formules, avec leurs détails, sont dans
 ## Limites
 
 - Le score dépend du corpus. Avec moins d'une dizaine de pages, les écarts-types sont fragiles.
-- Pendant la mesure, les ressources externes (Google Fonts, CDN) sont bloquées pour que le résultat soit reproductible :
-  la police affichée peut être celle de secours. La police déclarée dans le code est bien celle qui est comparée.
+- Pendant la mesure d'une page locale, les ressources externes (Google Fonts, CDN) sont bloquées pour que le résultat
+  soit reproductible : la police affichée peut être celle de secours, mais la police déclarée dans le code est bien celle
+  qui est comparée. Les captures `.mhtml` n'ont pas ce problème : elles contiennent les vraies polices.
+- Dans un `.mhtml`, les scripts de la page ne tournent pas : le contrôle qualité y est partiel (pas d'erreurs JS,
+  mise en page figée au moment de la capture).
 - Les projets du benchmark ont tourné en mode dev, avec des variables d'environnement factices.
 - Les poids des couches ne sont pas encore validés contre un jugement humain (voir Benchmark 2).
 
@@ -206,7 +260,7 @@ Toutes les formules, avec leurs détails, sont dans
 skills/
   design-originality-kolmogorov/
     SKILL.md
-    scripts/             probe.py, originality.py, grid.py, report.py, i18n.py
+    scripts/             snapshot.py, probe.py, originality.py, grid.py, report.py, i18n.py
     references/          method.md, rubric.json, cliches.txt
       i18n/              fr.json, en.json (textes des rendus, un fichier par langue)
 benchmarks/              corpus, scores, grilles, historique, images

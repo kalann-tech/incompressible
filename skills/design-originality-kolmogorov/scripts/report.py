@@ -354,6 +354,75 @@ def page_report(S, name, g, hist_rows, out_dir):
 
 
 # ----------------------------------------------------------------------------- benchmark du corpus
+GROUP_ORDER = {"template": 0, "saas": 1, "award": 2}
+
+
+def _auc(pos, neg):
+    """Probabilité qu'une valeur de « pos » dépasse une valeur de « neg » (Mann-Whitney, ex aequo = 0,5)."""
+    pos, neg = [v for v in pos if v is not None], [v for v in neg if v is not None]
+    if not pos or not neg:
+        return None
+    return sum(1.0 if a > b else 0.5 if a == b else 0.0 for a in pos for b in neg) / (len(pos) * len(neg))
+
+
+def _ranks(v):
+    o = sorted(range(len(v)), key=lambda i: v[i])
+    r = [0.0] * len(v)
+    i = 0
+    while i < len(o):
+        j = i
+        while j + 1 < len(o) and v[o[j + 1]] == v[o[i]]:
+            j += 1
+        for k in range(i, j + 1):
+            r[o[k]] = (i + j) / 2 + 1
+        i = j + 1
+    return r
+
+
+def _spearman(x, y):
+    if len(x) < 3:
+        return None
+    rx, ry = _ranks(x), _ranks(y)
+    mx, my = sum(rx) / len(rx), sum(ry) / len(ry)
+    num = sum((a - mx) * (b - my) for a, b in zip(rx, ry))
+    den = math.sqrt(sum((a - mx) ** 2 for a in rx) * sum((b - my) ** 2 for b in ry))
+    return num / den if den else None
+
+
+def groups_card(S, combos):
+    """Validation par groupes connus : moyennes par groupe, AUC primés vs templates, Spearman sur l'ordre attendu."""
+    groups = {}
+    for x in S["names"]:
+        g = S["pages"][x].get("group")
+        if g:
+            groups.setdefault(g, []).append(x)
+    if len(groups) < 2:
+        return ""
+    def mean(vals):
+        vals = [v for v in vals if v is not None]
+        return sum(vals) / len(vals) if vals else None
+    order = sorted(groups, key=lambda g: (GROUP_ORDER.get(g, 9), g))
+    rows, bars = [], []
+    for g in order:
+        xs = groups[g]
+        m = mean([combos[x]["math"] for x in xs]); gr = mean([combos[x]["grid"] for x in xs]); o = mean([combos[x]["combined"] for x in xs])
+        rows.append(f'<tr><td>{te("groups." + g) if T.has("groups." + g) else E(g)}</td><td class="mono">{len(xs)}</td>'
+                    f'<td class="mono">{fmt(m, 1)}</td><td class="mono">{fmt(gr, 1)}</td><td class="mono">{fmt(o, 1)}</td></tr>')
+        bars.append((T.t("groups." + g) if T.has("groups." + g) else g, m or 0, g == "award"))
+    ths = "".join(f"<th>{te('benchmark.' + k)}</th>" for k in ("th_group", "th_n", "th_mean_math", "th_mean_grid", "th_mean_final"))
+    extra = ""
+    if "award" in groups and "template" in groups:
+        auc = {k: _auc([combos[x][k] for x in groups["award"]], [combos[x][k] for x in groups["template"]]) for k in ("math", "grid", "combined")}
+        extra += f'<p>{t("benchmark.auc_html", auc_m=fmt(auc["math"], 2), auc_g=fmt(auc["grid"], 2), auc_o=fmt(auc["combined"], 2))}</p>'
+    pts = [(GROUP_ORDER[S["pages"][x]["group"]], combos[x]["combined"]) for x in S["names"]
+           if S["pages"][x].get("group") in GROUP_ORDER and combos[x]["combined"] is not None]
+    if len({a for a, _ in pts}) >= 2:
+        rho = _spearman([a for a, _ in pts], [b for _, b in pts])
+        extra += f'<p>{t("benchmark.spearman_html", rho=fmt(rho, 2))}</p>'
+    return (f'<div class="card"><h2>{te("benchmark.groups_title")}</h2><p class="muted">{te("benchmark.groups_sub")}</p>'
+            f'<table><tr>{ths}</tr>{"".join(rows)}</table>{svg_hbars(bars, vmin=0, vmax=100)}{extra}</div>')
+
+
 def benchmark(S, grids, combos, out_dir, targets):
     names = S["names"]
     h1 = te("benchmark.h1_targets", targets=", ".join(targets), k=S["n"] - len(targets)) if targets else te("benchmark.h1_all", n=S["n"])
@@ -371,6 +440,7 @@ def benchmark(S, grids, combos, out_dir, targets):
     ths = "".join(f"<th>{te('benchmark.' + k)}</th>" for k in ("th_page", "th_quality", "th_atyp", "th_math", "th_grid", "th_final", "th_nearest"))
     b.append(f'<div class="card"><h2>{te("benchmark.ranking_title")}</h2><table><tr>{ths}</tr>{"".join(rows)}</table>'
              f'<p class="muted" style="font-size:12.5px">{te("benchmark.ranking_note")}</p></div>')
+    b.append(groups_card(S, combos))
     bars = [(short_name(x), S["pages"][x]["atypicality"]["total"], x in targets) for x in sorted(names, key=lambda x: -S["pages"][x]["atypicality"]["total"])]
     b.append(f'<div class="card"><h2>{te("benchmark.atyp_title")}</h2><p class="muted">{te("benchmark.atyp_sub")}</p>{svg_hbars(bars, vmin=axis_lo(S), vmax=axis_hi(S), ref=S["atypicality_mean"], ref_label=T.t("report.mean"))}</div>')
     hl = targets[0] if targets else None

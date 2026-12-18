@@ -107,3 +107,15 @@ La langue n'intervient qu'à l'affichage (`--lang`), à partir de `references/i1
 2. Calculer la corrélation de Spearman entre ce classement et T, G et O.
 3. ρ > 0,6 : la mesure tient ; 0,3–0,6 : garder l'hybride et ajuster les poids ; < 0,3 : revoir les couches.
 4. Relancer deux fois l'audit sur le même commit : les maths doivent être identiques ; la grille doit varier de moins de 5 points.
+
+## Validation par groupes connus (benchmark)
+
+Quand les pages portent un groupe (`template`, `saas`, `award`), le benchmark vérifie que la mesure range les groupes
+dans l'ordre attendu, sans avoir besoin d'un classement humain :
+
+- **AUC primés vs templates** : probabilité qu'un site primé, tiré au hasard, ait un score plus haut qu'un template tiré au hasard
+  (statistique de Mann-Whitney ; 0,5 = hasard, 1 = séparation parfaite). Calculée pour le score maths, la grille et le score final.
+- **Spearman** : corrélation de rang entre l'ordre attendu (template = 0, SaaS = 1, primé = 2) et le score final.
+
+C'est une validation de « validité de construit » : elle ne remplace pas un classement humain, mais elle montre vite
+si un score mesure autre chose que l'originalité.

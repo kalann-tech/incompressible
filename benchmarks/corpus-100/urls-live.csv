@@ -1,0 +1,50 @@
+name,group,url
+# --- 40 landings SaaS (page d'accueil publique) ---
+linear,saas,https://linear.app/
+vercel,saas,https://vercel.com/
+stripe,saas,https://stripe.com/
+notion,saas,https://www.notion.com/
+figma,saas,https://www.figma.com/
+raycast,saas,https://www.raycast.com/
+supabase,saas,https://supabase.com/
+resend,saas,https://resend.com/
+cal-com,saas,https://cal.com/
+posthog,saas,https://posthog.com/
+clerk,saas,https://clerk.com/
+neon,saas,https://neon.com/
+railway,saas,https://railway.com/
+render,saas,https://render.com/
+sentry,saas,https://sentry.io/
+airtable,saas,https://www.airtable.com/
+loom,saas,https://www.loom.com/
+miro,saas,https://miro.com/
+framer,saas,https://www.framer.com/
+webflow,saas,https://webflow.com/
+zapier,saas,https://zapier.com/
+intercom,saas,https://www.intercom.com/
+calendly,saas,https://calendly.com/
+pitch,saas,https://pitch.com/
+superhuman,saas,https://superhuman.com/
+retool,saas,https://retool.com/
+tailscale,saas,https://tailscale.com/
+1password,saas,https://1password.com/
+dub,saas,https://dub.co/
+plausible,saas,https://plausible.io/
+mintlify,saas,https://www.mintlify.com/
+cursor,saas,https://cursor.com/
+replit,saas,https://replit.com/
+lovable,saas,https://lovable.dev/
+qonto,saas,https://qonto.com/fr
+alan,saas,https://alan.com/
+pennylane,saas,https://www.pennylane.com/
+payfit,saas,https://payfit.com/
+brevo,saas,https://www.brevo.com/
+mistral,saas,https://mistral.ai/
+# --- remplaçants si une page refuse le navigateur automatisé ---
+# attio,saas,https://attio.com/
+# clickup,saas,https://clickup.com/
+# monday,saas,https://monday.com/
+# asana,saas,https://asana.com/
+# canva,saas,https://www.canva.com/
+# mailchimp,saas,https://mailchimp.com/
+# --- 20 sites primés : à ajouter par Claude Code depuis Awwwards (voir CAPTURE.md) ---
