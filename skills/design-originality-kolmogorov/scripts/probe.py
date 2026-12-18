@@ -216,10 +216,11 @@ EXTRACT_JS = r"""
     const cs = getComputedStyle(el);
     if (cs.position === 'absolute' && !(el.innerText || '').trim()) return false;  // calques décoratifs
     if (['SCRIPT', 'STYLE', 'NOSCRIPT'].includes(el.tagName)) return false;
-    const r = el.getBoundingClientRect(); return r.height >= 60 && r.width >= 0.5 * vw;
+    const r = el.getBoundingClientRect(); return r.height >= 60 && r.width >= minW * vw;
   };
   const isWrapper = (el, sub) => sub.length >= 2 && (el.getBoundingClientRect().height > 1.6 * vh || ['MAIN', 'ARTICLE'].includes(el.tagName) || sub.filter(c => c.tagName === 'SECTION').length >= 2);
-  const segs = [];
+  let minW = 0.5;
+  let segs = [];
   const walk = (el, depth) => {
     const kids = [...el.children].filter(significant);
     if (kids.length === 0) { if (el !== document.body) segs.push(el); return; }
@@ -231,6 +232,9 @@ EXTRACT_JS = r"""
     }
   };
   walk(document.body, 0);
+  // Mise en page en colonne étroite (portfolios, sites éditoriaux) : moins de 3 blocs trouvés sur une page
+  // haute -> on recommence en acceptant des blocs plus étroits (30 % de la largeur).
+  if (segs.length < 3 && pageH > 1.5 * vh) { minW = 0.3; segs = []; walk(document.body, 0); }
   const sections = segs.map((s, i) => {
     const r = R(s);
     const q = (x) => s.querySelectorAll(x).length;

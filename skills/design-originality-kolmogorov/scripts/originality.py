@@ -15,6 +15,7 @@ Usage :
 Chaque sous-dossier contenant un probe.json est une page.
 Toutes les pages sont comparées entre elles (le corpus = les autres pages).
 """
+from urllib.parse import urlparse
 import argparse, json, lzma, math, re, sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -145,8 +146,11 @@ def quality(probe: dict, run_dir=None) -> dict:
         if over > 1:
             blocking.append({"code": "overflow", "vp": name, "px": over, "sel": ", ".join(o["sel"] for o in q["overflowOffenders"][:2])})
             pen += 25
-        if q.get("brokenImages"):
-            issues.append({"code": "broken_images", "vp": name, "n": len(q["brokenImages"])})
+        # une image hébergée ailleurs et bloquée pendant la mesure n'est pas une image cassée du site
+        blocked = set(probe.get("blocked_external", []))
+        broken = [u for u in q.get("brokenImages", []) if (urlparse(u).hostname or "") not in blocked]
+        if broken:
+            issues.append({"code": "broken_images", "vp": name, "n": len(broken)})
             pen += 5
         if name == "mobile":
             if not q.get("metaViewport"):
